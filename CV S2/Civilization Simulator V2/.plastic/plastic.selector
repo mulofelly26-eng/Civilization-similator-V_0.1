@@ -1,0 +1,3 @@
+repository "Civilization Simulator V2/Civilization Simulator V2@11270467109887@cloud"
+  path "/"
+    smartbranch "/main"

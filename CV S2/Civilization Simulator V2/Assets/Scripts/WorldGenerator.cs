@@ -32,10 +32,15 @@ public class WorldSettings
     public int seed = 12345;
 
     [Header("Terrain noise")]
-    public float noiseScale = 0.04f;
+    public float noiseScale = 0.035f;
     [Range(1, 8)] public int octaves = 4;
     [Range(0f, 1f)] public float persistence = 0.5f;
     public float lacunarity = 2f;
+
+    [Header("Buildable Plains & Hills")]
+    [Range(0f, 1f)] public float plateauLevel = 0.44f;   // Target height for flat buildable land
+    [Range(0f, 0.4f)] public float plateauBand = 0.14f;   // How wide the flat plains band is
+    [Range(0f, 1f)] public float flattenStrength = 0.75f; // 0 = raw hills, 1 = very flat plains
 
     [Header("Four regions")]
     public float channelWidth = 8f;
@@ -95,14 +100,27 @@ public static class WorldGenerator
                     d = Mathf.Min(d, Vector2.Distance(p, centers[i]));
                 float falloff = Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(0.5f, 1f, d / islandRadius));
 
-                float e = n * channelMask * (1f - falloff * s.islandFalloff);
-                data.Elevation[x, y] = Mathf.Clamp01(e);
+                float rawElev = Mathf.Clamp01(n * channelMask * (1f - falloff * s.islandFalloff));
+                data.Elevation[x, y] = ShapeBuildableElevation(rawElev, s);
             }
         }
 
         KeepOneLandmassPerQuadrant(data, s);
         Classify(data, s);
         return data;
+    }
+
+    static float ShapeBuildableElevation(float e, WorldSettings s)
+    {
+        if (e <= s.seaLevel || s.flattenStrength <= 0f) return e;
+
+        float halfBand = Mathf.Max(0.02f, s.plateauBand * 0.5f);
+        float distFromPlateau = Mathf.Abs(e - s.plateauLevel);
+
+        // Smoothly pulls mid-elevation land toward a level buildable plain
+        float bandWeight = 1f - Mathf.SmoothStep(0f, halfBand, distFromPlateau);
+        float flattened = Mathf.Lerp(e, s.plateauLevel, bandWeight * s.flattenStrength);
+        return Mathf.Clamp01(flattened);
     }
 
     static Vector2 RandomOffset(System.Random rng)
