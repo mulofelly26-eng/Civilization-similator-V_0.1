@@ -8,7 +8,8 @@ namespace ConsoleHarness
         private static void Main(string[] args)
         {
             Stage3Tests.RunActionCatalogTest();
-            
+            SpeciesTuningTests.Run();
+
             Console.WriteLine("=== Stage 2 POMDP State, Belief & Reward Test ===\n");
 
             // 1. Inspect SpeciesProfiles (FOV, Vision Range, MaxHP, Gestation/Adult timers)
