@@ -6,6 +6,7 @@
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="*.cs" />
     <Compile Include="../../Civilization Simulator/Assets/Scripts/Brain/**/*.cs" />
   </ItemGroup>
 </Project>
