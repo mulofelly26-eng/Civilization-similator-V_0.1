@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using SimulationCore;
 
 namespace ConsoleHarness
@@ -7,49 +8,86 @@ namespace ConsoleHarness
     {
         private static void Main(string[] args)
         {
-            Console.WriteLine("=== Stage 2 POMDP State, Belief & Reward Test ===\n");
+            Console.WriteLine("=== Stage 3 Multi-Tick Brain & Life-Cycle Test ===\n");
 
-            // 1. Inspect SpeciesProfiles (FOV, Vision Range, MaxHP, Gestation/Adult timers)
-            SpeciesProfile rabbitProfile = SpeciesProfile.GetProfile(Species.Rabbit);
-            SpeciesProfile wolfProfile = SpeciesProfile.GetProfile(Species.Wolf);
-            SpeciesProfile humanProfile = SpeciesProfile.GetProfile(Species.Human);
+            var rng = new Random(42);
+            var clock = new SeasonAndClock(SeasonType.Cold);
+            var wolfQTable = new QTable(alpha: 0.1f, gamma: 0.9f, epsilon: 0.20f, minEpsilon: 0.05f);
 
-            Console.WriteLine($"[Profiles] Rabbit: FOV={rabbitProfile.VisionAngleDegrees}deg, Range={rabbitProfile.VisionRangeMeters}m, MaxHP={rabbitProfile.MaxHealth}");
-            Console.WriteLine($"[Profiles] Wolf:   FOV={wolfProfile.VisionAngleDegrees}deg, Range={wolfProfile.VisionRangeMeters}m, MaxHP={wolfProfile.MaxHealth}");
-            Console.WriteLine($"[Profiles] Human:  FOV={humanProfile.VisionAngleDegrees}deg, Range={humanProfile.VisionRangeMeters}m, MaxHP={humanProfile.MaxHealth}\n");
+            var wolfVitals = new Vitals(Gender.Male, maxHealth: 100f, initialHunger: 45f, initialEnergy: 80f);
+            wolfVitals.AgeSeconds = 130f; // Adult wolf
+            var wolfBelief = new BeliefState();
+            wolfBelief.ObserveFood(isPrey: true, memoryDurationSeconds: 8f);
 
-            // 2. Test Rabbit spotting a Wolf in Grass, then fleeing into Forest as memory decays
-            var rabbitVitals = new Vitals(Gender.Female, maxHealth: rabbitProfile.MaxHealth, initialHunger: 40f, initialEnergy: 85f);
-            rabbitVitals.AgeSeconds = 70f; // Adult rabbit (>= 60s)
+            const int ticks = 10;
+            const float dt = 1.0f;
 
-            var rabbitBelief = new BeliefState();
-            rabbitBelief.ObserveThreat(Species.Wolf, memoryDurationSeconds: 6f);
+            for (int tick = 1; tick <= ticks; tick++)
+            {
+                clock.Advance(dt);
+                wolfBelief.Tick(dt);
 
-            AgentState stateWhileSpotted = AgentState.Build(Species.Rabbit, rabbitVitals, TerrainType.Grass, rabbitBelief);
-            Console.WriteLine($"[Rabbit - Spotted] Terrain={stateWhileSpotted.Terrain}, Maturity={stateWhileSpotted.Maturity}, Hunger={stateWhileSpotted.Hunger}, Threat={stateWhileSpotted.Threat}");
+                AgentState prevState = AgentState.Build(Species.Wolf, wolfVitals, TerrainType.Grass, wolfBelief);
 
-            // Rabbit breaks line-of-sight and reaches Forest cover; 2 seconds pass
-            rabbitBelief.ClearVisibleThreat();
-            rabbitBelief.Tick(2.0f);
+                // Layer 1: Tactical rules override; Layer 2: Q-table over legal actions
+                IReadOnlyList<AgentAction> legalActions = ActionCatalog.GetLegalActions(Species.Wolf);
+                AgentAction chosenAction;
+                bool usedTacticalRule = TacticalRules.TryGetAction(prevState, wolfVitals, out AgentAction tacticalAction);
 
-            AgentState stateInForest = AgentState.Build(Species.Rabbit, rabbitVitals, TerrainType.Forest, rabbitBelief);
-            float escapeReward = RewardCalculator.ComputeReward(stateWhileSpotted, AgentAction.FleeAndScatter, stateInForest, deltaSeconds: 2.0f);
-            Console.WriteLine($"[Rabbit - Escaped] Terrain={stateInForest.Terrain}, Threat={stateInForest.Threat} (Memory={rabbitBelief.ThreatMemorySeconds}s), Reward={escapeReward:+0.0;-0.0}\n");
+                if (usedTacticalRule)
+                {
+                    chosenAction = tacticalAction;
+                }
+                else
+                {
+                    chosenAction = wolfQTable.SelectAction(prevState, legalActions, rng);
+                }
 
-            // 3. Test Wolf pack vs. Solo Wolf against a Human
-            var wolfVitals = new Vitals(Gender.Male, maxHealth: wolfProfile.MaxHealth, initialHunger: 50f, initialEnergy: 90f);
-            wolfVitals.AgeSeconds = 130f; // Adult wolf (>= 120s)
+                bool isSprinting = chosenAction == AgentAction.StalkAndHuntRabbit || chosenAction == AgentAction.PackAttackHuman;
+                bool isResting = chosenAction == AgentAction.RestInDen;
 
-            var wolfBelief = new BeliefState { NearbySameSpeciesCount = 1 };
-            wolfBelief.ObserveThreat(Species.Human);
-            AgentState soloWolfState = AgentState.Build(Species.Wolf, wolfVitals, TerrainType.Forest, wolfBelief);
+                LifeCycleStepResult stepResult = VitalsAndLifeCycleStepper.Step(
+                    Species.Wolf,
+                    wolfVitals,
+                    wolfBelief,
+                    dt,
+                    isSprinting: isSprinting,
+                    isResting: isResting,
+                    rng: rng);
 
-            wolfBelief.NearbySameSpeciesCount = 3; // Pack of 3 wolves
-            AgentState packWolfState = AgentState.Build(Species.Wolf, wolfVitals, TerrainType.Forest, wolfBelief);
-            float packWinReward = RewardCalculator.ComputeReward(packWolfState, AgentAction.PackAttackHuman, packWolfState, deltaSeconds: 1.0f, wonCombat: true);
+                // Simulate a successful hunt on tick 4 to verify reward + Q-update
+                bool ateFood = false;
+                if (tick == 4 && chosenAction == AgentAction.StalkAndHuntRabbit)
+                {
+                    wolfVitals.Hunger = Math.Max(0f, wolfVitals.Hunger - 35f);
+                    ateFood = true;
+                }
 
-            Console.WriteLine($"[Wolf - Solo vs Human] Threat={soloWolfState.Threat}, Social={soloWolfState.Social}");
-            Console.WriteLine($"[Wolf - Pack vs Human] Threat={packWolfState.Threat}, Social={packWolfState.Social}, PackWinReward={packWinReward:+0.0;-0.0}");
+                AgentState nextState = AgentState.Build(Species.Wolf, wolfVitals, TerrainType.Grass, wolfBelief);
+                float reward = RewardCalculator.ComputeReward(
+                    prevState,
+                    chosenAction,
+                    nextState,
+                    dt,
+                    ateFood: ateFood,
+                    died: stepResult.Died);
+
+                if (!usedTacticalRule)
+                {
+                    wolfQTable.Update(prevState, chosenAction, reward, nextState, legalActions, epsilonDecay: 0.005f);
+                }
+
+                Console.WriteLine(
+                    $"Tick {tick:00} | Season={clock.Season} (Night={clock.IsNight}) | " +
+                    $"Action={chosenAction} | Hunger={wolfVitals.Hunger:0.0} | Energy={wolfVitals.Energy:0.0} | " +
+                    $"Reward={reward:+0.0;-0.0} | QEntries={wolfQTable.Count}");
+
+                if (stepResult.Died)
+                {
+                    Console.WriteLine("Agent died during simulation.");
+                    break;
+                }
+            }
         }
     }
 }
