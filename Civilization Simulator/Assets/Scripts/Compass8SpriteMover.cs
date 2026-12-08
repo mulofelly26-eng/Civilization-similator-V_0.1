@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[ExecuteAlways]
 public class Compass8SpriteMover : MonoBehaviour
 {
     public enum Dir8 { N, NE, E, SE, S, SW, W, NW }
@@ -41,8 +42,16 @@ public class Compass8SpriteMover : MonoBehaviour
     private float animTimer;
     private int walkStepIndex;
 
+    private void OnValidate()
+    {
+        if (Application.isPlaying) return;
+        ApplySpritesForCurrentState();
+    }
+
     private void Update()
     {
+        if (!Application.isPlaying) return;
+
         // Keyboard test fallback if AI isn't setting moveDirection
         Vector2 input = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")).normalized;
         if (input.sqrMagnitude > 0.001f)
@@ -102,7 +111,7 @@ public class Compass8SpriteMover : MonoBehaviour
     private void ApplySpritesForCurrentState()
     {
         int row = GetRowForDir8(currentFacing);
-        int col = (moveDirection.sqrMagnitude > 0.001f) ? walkColumns[walkStepIndex] : 0;
+        int col = (Application.isPlaying && moveDirection.sqrMagnitude > 0.001f) ? walkColumns[walkStepIndex] : 0;
         int spriteIndex = row * columnsPerRow + col;
 
         SetLayerSprite(bodyRenderer, bodySprites, spriteIndex);
