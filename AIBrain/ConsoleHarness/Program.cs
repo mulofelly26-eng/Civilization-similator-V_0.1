@@ -9,6 +9,7 @@ namespace ConsoleHarness
         {
             Stage3Tests.RunActionCatalogTest();
             SpeciesTuningTests.Run();
+            TacticalRulesTests.Run();
 
             Console.WriteLine("=== Stage 2 POMDP State, Belief & Reward Test ===\n");
 
