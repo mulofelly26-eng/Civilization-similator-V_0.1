@@ -1,0 +1,2483 @@
+fileFormatVersion: 2
+guid: a61f5cd9b33d00942b96e8024e108df7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8698163947868029849
+    second: ginger_0
+  - first:
+      213: 2463397676041817059
+    second: ginger_1
+  - first:
+      213: -4360302394073679849
+    second: ginger_2
+  - first:
+      213: 3917454131269748126
+    second: ginger_3
+  - first:
+      213: -1167151917739580690
+    second: ginger_4
+  - first:
+      213: -2227525577534050323
+    second: ginger_5
+  - first:
+      213: 4327104835156327233
+    second: ginger_6
+  - first:
+      213: -8955067113722919454
+    second: ginger_7
+  - first:
+      213: 4297023429947458511
+    second: ginger_8
+  - first:
+      213: 107999901711778795
+    second: ginger_9
+  - first:
+      213: -4166427643923650544
+    second: ginger_10
+  - first:
+      213: 4901026212868825590
+    second: ginger_11
+  - first:
+      213: -4599106583377762550
+    second: ginger_12
+  - first:
+      213: -6666156866564190621
+    second: ginger_13
+  - first:
+      213: 6026347857160632769
+    second: ginger_14
+  - first:
+      213: -6380677256203783743
+    second: ginger_15
+  - first:
+      213: 4269615974848595480
+    second: ginger_16
+  - first:
+      213: -8372091733321857358
+    second: ginger_17
+  - first:
+      213: 8768540757874570891
+    second: ginger_18
+  - first:
+      213: -2349707188600482845
+    second: ginger_19
+  - first:
+      213: 1858970179812371637
+    second: ginger_20
+  - first:
+      213: -5287435464963276988
+    second: ginger_21
+  - first:
+      213: 8115524663672610769
+    second: ginger_22
+  - first:
+      213: 7252476125793533826
+    second: ginger_23
+  - first:
+      213: -7869979301174698594
+    second: ginger_24
+  - first:
+      213: 1537998843419710217
+    second: ginger_25
+  - first:
+      213: 452360850139018499
+    second: ginger_26
+  - first:
+      213: 6187241228874187126
+    second: ginger_27
+  - first:
+      213: -1854650974457607379
+    second: ginger_28
+  - first:
+      213: -6891559152385417272
+    second: ginger_29
+  - first:
+      213: -360993442342967622
+    second: ginger_30
+  - first:
+      213: 122287523871384947
+    second: ginger_31
+  - first:
+      213: -2431466030734925755
+    second: ginger_32
+  - first:
+      213: 8289210090389790547
+    second: ginger_33
+  - first:
+      213: -3572162084460491288
+    second: ginger_34
+  - first:
+      213: 6724610158716490049
+    second: ginger_35
+  - first:
+      213: 7361883118970020673
+    second: ginger_36
+  - first:
+      213: -8842853005793062862
+    second: ginger_37
+  - first:
+      213: -6149650783862216608
+    second: ginger_38
+  - first:
+      213: -1095652951284200142
+    second: ginger_39
+  - first:
+      213: 6222373103521012554
+    second: ginger_40
+  - first:
+      213: 5457615667527960825
+    second: ginger_41
+  - first:
+      213: 6131690363062773569
+    second: ginger_42
+  - first:
+      213: 7813994703493497900
+    second: ginger_43
+  - first:
+      213: 6000052654441503422
+    second: ginger_44
+  - first:
+      213: 3940933682802385132
+    second: ginger_45
+  - first:
+      213: 2558019119616120206
+    second: ginger_46
+  - first:
+      213: -3034380578752732993
+    second: ginger_47
+  - first:
+      213: -4081507624701964451
+    second: ginger_48
+  - first:
+      213: 8036943568126139812
+    second: ginger_49
+  - first:
+      213: -3969417855094253154
+    second: ginger_50
+  - first:
+      213: -2816618283897841784
+    second: ginger_51
+  - first:
+      213: -3578483402311874844
+    second: ginger_52
+  - first:
+      213: 890174736823530014
+    second: ginger_53
+  - first:
+      213: 1572621486034044183
+    second: ginger_54
+  - first:
+      213: -4881740786310671642
+    second: ginger_55
+  - first:
+      213: 9045476140044522041
+    second: ginger_56
+  - first:
+      213: 8902122273805285656
+    second: ginger_57
+  - first:
+      213: 2746291326466749992
+    second: ginger_58
+  - first:
+      213: -7091186837943971840
+    second: ginger_59
+  - first:
+      213: -8308617854344926478
+    second: ginger_60
+  - first:
+      213: 6616579869944795599
+    second: ginger_61
+  - first:
+      213: 176786256005979522
+    second: ginger_62
+  - first:
+      213: -1149004300691779694
+    second: ginger_63
+  - first:
+      213: -1486824123899078201
+    second: ginger_64
+  - first:
+      213: 7349262792749823486
+    second: ginger_65
+  - first:
+      213: -8034489116819722527
+    second: ginger_66
+  - first:
+      213: -2136224972491568668
+    second: ginger_67
+  - first:
+      213: -7753718630893900114
+    second: ginger_68
+  - first:
+      213: -8875509875886983124
+    second: ginger_69
+  - first:
+      213: 6290789010370835534
+    second: ginger_70
+  - first:
+      213: 12016621108626581
+    second: ginger_71
+  - first:
+      213: -1873644564642990354
+    second: ginger_72
+  - first:
+      213: -2972793913882887858
+    second: ginger_73
+  - first:
+      213: 1337505541883563649
+    second: ginger_74
+  - first:
+      213: -7219313569174529481
+    second: ginger_75
+  - first:
+      213: -7061118109920299849
+    second: ginger_76
+  - first:
+      213: 5646806409998706029
+    second: ginger_77
+  - first:
+      213: -1745933081705850390
+    second: ginger_78
+  - first:
+      213: -5697819608726545549
+    second: ginger_79
+  - first:
+      213: 6207826428834162135
+    second: ginger_80
+  - first:
+      213: -8843480844539312101
+    second: ginger_81
+  - first:
+      213: 2442744364743897506
+    second: ginger_82
+  - first:
+      213: -6245833620396052266
+    second: ginger_83
+  - first:
+      213: -4144813661331420748
+    second: ginger_84
+  - first:
+      213: -7089312558716844755
+    second: ginger_85
+  - first:
+      213: -7643639929089606563
+    second: ginger_86
+  - first:
+      213: 1935427059980375273
+    second: ginger_87
+  - first:
+      213: 6471269951455561629
+    second: ginger_88
+  - first:
+      213: -1066339204938287666
+    second: ginger_89
+  - first:
+      213: 8141854699043475416
+    second: ginger_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ginger_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99388c6960616b870800000000000000
+      internalID: 8698163947868029849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2895
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebcefc722fbf2220800000000000000
+      internalID: 2463397676041817059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_2
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718f3ff03181d73c0800000000000000
+      internalID: -4360302394073679849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95483ed6c79d5630800000000000000
+      internalID: 3917454131269748126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_4
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee26730c3817dcfe0800000000000000
+      internalID: -1167151917739580690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def6cf60a4d3611e0800000000000000
+      internalID: -2227525577534050323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_6
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b3e5debe6fc0c30800000000000000
+      internalID: 4327104835156327233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_7
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e543c2f7e539b380800000000000000
+      internalID: -8955067113722919454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2639
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc38c8dfa0812ab30800000000000000
+      internalID: 4297023429947458511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_9
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3ce41a651bf7100800000000000000
+      internalID: 107999901711778795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_10
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018209de120ed26c0800000000000000
+      internalID: -4166427643923650544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_11
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1ace4bf51f30440800000000000000
+      internalID: 4901026212868825590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_12
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07ab95fde0bc20c0800000000000000
+      internalID: -4599106583377762550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_13
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e096f06ad0d73a0800000000000000
+      internalID: -6666156866564190621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_14
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9fef67273e1a350800000000000000
+      internalID: 6026347857160632769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_15
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c13f8d77d74377a0800000000000000
+      internalID: -6380677256203783743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_16
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8160f249b19b04b30800000000000000
+      internalID: 4269615974848595480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_17
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6cd500dea50db80800000000000000
+      internalID: -8372091733321857358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_18
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2381
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86f5af8c5d10b970800000000000000
+      internalID: 8768540757874570891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_19
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e35941e2c9246fd0800000000000000
+      internalID: -2349707188600482845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_20
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bca2cf77836cc910800000000000000
+      internalID: 1858970179812371637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_21
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fbf0a65714f96b0800000000000000
+      internalID: -5287435464963276988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_22
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2381
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df90280fa220a070800000000000000
+      internalID: 8115524663672610769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_23
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fbce37c98f5a460800000000000000
+      internalID: 7252476125793533826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_24
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2126
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d1ec3c58738c290800000000000000
+      internalID: -7869979301174698594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_25
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2125
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9035ef6acc1185510800000000000000
+      internalID: 1537998843419710217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_26
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2125
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30574d6ebcb174600800000000000000
+      internalID: 452360850139018499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_27
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2126
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67182b2cd1f7dd550800000000000000
+      internalID: 6187241228874187126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_28
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 2126
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b4f1dd3c4f246e0800000000000000
+      internalID: -1854650974457607379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_29
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 2126
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf9975c6734c50a0800000000000000
+      internalID: -6891559152385417272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_30
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6e6e6706e7dfaf0800000000000000
+      internalID: -360993442342967622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_31
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375e0d4ead372b100800000000000000
+      internalID: 122287523871384947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_32
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540ad9a0782b14ed0800000000000000
+      internalID: -2431466030734925755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_33
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f544ab8a0390370800000000000000
+      internalID: 8289210090389790547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed0d93a2812d6ec0800000000000000
+      internalID: -3572162084460491288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_35
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14197439f4d925d50800000000000000
+      internalID: 6724610158716490049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_36
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143272811b9aa2660800000000000000
+      internalID: 7361883118970020673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_37
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23095bcea00e74580800000000000000
+      internalID: -8842853005793062862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_38
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068a03fb13d08aaa0800000000000000
+      internalID: -6149650783862216608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_39
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dc89122757bc0f0800000000000000
+      internalID: -1095652951284200142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_40
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b905fbe5f4a5650800000000000000
+      internalID: 6222373103521012554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_41
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f84c9fa8885dbb40800000000000000
+      internalID: 5457615667527960825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_42
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147ea0be5e3281550800000000000000
+      internalID: 6131690363062773569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_43
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24838258c2e07c60800000000000000
+      internalID: 7813994703493497900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_44
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba10ad7918744350800000000000000
+      internalID: 6000052654441503422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_45
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0eec6fd4201b630800000000000000
+      internalID: 3940933682802385132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_46
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85506916d8ef7320800000000000000
+      internalID: 2558019119616120206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_47
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb06912c0f6b3e5d0800000000000000
+      internalID: -3034380578752732993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_48
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f4799a0729b57c0800000000000000
+      internalID: -4081507624701964451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_49
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1486
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4add40af795f88f60800000000000000
+      internalID: 8036943568126139812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_50
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1487
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99930edd7bc9e8c0800000000000000
+      internalID: -3969417855094253154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_51
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1486
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8871668089c59e8d0800000000000000
+      internalID: -2816618283897841784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_52
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1486
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6c1922e4ca65ec0800000000000000
+      internalID: -3578483402311874844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_53
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1230
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12b460f4398a5c00800000000000000
+      internalID: 890174736823530014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_54
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1227
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715c431d8e213d510800000000000000
+      internalID: 1572621486034044183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_55
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1231
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e29a629e92904cb0800000000000000
+      internalID: -4881740786310671642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_56
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1240
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93210a7df9cf78d70800000000000000
+      internalID: 9045476140044522041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_57
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1236
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819b145ea01ba8b70800000000000000
+      internalID: 8902122273805285656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_58
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 964
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82679c33969cc1620800000000000000
+      internalID: 2746291326466749992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_59
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 965
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0009c60442b079d90800000000000000
+      internalID: -7091186837943971840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_60
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa6d49151cd1bc80800000000000000
+      internalID: -8308617854344926478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_61
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc15f08e550d2db50800000000000000
+      internalID: 6616579869944795599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_62
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d5866c922147200800000000000000
+      internalID: 176786256005979522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_63
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fcedb1daaed00f0800000000000000
+      internalID: -1149004300691779694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_64
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9938b365dbd5be0800000000000000
+      internalID: -1486824123899078201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_65
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef539da6293ddf560800000000000000
+      internalID: 7349262792749823486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_66
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eee73087b2cf7090800000000000000
+      internalID: -8034489116819722527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_67
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9425aa4ba9a52e0800000000000000
+      internalID: -2136224972491568668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_68
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaead357cf1456490800000000000000
+      internalID: -7753718630893900114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_69
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28f847dacad3d480800000000000000
+      internalID: -8875509875886983124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_70
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44b510664f5d4750800000000000000
+      internalID: 6290789010370835534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_71
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5948490ad01ba2000800000000000000
+      internalID: 12016621108626581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_72
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6fc19023a7ff5e0800000000000000
+      internalID: -1873644564642990354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_73
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4931949fa38eb6d0800000000000000
+      internalID: -2972793913882887858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_74
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e06153436cf8210800000000000000
+      internalID: 1337505541883563649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_75
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ad133fe88dfcb90800000000000000
+      internalID: -7219313569174529481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_76
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b47f1d8d7ed10e90800000000000000
+      internalID: -7061118109920299849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_77
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d652f57038c7d5e40800000000000000
+      internalID: 5646806409998706029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_78
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9d15fcc1335c7e0800000000000000
+      internalID: -1745933081705850390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_79
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b599311474de0b0800000000000000
+      internalID: -5697819608726545549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_80
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d521fd1f31a62650800000000000000
+      internalID: 6207826428834162135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_81
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b184343d605a54580800000000000000
+      internalID: -8843480844539312101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_82
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1b5a9be0f56e120800000000000000
+      internalID: 2442744364743897506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_83
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0f9120a675259a0800000000000000
+      internalID: -6245833620396052266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_84
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b987286fe9aa76c0800000000000000
+      internalID: -4144813661331420748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_85
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2587f3e9c3bd9d90800000000000000
+      internalID: -7089312558716844755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_86
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c3f937bf55ce590800000000000000
+      internalID: -7643639929089606563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_87
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e41fce18a40cda10800000000000000
+      internalID: 1935427059980375273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_88
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d970b2e0cb19ec950800000000000000
+      internalID: 6471269951455561629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_89
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5b49f842a9331f0800000000000000
+      internalID: -1066339204938287666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ginger_90
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfc45d16bdadf070800000000000000
+      internalID: 8141854699043475416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ginger_0: 8698163947868029849
+      ginger_1: 2463397676041817059
+      ginger_10: -4166427643923650544
+      ginger_11: 4901026212868825590
+      ginger_12: -4599106583377762550
+      ginger_13: -6666156866564190621
+      ginger_14: 6026347857160632769
+      ginger_15: -6380677256203783743
+      ginger_16: 4269615974848595480
+      ginger_17: -8372091733321857358
+      ginger_18: 8768540757874570891
+      ginger_19: -2349707188600482845
+      ginger_2: -4360302394073679849
+      ginger_20: 1858970179812371637
+      ginger_21: -5287435464963276988
+      ginger_22: 8115524663672610769
+      ginger_23: 7252476125793533826
+      ginger_24: -7869979301174698594
+      ginger_25: 1537998843419710217
+      ginger_26: 452360850139018499
+      ginger_27: 6187241228874187126
+      ginger_28: -1854650974457607379
+      ginger_29: -6891559152385417272
+      ginger_3: 3917454131269748126
+      ginger_30: -360993442342967622
+      ginger_31: 122287523871384947
+      ginger_32: -2431466030734925755
+      ginger_33: 8289210090389790547
+      ginger_34: -3572162084460491288
+      ginger_35: 6724610158716490049
+      ginger_36: 7361883118970020673
+      ginger_37: -8842853005793062862
+      ginger_38: -6149650783862216608
+      ginger_39: -1095652951284200142
+      ginger_4: -1167151917739580690
+      ginger_40: 6222373103521012554
+      ginger_41: 5457615667527960825
+      ginger_42: 6131690363062773569
+      ginger_43: 7813994703493497900
+      ginger_44: 6000052654441503422
+      ginger_45: 3940933682802385132
+      ginger_46: 2558019119616120206
+      ginger_47: -3034380578752732993
+      ginger_48: -4081507624701964451
+      ginger_49: 8036943568126139812
+      ginger_5: -2227525577534050323
+      ginger_50: -3969417855094253154
+      ginger_51: -2816618283897841784
+      ginger_52: -3578483402311874844
+      ginger_53: 890174736823530014
+      ginger_54: 1572621486034044183
+      ginger_55: -4881740786310671642
+      ginger_56: 9045476140044522041
+      ginger_57: 8902122273805285656
+      ginger_58: 2746291326466749992
+      ginger_59: -7091186837943971840
+      ginger_6: 4327104835156327233
+      ginger_60: -8308617854344926478
+      ginger_61: 6616579869944795599
+      ginger_62: 176786256005979522
+      ginger_63: -1149004300691779694
+      ginger_64: -1486824123899078201
+      ginger_65: 7349262792749823486
+      ginger_66: -8034489116819722527
+      ginger_67: -2136224972491568668
+      ginger_68: -7753718630893900114
+      ginger_69: -8875509875886983124
+      ginger_7: -8955067113722919454
+      ginger_70: 6290789010370835534
+      ginger_71: 12016621108626581
+      ginger_72: -1873644564642990354
+      ginger_73: -2972793913882887858
+      ginger_74: 1337505541883563649
+      ginger_75: -7219313569174529481
+      ginger_76: -7061118109920299849
+      ginger_77: 5646806409998706029
+      ginger_78: -1745933081705850390
+      ginger_79: -5697819608726545549
+      ginger_8: 4297023429947458511
+      ginger_80: 6207826428834162135
+      ginger_81: -8843480844539312101
+      ginger_82: 2442744364743897506
+      ginger_83: -6245833620396052266
+      ginger_84: -4144813661331420748
+      ginger_85: -7089312558716844755
+      ginger_86: -7643639929089606563
+      ginger_87: 1935427059980375273
+      ginger_88: 6471269951455561629
+      ginger_89: -1066339204938287666
+      ginger_9: 107999901711778795
+      ginger_90: 8141854699043475416
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

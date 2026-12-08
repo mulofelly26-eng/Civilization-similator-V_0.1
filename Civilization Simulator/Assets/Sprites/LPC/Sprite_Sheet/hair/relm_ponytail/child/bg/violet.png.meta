@@ -1,0 +1,6773 @@
+fileFormatVersion: 2
+guid: c0bba0ed3db9361498c52e47075c4a5f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8637307958777317588
+    second: violet_0
+  - first:
+      213: -3756695647257517326
+    second: violet_1
+  - first:
+      213: 7384670932655517085
+    second: violet_2
+  - first:
+      213: -5956214865370139221
+    second: violet_3
+  - first:
+      213: 3834981366710094643
+    second: violet_4
+  - first:
+      213: -605739332801647099
+    second: violet_5
+  - first:
+      213: 4890141615381563553
+    second: violet_6
+  - first:
+      213: -7845776066353735085
+    second: violet_7
+  - first:
+      213: -3003984571688513288
+    second: violet_8
+  - first:
+      213: -3760232965562553488
+    second: violet_9
+  - first:
+      213: 3215540054555369831
+    second: violet_10
+  - first:
+      213: -4252968047016204909
+    second: violet_11
+  - first:
+      213: 195837330352444327
+    second: violet_12
+  - first:
+      213: -784367629241432457
+    second: violet_13
+  - first:
+      213: 6828710917153474121
+    second: violet_14
+  - first:
+      213: -2655187916399178614
+    second: violet_15
+  - first:
+      213: -1091366677471842540
+    second: violet_16
+  - first:
+      213: 8160480120838223539
+    second: violet_17
+  - first:
+      213: -2745700247752897509
+    second: violet_18
+  - first:
+      213: -2585558130690870346
+    second: violet_19
+  - first:
+      213: 7650291483771506567
+    second: violet_20
+  - first:
+      213: -6651638286157459994
+    second: violet_21
+  - first:
+      213: -6661315032553643377
+    second: violet_22
+  - first:
+      213: 8754751051155773961
+    second: violet_23
+  - first:
+      213: -5382472368591276625
+    second: violet_24
+  - first:
+      213: -5488523075047620259
+    second: violet_25
+  - first:
+      213: 2138496575602545890
+    second: violet_26
+  - first:
+      213: 1334450155936525237
+    second: violet_27
+  - first:
+      213: 4954928340955215104
+    second: violet_28
+  - first:
+      213: -6691343384083980538
+    second: violet_29
+  - first:
+      213: -5421265344086197160
+    second: violet_30
+  - first:
+      213: 6228298481663769536
+    second: violet_31
+  - first:
+      213: -8035046481236526452
+    second: violet_32
+  - first:
+      213: 2834842853193958265
+    second: violet_33
+  - first:
+      213: -7725086310221944641
+    second: violet_34
+  - first:
+      213: -7610886689563906682
+    second: violet_35
+  - first:
+      213: -3496427746123569545
+    second: violet_36
+  - first:
+      213: 7616015153865706098
+    second: violet_37
+  - first:
+      213: 4765770104573357834
+    second: violet_38
+  - first:
+      213: -515772733050955310
+    second: violet_39
+  - first:
+      213: 8102430584297603723
+    second: violet_40
+  - first:
+      213: 537017030585878362
+    second: violet_41
+  - first:
+      213: -266206579634699034
+    second: violet_42
+  - first:
+      213: 8327996495710739425
+    second: violet_43
+  - first:
+      213: -2501606311061291607
+    second: violet_44
+  - first:
+      213: 2217704103381319891
+    second: violet_45
+  - first:
+      213: 8777242480829478107
+    second: violet_46
+  - first:
+      213: -8999256293320620284
+    second: violet_47
+  - first:
+      213: 7567896530180470841
+    second: violet_48
+  - first:
+      213: 1621147740197305362
+    second: violet_49
+  - first:
+      213: 9128095254906335194
+    second: violet_50
+  - first:
+      213: 7363985466076857410
+    second: violet_51
+  - first:
+      213: -2823404215975899319
+    second: violet_52
+  - first:
+      213: 3165476659014850672
+    second: violet_53
+  - first:
+      213: -6901738666756273819
+    second: violet_54
+  - first:
+      213: -3222090005086309191
+    second: violet_55
+  - first:
+      213: 3280999893366117930
+    second: violet_56
+  - first:
+      213: -5821724657001499240
+    second: violet_57
+  - first:
+      213: 5926956880506645932
+    second: violet_58
+  - first:
+      213: 4671301337398451993
+    second: violet_59
+  - first:
+      213: -4524244884151979958
+    second: violet_60
+  - first:
+      213: 2731543111988775829
+    second: violet_61
+  - first:
+      213: 6037025782355629385
+    second: violet_62
+  - first:
+      213: -4620869959445302653
+    second: violet_63
+  - first:
+      213: -3781140582738037385
+    second: violet_64
+  - first:
+      213: 3078441551211114416
+    second: violet_65
+  - first:
+      213: -8816683880271406720
+    second: violet_66
+  - first:
+      213: -1379451158096015269
+    second: violet_67
+  - first:
+      213: 157214853611051177
+    second: violet_68
+  - first:
+      213: 7287472866260960574
+    second: violet_69
+  - first:
+      213: 4328048589444220007
+    second: violet_70
+  - first:
+      213: 961240609404014046
+    second: violet_71
+  - first:
+      213: 3487242305969299945
+    second: violet_72
+  - first:
+      213: 8684157133016452234
+    second: violet_73
+  - first:
+      213: -2390951678236947181
+    second: violet_74
+  - first:
+      213: 7072507925500956814
+    second: violet_75
+  - first:
+      213: -8292189217192820671
+    second: violet_76
+  - first:
+      213: -6666460767085701202
+    second: violet_77
+  - first:
+      213: -6248279407823743616
+    second: violet_78
+  - first:
+      213: 6684022773891225306
+    second: violet_79
+  - first:
+      213: -2291422701157044819
+    second: violet_80
+  - first:
+      213: 460467877287428115
+    second: violet_81
+  - first:
+      213: -3617050251996493908
+    second: violet_82
+  - first:
+      213: 6381804746936526603
+    second: violet_83
+  - first:
+      213: -2608093772858452504
+    second: violet_84
+  - first:
+      213: -835089025346961506
+    second: violet_85
+  - first:
+      213: 8388837647659543216
+    second: violet_86
+  - first:
+      213: 8009520521309508769
+    second: violet_87
+  - first:
+      213: 6059194021781648917
+    second: violet_88
+  - first:
+      213: 2802963488908721695
+    second: violet_89
+  - first:
+      213: 20108118270429948
+    second: violet_90
+  - first:
+      213: 1603791501510537220
+    second: violet_91
+  - first:
+      213: 4541649804469647973
+    second: violet_92
+  - first:
+      213: -2502719624722724399
+    second: violet_93
+  - first:
+      213: 4104946126621001632
+    second: violet_94
+  - first:
+      213: 1229974428658892266
+    second: violet_95
+  - first:
+      213: -4607800279456862336
+    second: violet_96
+  - first:
+      213: 5778041188555602457
+    second: violet_97
+  - first:
+      213: -9189248132209272595
+    second: violet_98
+  - first:
+      213: 3592679082312935441
+    second: violet_99
+  - first:
+      213: -1676302440314252511
+    second: violet_100
+  - first:
+      213: -3732670625265456482
+    second: violet_101
+  - first:
+      213: 2000354936407435413
+    second: violet_102
+  - first:
+      213: -5454650439479176946
+    second: violet_103
+  - first:
+      213: -4232180509060912051
+    second: violet_104
+  - first:
+      213: -2180532672811538513
+    second: violet_105
+  - first:
+      213: -2154705228216431605
+    second: violet_106
+  - first:
+      213: 2482565348390781814
+    second: violet_107
+  - first:
+      213: -8935438214466709270
+    second: violet_108
+  - first:
+      213: -4622444153426477419
+    second: violet_109
+  - first:
+      213: 116141704870649974
+    second: violet_110
+  - first:
+      213: -283083710878031136
+    second: violet_111
+  - first:
+      213: -6777189758022425708
+    second: violet_112
+  - first:
+      213: 3674992593281098622
+    second: violet_113
+  - first:
+      213: 6239584658279910284
+    second: violet_114
+  - first:
+      213: 5925270031742732993
+    second: violet_115
+  - first:
+      213: -866297839312328895
+    second: violet_116
+  - first:
+      213: 9012325523330319212
+    second: violet_117
+  - first:
+      213: -6580301033195387771
+    second: violet_118
+  - first:
+      213: 7330186787418435983
+    second: violet_119
+  - first:
+      213: 1679649730874240761
+    second: violet_120
+  - first:
+      213: 4093504046196266903
+    second: violet_121
+  - first:
+      213: -1536764719451640511
+    second: violet_122
+  - first:
+      213: 6234438106241082670
+    second: violet_123
+  - first:
+      213: 9158329011620005722
+    second: violet_124
+  - first:
+      213: 6483310360084535606
+    second: violet_125
+  - first:
+      213: 6032416256908980723
+    second: violet_126
+  - first:
+      213: 1091591195008714776
+    second: violet_127
+  - first:
+      213: -1691900088273400079
+    second: violet_128
+  - first:
+      213: 2188083579670326471
+    second: violet_129
+  - first:
+      213: 7767967843759803949
+    second: violet_130
+  - first:
+      213: 3207236107725799540
+    second: violet_131
+  - first:
+      213: 6490452514581905628
+    second: violet_132
+  - first:
+      213: 8156380565578851250
+    second: violet_133
+  - first:
+      213: -7993652844312524098
+    second: violet_134
+  - first:
+      213: 7421425536742999065
+    second: violet_135
+  - first:
+      213: 8297207410643092056
+    second: violet_136
+  - first:
+      213: 5056156042412190622
+    second: violet_137
+  - first:
+      213: -6337862312213028071
+    second: violet_138
+  - first:
+      213: 6360813331100250374
+    second: violet_139
+  - first:
+      213: -2941923906950696580
+    second: violet_140
+  - first:
+      213: 898693024443371804
+    second: violet_141
+  - first:
+      213: 5202362886969013442
+    second: violet_142
+  - first:
+      213: 6375363783222886560
+    second: violet_143
+  - first:
+      213: 864427348528676554
+    second: violet_144
+  - first:
+      213: 5483267100463035787
+    second: violet_145
+  - first:
+      213: -8615065763184624570
+    second: violet_146
+  - first:
+      213: -3796531098038373462
+    second: violet_147
+  - first:
+      213: -5932079448639896053
+    second: violet_148
+  - first:
+      213: 5637209957949771243
+    second: violet_149
+  - first:
+      213: -6021418183410988944
+    second: violet_150
+  - first:
+      213: -2748204476777547361
+    second: violet_151
+  - first:
+      213: 2420801443584912035
+    second: violet_152
+  - first:
+      213: 5174834236967659736
+    second: violet_153
+  - first:
+      213: -2467397714725499640
+    second: violet_154
+  - first:
+      213: 9219322011401645954
+    second: violet_155
+  - first:
+      213: 1644478038343915427
+    second: violet_156
+  - first:
+      213: 7508092193687646853
+    second: violet_157
+  - first:
+      213: -6329395516469808805
+    second: violet_158
+  - first:
+      213: 8712376832206225058
+    second: violet_159
+  - first:
+      213: 8652212930229739295
+    second: violet_160
+  - first:
+      213: 8305184672675488230
+    second: violet_161
+  - first:
+      213: 3417583224103457093
+    second: violet_162
+  - first:
+      213: -1444507631945448354
+    second: violet_163
+  - first:
+      213: 7421457956208832058
+    second: violet_164
+  - first:
+      213: 1203086241383091216
+    second: violet_165
+  - first:
+      213: 304121157315070194
+    second: violet_166
+  - first:
+      213: -3995680811034247497
+    second: violet_167
+  - first:
+      213: 4559703207435360530
+    second: violet_168
+  - first:
+      213: -3810887661562802672
+    second: violet_169
+  - first:
+      213: -6369901232214643455
+    second: violet_170
+  - first:
+      213: 269752757324109680
+    second: violet_171
+  - first:
+      213: -9002232349716085073
+    second: violet_172
+  - first:
+      213: 8809085840314902346
+    second: violet_173
+  - first:
+      213: 4232402790219467705
+    second: violet_174
+  - first:
+      213: -5646723906591247889
+    second: violet_175
+  - first:
+      213: 8830565702055953659
+    second: violet_176
+  - first:
+      213: -3423981358575177484
+    second: violet_177
+  - first:
+      213: 238174200343211209
+    second: violet_178
+  - first:
+      213: 6149566433870642734
+    second: violet_179
+  - first:
+      213: -27114517343313510
+    second: violet_180
+  - first:
+      213: -8899438385182683239
+    second: violet_181
+  - first:
+      213: -1947806809044630417
+    second: violet_182
+  - first:
+      213: 5652274131826137511
+    second: violet_183
+  - first:
+      213: -8711232523656358111
+    second: violet_184
+  - first:
+      213: 3179436240669015665
+    second: violet_185
+  - first:
+      213: 1802623919243028071
+    second: violet_186
+  - first:
+      213: -3954955589838907432
+    second: violet_187
+  - first:
+      213: 5022553850454299065
+    second: violet_188
+  - first:
+      213: 4553600742446745548
+    second: violet_189
+  - first:
+      213: -4536949326387783192
+    second: violet_190
+  - first:
+      213: 5474047447832292724
+    second: violet_191
+  - first:
+      213: -7724090652499938004
+    second: violet_192
+  - first:
+      213: -9073027606740098337
+    second: violet_193
+  - first:
+      213: 35219111902122574
+    second: violet_194
+  - first:
+      213: -3052558519863048008
+    second: violet_195
+  - first:
+      213: -7471475887311997686
+    second: violet_196
+  - first:
+      213: 250176521981719963
+    second: violet_197
+  - first:
+      213: -2935283765726868336
+    second: violet_198
+  - first:
+      213: 5495826123296009490
+    second: violet_199
+  - first:
+      213: 6089820777344044369
+    second: violet_200
+  - first:
+      213: 5266998950711943603
+    second: violet_201
+  - first:
+      213: -4524697927769852456
+    second: violet_202
+  - first:
+      213: -2685798999907727404
+    second: violet_203
+  - first:
+      213: 7315684623580080259
+    second: violet_204
+  - first:
+      213: -3647425351377500953
+    second: violet_205
+  - first:
+      213: 2249550907177401643
+    second: violet_206
+  - first:
+      213: -4366688673082756340
+    second: violet_207
+  - first:
+      213: 2819588199812194576
+    second: violet_208
+  - first:
+      213: -2883603267254473585
+    second: violet_209
+  - first:
+      213: -8956134021034704706
+    second: violet_210
+  - first:
+      213: -3541129389001111621
+    second: violet_211
+  - first:
+      213: 4361731096199390073
+    second: violet_212
+  - first:
+      213: -3076844225114954277
+    second: violet_213
+  - first:
+      213: -5747838900859606363
+    second: violet_214
+  - first:
+      213: -7336805273598459127
+    second: violet_215
+  - first:
+      213: 8099074206765289182
+    second: violet_216
+  - first:
+      213: -6797504737403891388
+    second: violet_217
+  - first:
+      213: -7927741680368300129
+    second: violet_218
+  - first:
+      213: 954704524869121724
+    second: violet_219
+  - first:
+      213: 6407430644210619061
+    second: violet_220
+  - first:
+      213: -5496066892083803636
+    second: violet_221
+  - first:
+      213: -6481404987273419396
+    second: violet_222
+  - first:
+      213: -4616379676580868362
+    second: violet_223
+  - first:
+      213: -2432790715628762228
+    second: violet_224
+  - first:
+      213: -2526945833652470465
+    second: violet_225
+  - first:
+      213: -8764881655736807511
+    second: violet_226
+  - first:
+      213: 8022900090034518744
+    second: violet_227
+  - first:
+      213: 4218163791825684874
+    second: violet_228
+  - first:
+      213: -4626627555030931756
+    second: violet_229
+  - first:
+      213: 8885558352552564491
+    second: violet_230
+  - first:
+      213: 5646116596542778540
+    second: violet_231
+  - first:
+      213: -6682742339759762679
+    second: violet_232
+  - first:
+      213: 583010501472316708
+    second: violet_233
+  - first:
+      213: -5541759547411519075
+    second: violet_234
+  - first:
+      213: 1038788789816991245
+    second: violet_235
+  - first:
+      213: 3556042536613328911
+    second: violet_236
+  - first:
+      213: -3832428764881105226
+    second: violet_237
+  - first:
+      213: -1324398479453907770
+    second: violet_238
+  - first:
+      213: -6901579553761250598
+    second: violet_239
+  - first:
+      213: 5281444919868282690
+    second: violet_240
+  - first:
+      213: 3053685186867094272
+    second: violet_241
+  - first:
+      213: 3210547993616871424
+    second: violet_242
+  - first:
+      213: -7095296366728331466
+    second: violet_243
+  - first:
+      213: 4567368034377362973
+    second: violet_244
+  - first:
+      213: -7089795185419066043
+    second: violet_245
+  - first:
+      213: -3513797283743005513
+    second: violet_246
+  - first:
+      213: 3283507958425976455
+    second: violet_247
+  - first:
+      213: -4135171439125905258
+    second: violet_248
+  - first:
+      213: -6748153779410996596
+    second: violet_249
+  - first:
+      213: -7592579044625904842
+    second: violet_250
+  - first:
+      213: -6017175617274734203
+    second: violet_251
+  - first:
+      213: -7777295528139671173
+    second: violet_252
+  - first:
+      213: -3562954187166510007
+    second: violet_253
+  - first:
+      213: 7161216503656700662
+    second: violet_254
+  - first:
+      213: 7034768225013931285
+    second: violet_255
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: violet_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c277c658c2e122880800000000000000
+      internalID: -8637307958777317588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2a5ff66398ddbc0800000000000000
+      internalID: -3756695647257517326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_2
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9da51c661f9b7660800000000000000
+      internalID: 7384670932655517085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_3
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba536b72326475da0800000000000000
+      internalID: -5956214865370139221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_4
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b4ff20c37983530800000000000000
+      internalID: 3834981366710094643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_5
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e20e1494bf797f0800000000000000
+      internalID: -605739332801647099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_6
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a84c2ed3e54dd340800000000000000
+      internalID: 4890141615381563553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_7
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a59b18c343e1390800000000000000
+      internalID: -7845776066353735085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f090c5a2f3bf46d0800000000000000
+      internalID: -3003984571688513288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_9
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b2ee65a08f0dbc0800000000000000
+      internalID: -3760232965562553488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_10
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76120d894a4ef9c20800000000000000
+      internalID: 3215540054555369831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_11
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395238c281c6af4c0800000000000000
+      internalID: -4252968047016204909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_12
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a31b6da301c7b200800000000000000
+      internalID: 195837330352444327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_13
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776cfb50ccd5d15f0800000000000000
+      internalID: -784367629241432457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946c3ca266474ce50800000000000000
+      internalID: 6828710917153474121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_15
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c0e1768a0e62bd0800000000000000
+      internalID: -2655187916399178614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_16
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fa7950acfaad0f0800000000000000
+      internalID: -1091366677471842540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_17
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6f23f0f69df3170800000000000000
+      internalID: 8160480120838223539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_18
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c8cf80c2055e9d0800000000000000
+      internalID: -2745700247752897509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_19
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b33c0a34904e1cd0800000000000000
+      internalID: -2585558130690870346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_20
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f856e429b4b2a60800000000000000
+      internalID: 7650291483771506567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_21
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed423b7832a0b3a0800000000000000
+      internalID: -6651638286157459994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_22
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82aba365414e83a0800000000000000
+      internalID: -6661315032553643377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_23
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a1e1542bf1f7970800000000000000
+      internalID: 8754751051155773961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_24
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5f2c8f5ed9d45b0800000000000000
+      internalID: -5382472368591276625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_25
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51804ab759d4d3b0800000000000000
+      internalID: -5488523075047620259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_26
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4dd262e477dad10800000000000000
+      internalID: 2138496575602545890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_27
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbaf0bb85be48210800000000000000
+      internalID: 1334450155936525237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_28
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005b622e21173c440800000000000000
+      internalID: 4954928340955215104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_29
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f9389f4a29323a0800000000000000
+      internalID: -6691343384083980538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_30
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c3b9484ebc3c4b0800000000000000
+      internalID: -5421265344086197160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_31
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb7caa587c5f6650800000000000000
+      internalID: 6228298481663769536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_32
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8af42cfbc7cd7090800000000000000
+      internalID: -8035046481236526452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_33
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9734eaa2e82675720800000000000000
+      internalID: 2834842853193958265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_34
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8ecfb1eeafac490800000000000000
+      internalID: -7725086310221944641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_35
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d6bca41e2b06690800000000000000
+      internalID: -7610886689563906682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_36
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7762c716d713a7fc0800000000000000
+      internalID: -3496427746123569545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_37
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a482a5e6581b960800000000000000
+      internalID: 7616015153865706098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_38
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f6544f8aa632240800000000000000
+      internalID: 4765770104573357834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_39
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d95aa59e6b97d8f0800000000000000
+      internalID: -515772733050955310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_40
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82c15a10bd917070800000000000000
+      internalID: 8102430584297603723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_41
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a570862e42ed37700800000000000000
+      internalID: 537017030585878362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_42
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e48008b68e3e4cf0800000000000000
+      internalID: -266206579634699034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_43
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb598170bcf29370800000000000000
+      internalID: 8327996495710739425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adf05d6052884dd0800000000000000
+      internalID: -2501606311061291607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_45
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d048f2d12ed6ce10800000000000000
+      internalID: 2217704103381319891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_46
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2317
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd43f4158870fc970800000000000000
+      internalID: 8777242480829478107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_47
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4070de1d4183c1380800000000000000
+      internalID: -8999256293320620284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_48
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938715a3cc1960960800000000000000
+      internalID: 7567896530180470841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_49
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c33eec7497f7610800000000000000
+      internalID: 1621147740197305362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_50
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2317
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfee9885428dae70800000000000000
+      internalID: 9128095254906335194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_51
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24486ace3c1223660800000000000000
+      internalID: 7363985466076857410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_52
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f8a6913d041d8d0800000000000000
+      internalID: -2823404215975899319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_53
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078de5dff380eeb20800000000000000
+      internalID: 3165476659014850672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_54
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5690a63ef391830a0800000000000000
+      internalID: -6901738666756273819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_55
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b47e743636d843d0800000000000000
+      internalID: -3222090005086309191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_56
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a269e200504788d20800000000000000
+      internalID: 3280999893366117930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_57
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2252
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895fa4fe444153fa0800000000000000
+      internalID: -5821724657001499240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_58
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cade7a561e7c04250800000000000000
+      internalID: 5926956880506645932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_59
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f117611dbc3d040800000000000000
+      internalID: 4671301337398451993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_60
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a403e339f37a631c0800000000000000
+      internalID: -4524244884151979958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_61
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2252
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b81ceecf368e520800000000000000
+      internalID: 2731543111988775829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_62
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9459e29a6f2d7c350800000000000000
+      internalID: 6037025782355629385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_63
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3823df9114f5fdfb0800000000000000
+      internalID: -4620869959445302653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_64
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2189
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775f5106ca0b68bc0800000000000000
+      internalID: -3781140582738037385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_65
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfadb1d742d8ba20800000000000000
+      internalID: 3078441551211114416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_66
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089928349b8d4a580800000000000000
+      internalID: -8816683880271406720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_67
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b509fa8fa743bdce0800000000000000
+      internalID: -1379451158096015269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_68
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2189
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8d6ee831a8e2200800000000000000
+      internalID: 157214853611051177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_69
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3548cf06fd422560800000000000000
+      internalID: 7287472866260960574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_70
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7640478d241501c30800000000000000
+      internalID: 4328048589444220007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_71
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddc43bcd33075d00800000000000000
+      internalID: 961240609404014046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_72
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1a30da66c256030800000000000000
+      internalID: 3487242305969299945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_73
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 2061
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cce1fd6e2548870800000000000000
+      internalID: 8684157133016452234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_74
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d009fcd12a1ded0800000000000000
+      internalID: -2390951678236947181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_75
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e809e9a8c78962260800000000000000
+      internalID: 7072507925500956814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_76
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140c5e247d93cec80800000000000000
+      internalID: -8292189217192820671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_77
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea757c4b049fb73a0800000000000000
+      internalID: -6666460767085701202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_78
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1997
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085174fbbf6a949a0800000000000000
+      internalID: -6248279407823743616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_79
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1997
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad65864ac4b62cc50800000000000000
+      internalID: 6684022773891225306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_80
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dada44b913b3330e0800000000000000
+      internalID: -2291422701157044819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_81
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31002304819e36600800000000000000
+      internalID: 460467877287428115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_82
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca70303b5f7adcdc0800000000000000
+      internalID: -3617050251996493908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_83
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07ad07ea99b09850800000000000000
+      internalID: 6381804746936526603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_84
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e51dd728803ecbd0800000000000000
+      internalID: -2608093772858452504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_85
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ffd58b4fa2964f0800000000000000
+      internalID: -835089025346961506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_86
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0baab2305632b6470800000000000000
+      internalID: 8388837647659543216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_87
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4dad55a78872f60800000000000000
+      internalID: 8009520521309508769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_88
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516377d1cd4961450800000000000000
+      internalID: 6059194021781648917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_89
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e3bc2417026e620800000000000000
+      internalID: 2802963488908721695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_90
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa4c9e1a30774000800000000000000
+      internalID: 20108118270429948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_91
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40073559fdfc14610800000000000000
+      internalID: 1603791501510537220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_92
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ab2a93f6e270f30800000000000000
+      internalID: 4541649804469647973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_93
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9c004e2cd844dd0800000000000000
+      internalID: -2502719624722724399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_94
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a74c53d0c2b7f830800000000000000
+      internalID: 4104946126621001632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_95
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedf607e93fb11110800000000000000
+      internalID: 1229974428658892266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_96
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f270b1f0ecd00c0800000000000000
+      internalID: -4607800279456862336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_97
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91abe6df8d9bf2050800000000000000
+      internalID: 5778041188555602457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_98
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de89ebea28b397080800000000000000
+      internalID: -9189248132209272595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_99
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1182d3d2792cbd130800000000000000
+      internalID: 3592679082312935441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_100
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123d2fcdfc39cb8e0800000000000000
+      internalID: -1676302440314252511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_101
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a6485c7d3e23cc0800000000000000
+      internalID: -3732670625265456482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_102
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598a3416730b2cb10800000000000000
+      internalID: 2000354936407435413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_103
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e015ae443503d44b0800000000000000
+      internalID: -5454650439479176946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_104
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ca71400464445c0800000000000000
+      internalID: -4232180509060912051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_105
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa76fe746113db1e0800000000000000
+      internalID: -2180532672811538513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_106
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c8b74d203f812e0800000000000000
+      internalID: -2154705228216431605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_107
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673c68af708d37220800000000000000
+      internalID: 2482565348390781814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_108
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8d2423942fef380800000000000000
+      internalID: -8935438214466709270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_109
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59efee08887c9dfb0800000000000000
+      internalID: -4622444153426477419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_110
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6706c66e34e9c9100800000000000000
+      internalID: 116141704870649974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_111
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e26a636dd8421cf0800000000000000
+      internalID: -283083710878031136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_112
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49368a972d592f1a0800000000000000
+      internalID: -6777189758022425708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_113
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7326baea42300330800000000000000
+      internalID: 3674992593281098622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_114
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b40ce1035779650800000000000000
+      internalID: 6239584658279910284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_115
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca0b4053b9ca3250800000000000000
+      internalID: 5925270031742732993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_116
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147a91a74ba4af3f0800000000000000
+      internalID: -866297839312328895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_117
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c634a4a6056321d70800000000000000
+      internalID: 9012325523330319212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_118
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584c04103131ea4a0800000000000000
+      internalID: -6580301033195387771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_119
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f817651db0e0ab560800000000000000
+      internalID: 7330186787418435983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_120
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fee6d3f7805f4710800000000000000
+      internalID: 1679649730874240761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_121
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7971720ed3c0fc830800000000000000
+      internalID: 4093504046196266903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_122
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d6bb931a05caae0800000000000000
+      internalID: -1536764719451640511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_123
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25a8a81d6c258650800000000000000
+      internalID: 6234438106241082670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_124
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57c3c196bbe81f70800000000000000
+      internalID: 9158329011620005722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_125
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639d2752c6859f950800000000000000
+      internalID: 6483310360084535606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_126
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1f952ef9277b350800000000000000
+      internalID: 6032416256908980723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_127
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818407a886c162f00800000000000000
+      internalID: 1091591195008714776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_128
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe030375d92588e0800000000000000
+      internalID: -1691900088273400079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_129
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1613
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc6d193c62ad5e10800000000000000
+      internalID: 2188083579670326471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_130
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ec5f1f89d5dcb60800000000000000
+      internalID: 7767967843759803949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_131
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1423
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4708dcf4f34628c20800000000000000
+      internalID: 3207236107725799540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_132
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd002339c28b21a50800000000000000
+      internalID: 6490452514581905628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_133
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b32a38f8e8413170800000000000000
+      internalID: 8156380565578851250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_134
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba06fc1717d01190800000000000000
+      internalID: -7993652844312524098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_135
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1358
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914449c84333ef660800000000000000
+      internalID: 7421425536742999065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_136
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852ce13fd2a952370800000000000000
+      internalID: 8297207410643092056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_137
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b6ce4c1231b2640800000000000000
+      internalID: 5056156042412190622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_138
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913e4357ec36b08a0800000000000000
+      internalID: -6337862312213028071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_139
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1295
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601bcca0606264850800000000000000
+      internalID: 6360813331100250374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_140
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7179f92bcf2c27d0800000000000000
+      internalID: -2941923906950696580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_141
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1191145b8cc87c00800000000000000
+      internalID: 898693024443371804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_142
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1165
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4b67e7b71823840800000000000000
+      internalID: 5202362886969013442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_143
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1163
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a004ec2597d97850800000000000000
+      internalID: 6375363783222886560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_144
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1166
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace3f23f7101ffb00800000000000000
+      internalID: 864427348528676554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_145
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1168
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b857fa3506a781c40800000000000000
+      internalID: 5483267100463035787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_146
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1169
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c30cc3553217880800000000000000
+      internalID: -8615065763184624570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_147
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1100
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3f2bac413005bc0800000000000000
+      internalID: -3796531098038373462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_148
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1095
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b068c64cb250dada0800000000000000
+      internalID: -5932079448639896053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_149
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1101
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed04ebe6946b3e40800000000000000
+      internalID: 5637209957949771243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_150
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1104
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078c5b5a010af6ca0800000000000000
+      internalID: -6021418183410988944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_151
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1100
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f993987c69a6cd9d0800000000000000
+      internalID: -2748204476777547361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_152
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1037
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aaa1a4461a689120800000000000000
+      internalID: 2420801443584912035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_153
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1035
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8acf13254b0d740800000000000000
+      internalID: 5174834236967659736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_154
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1038
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d0d2ee9da02cdd0800000000000000
+      internalID: -2467397714725499640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_155
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1040
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fe887f58c91ff70800000000000000
+      internalID: 9219322011401645954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_156
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1041
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a79b64201c52d610800000000000000
+      internalID: 1644478038343915427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_157
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 904
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582b2a1121a123860800000000000000
+      internalID: 7508092193687646853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_158
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 904
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51fdd5ff487928a0800000000000000
+      internalID: -6329395516469808805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_159
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 913
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aebef8919498e870800000000000000
+      internalID: 8712376832206225058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_160
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f926391d5d21870800000000000000
+      internalID: 8652212930229739295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_161
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e167d00571f14370800000000000000
+      internalID: 8305184672675488230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_162
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541550fc5d1bd6f20800000000000000
+      internalID: 3417583224103457093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_163
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 844
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e540d8a46f314fbe0800000000000000
+      internalID: -1444507631945448354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_164
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 839
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ee25bc0b05ef660800000000000000
+      internalID: 7421457956208832058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_165
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 846
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c8cc3ff8832b010800000000000000
+      internalID: 1203086241383091216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_166
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8027ec494783400800000000000000
+      internalID: 304121157315070194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_167
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be757ee87d7c88c0800000000000000
+      internalID: -3995680811034247497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_168
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219d468a8e1574f30800000000000000
+      internalID: 4559703207435360530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_169
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 777
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e41addcd10d1bc0800000000000000
+      internalID: -3810887661562802672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_170
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 777
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10de58714909997a0800000000000000
+      internalID: -6369901232214643455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_171
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 785
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0775c7d14ba5eb300800000000000000
+      internalID: 269752757324109680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_172
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa684a1bf55a11380800000000000000
+      internalID: -9002232349716085073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_173
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47a4e336e8204a70800000000000000
+      internalID: 8809085840314902346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_174
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb4769d9e38cba30800000000000000
+      internalID: 4232402790219467705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_175
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe13cea468ec2a1b0800000000000000
+      internalID: -5646723906591247889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_176
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf40bcc38b87c8a70800000000000000
+      internalID: 8830565702055953659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_177
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0319c68139b70d0800000000000000
+      internalID: -3423981358575177484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_178
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccae1e5c2a2e4300800000000000000
+      internalID: 238174200343211209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_179
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e768df616a75550800000000000000
+      internalID: 6149566433870642734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_180
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91ee797d7baf9ff0800000000000000
+      internalID: -27114517343313510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_181
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fc5be90f7de7480800000000000000
+      internalID: -8899438385182683239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_182
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64cecfe60008f4e0800000000000000
+      internalID: -1947806809044630417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_183
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a950a83069e07e40800000000000000
+      internalID: 5652274131826137511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_184
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12712af7c2c7b1780800000000000000
+      internalID: -8711232523656358111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_185
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e741f5a60af1c20800000000000000
+      internalID: 3179436240669015665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_186
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7666a1267e4340910800000000000000
+      internalID: 1802623919243028071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_187
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7d43568dc2d19c0800000000000000
+      internalID: -3954955589838907432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_188
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b15999cd12b3b540800000000000000
+      internalID: 5022553850454299065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_189
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc74e7ecfb3a13f30800000000000000
+      internalID: 4553600742446745548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_190
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e955bc10a48901c0800000000000000
+      internalID: -4536949326387783192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_191
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d6daba629b7fb40800000000000000
+      internalID: 5474047447832292724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_192
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2573dcb9748ec490800000000000000
+      internalID: -7724090652499938004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_193
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2a1fe6671261280800000000000000
+      internalID: -9073027606740098337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_194
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e421b3e789f1d7000800000000000000
+      internalID: 35219111902122574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_195
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b88877033223a5d0800000000000000
+      internalID: -3052558519863048008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_196
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a053fdc144cff4890800000000000000
+      internalID: -7471475887311997686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_197
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95fcd3a83ec87300800000000000000
+      internalID: 250176521981719963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_198
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c01e487f6c347d0800000000000000
+      internalID: -2935283765726868336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_199
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21dee52bdb8154c40800000000000000
+      internalID: 5495826123296009490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_200
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d82635bb3638450800000000000000
+      internalID: 6089820777344044369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_201
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b16a81d3a3281940800000000000000
+      internalID: 5266998950711943603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_202
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5f453253b0531c0800000000000000
+      internalID: -4524697927769852456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_203
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d786602a002abad0800000000000000
+      internalID: -2685798999907727404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_204
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388274da768868560800000000000000
+      internalID: 7315684623580080259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_205
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4c362c7fdb16dc0800000000000000
+      internalID: -3647425351377500953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_206
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d7776a1a2083f10800000000000000
+      internalID: 2249550907177401643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_207
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c033e2c99c76663c0800000000000000
+      internalID: -4366688673082756340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_208
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01160b66780312720800000000000000
+      internalID: 2819588199812194576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_209
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c242e3b126bf7d0800000000000000
+      internalID: -2883603267254473585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_210
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb08f6b3f8b65b380800000000000000
+      internalID: -8956134021034704706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_211
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb784e815916bdec0800000000000000
+      internalID: -3541129389001111621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_212
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9736db2925bf78c30800000000000000
+      internalID: 4361731096199390073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_213
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5afc4aa7adc45d0800000000000000
+      internalID: -3076844225114954277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_214
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa671819f29b30b0800000000000000
+      internalID: -5747838900859606363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_215
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90383f8c97e6e2a90800000000000000
+      internalID: -7336805273598459127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_216
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede06cf8411b56070800000000000000
+      internalID: 8099074206765289182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_217
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4419100c4796aa1a0800000000000000
+      internalID: -6797504737403891388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_218
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9fc696d1f00bf190800000000000000
+      internalID: -7927741680368300129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_219
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6384605bacf3d00800000000000000
+      internalID: 954704524869121724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_220
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2502f0934cbe850800000000000000
+      internalID: 6407430644210619061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_221
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a4f83f74c0ab3b0800000000000000
+      internalID: -5496066892083803636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_222
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c756f18018c6d06a0800000000000000
+      internalID: -6481404987273419396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_223
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe801d84235fefb0800000000000000
+      internalID: -4616379676580868362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_224
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b441ecbbdfc3ed0800000000000000
+      internalID: -2432790715628762228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_225
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dbd72172c7eecd0800000000000000
+      internalID: -2526945833652470465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_226
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af487b8292ec5680800000000000000
+      internalID: -8764881655736807511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_227
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8daf4feef11175f60800000000000000
+      internalID: 8022900090034518744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_228
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a894f20be9de98a30800000000000000
+      internalID: 4218163791825684874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_229
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6e85a60caeacfb0800000000000000
+      internalID: -4626627555030931756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_230
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0796e27e38df4b70800000000000000
+      internalID: 8885558352552564491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_231
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacae5151290b5e40800000000000000
+      internalID: 5646116596542778540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_232
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9031829af312243a0800000000000000
+      internalID: -6682742339759762679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_233
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d649056f4471800800000000000000
+      internalID: 583010501472316708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_234
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9928e99d07b713b0800000000000000
+      internalID: -5541759547411519075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_235
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e13bd86e48a6e00800000000000000
+      internalID: 1038788789816991245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_236
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f083409a8d9995130800000000000000
+      internalID: 3556042536613328911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_237
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bec54ae75a70dac0800000000000000
+      internalID: -3832428764881105226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_238
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c41513999ace9de0800000000000000
+      internalID: -1324398479453907770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_239
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad236f446f9a830a0800000000000000
+      internalID: -6901579553761250598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_240
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2475a8d1c267b4940800000000000000
+      internalID: 5281444919868282690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_241
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003e5139f7ed06a20800000000000000
+      internalID: 3053685186867094272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_242
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00070e5d3682e8c20800000000000000
+      internalID: 3210547993616871424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_243
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fb9050c81788d90800000000000000
+      internalID: -7095296366728331466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_244
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e698f370d826f30800000000000000
+      internalID: 4567368034377362973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_245
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54562da97dcfb9d90800000000000000
+      internalID: -7089795185419066043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_246
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b404c1ccfb7c3fc0800000000000000
+      internalID: -3513797283743005513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_247
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ef527671d519d20800000000000000
+      internalID: 3283507958425976455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_248
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6904f853c7bec96c0800000000000000
+      internalID: -4135171439125905258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_249
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c827f7014edb952a0800000000000000
+      internalID: -6748153779410996596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_250
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b8ffb069db1a690800000000000000
+      internalID: -7592579044625904842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_251
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589923d08a2be7ca0800000000000000
+      internalID: -6017175617274734203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_252
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79300c4cee711490800000000000000
+      internalID: -7777295528139671173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_253
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94413fa4b08dd8ec0800000000000000
+      internalID: -3562954187166510007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_254
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa5f14e770c16360800000000000000
+      internalID: 7161216503656700662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: violet_255
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d1929cd6480a160800000000000000
+      internalID: 7034768225013931285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      violet_0: -8637307958777317588
+      violet_1: -3756695647257517326
+      violet_10: 3215540054555369831
+      violet_100: -1676302440314252511
+      violet_101: -3732670625265456482
+      violet_102: 2000354936407435413
+      violet_103: -5454650439479176946
+      violet_104: -4232180509060912051
+      violet_105: -2180532672811538513
+      violet_106: -2154705228216431605
+      violet_107: 2482565348390781814
+      violet_108: -8935438214466709270
+      violet_109: -4622444153426477419
+      violet_11: -4252968047016204909
+      violet_110: 116141704870649974
+      violet_111: -283083710878031136
+      violet_112: -6777189758022425708
+      violet_113: 3674992593281098622
+      violet_114: 6239584658279910284
+      violet_115: 5925270031742732993
+      violet_116: -866297839312328895
+      violet_117: 9012325523330319212
+      violet_118: -6580301033195387771
+      violet_119: 7330186787418435983
+      violet_12: 195837330352444327
+      violet_120: 1679649730874240761
+      violet_121: 4093504046196266903
+      violet_122: -1536764719451640511
+      violet_123: 6234438106241082670
+      violet_124: 9158329011620005722
+      violet_125: 6483310360084535606
+      violet_126: 6032416256908980723
+      violet_127: 1091591195008714776
+      violet_128: -1691900088273400079
+      violet_129: 2188083579670326471
+      violet_13: -784367629241432457
+      violet_130: 7767967843759803949
+      violet_131: 3207236107725799540
+      violet_132: 6490452514581905628
+      violet_133: 8156380565578851250
+      violet_134: -7993652844312524098
+      violet_135: 7421425536742999065
+      violet_136: 8297207410643092056
+      violet_137: 5056156042412190622
+      violet_138: -6337862312213028071
+      violet_139: 6360813331100250374
+      violet_14: 6828710917153474121
+      violet_140: -2941923906950696580
+      violet_141: 898693024443371804
+      violet_142: 5202362886969013442
+      violet_143: 6375363783222886560
+      violet_144: 864427348528676554
+      violet_145: 5483267100463035787
+      violet_146: -8615065763184624570
+      violet_147: -3796531098038373462
+      violet_148: -5932079448639896053
+      violet_149: 5637209957949771243
+      violet_15: -2655187916399178614
+      violet_150: -6021418183410988944
+      violet_151: -2748204476777547361
+      violet_152: 2420801443584912035
+      violet_153: 5174834236967659736
+      violet_154: -2467397714725499640
+      violet_155: 9219322011401645954
+      violet_156: 1644478038343915427
+      violet_157: 7508092193687646853
+      violet_158: -6329395516469808805
+      violet_159: 8712376832206225058
+      violet_16: -1091366677471842540
+      violet_160: 8652212930229739295
+      violet_161: 8305184672675488230
+      violet_162: 3417583224103457093
+      violet_163: -1444507631945448354
+      violet_164: 7421457956208832058
+      violet_165: 1203086241383091216
+      violet_166: 304121157315070194
+      violet_167: -3995680811034247497
+      violet_168: 4559703207435360530
+      violet_169: -3810887661562802672
+      violet_17: 8160480120838223539
+      violet_170: -6369901232214643455
+      violet_171: 269752757324109680
+      violet_172: -9002232349716085073
+      violet_173: 8809085840314902346
+      violet_174: 4232402790219467705
+      violet_175: -5646723906591247889
+      violet_176: 8830565702055953659
+      violet_177: -3423981358575177484
+      violet_178: 238174200343211209
+      violet_179: 6149566433870642734
+      violet_18: -2745700247752897509
+      violet_180: -27114517343313510
+      violet_181: -8899438385182683239
+      violet_182: -1947806809044630417
+      violet_183: 5652274131826137511
+      violet_184: -8711232523656358111
+      violet_185: 3179436240669015665
+      violet_186: 1802623919243028071
+      violet_187: -3954955589838907432
+      violet_188: 5022553850454299065
+      violet_189: 4553600742446745548
+      violet_19: -2585558130690870346
+      violet_190: -4536949326387783192
+      violet_191: 5474047447832292724
+      violet_192: -7724090652499938004
+      violet_193: -9073027606740098337
+      violet_194: 35219111902122574
+      violet_195: -3052558519863048008
+      violet_196: -7471475887311997686
+      violet_197: 250176521981719963
+      violet_198: -2935283765726868336
+      violet_199: 5495826123296009490
+      violet_2: 7384670932655517085
+      violet_20: 7650291483771506567
+      violet_200: 6089820777344044369
+      violet_201: 5266998950711943603
+      violet_202: -4524697927769852456
+      violet_203: -2685798999907727404
+      violet_204: 7315684623580080259
+      violet_205: -3647425351377500953
+      violet_206: 2249550907177401643
+      violet_207: -4366688673082756340
+      violet_208: 2819588199812194576
+      violet_209: -2883603267254473585
+      violet_21: -6651638286157459994
+      violet_210: -8956134021034704706
+      violet_211: -3541129389001111621
+      violet_212: 4361731096199390073
+      violet_213: -3076844225114954277
+      violet_214: -5747838900859606363
+      violet_215: -7336805273598459127
+      violet_216: 8099074206765289182
+      violet_217: -6797504737403891388
+      violet_218: -7927741680368300129
+      violet_219: 954704524869121724
+      violet_22: -6661315032553643377
+      violet_220: 6407430644210619061
+      violet_221: -5496066892083803636
+      violet_222: -6481404987273419396
+      violet_223: -4616379676580868362
+      violet_224: -2432790715628762228
+      violet_225: -2526945833652470465
+      violet_226: -8764881655736807511
+      violet_227: 8022900090034518744
+      violet_228: 4218163791825684874
+      violet_229: -4626627555030931756
+      violet_23: 8754751051155773961
+      violet_230: 8885558352552564491
+      violet_231: 5646116596542778540
+      violet_232: -6682742339759762679
+      violet_233: 583010501472316708
+      violet_234: -5541759547411519075
+      violet_235: 1038788789816991245
+      violet_236: 3556042536613328911
+      violet_237: -3832428764881105226
+      violet_238: -1324398479453907770
+      violet_239: -6901579553761250598
+      violet_24: -5382472368591276625
+      violet_240: 5281444919868282690
+      violet_241: 3053685186867094272
+      violet_242: 3210547993616871424
+      violet_243: -7095296366728331466
+      violet_244: 4567368034377362973
+      violet_245: -7089795185419066043
+      violet_246: -3513797283743005513
+      violet_247: 3283507958425976455
+      violet_248: -4135171439125905258
+      violet_249: -6748153779410996596
+      violet_25: -5488523075047620259
+      violet_250: -7592579044625904842
+      violet_251: -6017175617274734203
+      violet_252: -7777295528139671173
+      violet_253: -3562954187166510007
+      violet_254: 7161216503656700662
+      violet_255: 7034768225013931285
+      violet_26: 2138496575602545890
+      violet_27: 1334450155936525237
+      violet_28: 4954928340955215104
+      violet_29: -6691343384083980538
+      violet_3: -5956214865370139221
+      violet_30: -5421265344086197160
+      violet_31: 6228298481663769536
+      violet_32: -8035046481236526452
+      violet_33: 2834842853193958265
+      violet_34: -7725086310221944641
+      violet_35: -7610886689563906682
+      violet_36: -3496427746123569545
+      violet_37: 7616015153865706098
+      violet_38: 4765770104573357834
+      violet_39: -515772733050955310
+      violet_4: 3834981366710094643
+      violet_40: 8102430584297603723
+      violet_41: 537017030585878362
+      violet_42: -266206579634699034
+      violet_43: 8327996495710739425
+      violet_44: -2501606311061291607
+      violet_45: 2217704103381319891
+      violet_46: 8777242480829478107
+      violet_47: -8999256293320620284
+      violet_48: 7567896530180470841
+      violet_49: 1621147740197305362
+      violet_5: -605739332801647099
+      violet_50: 9128095254906335194
+      violet_51: 7363985466076857410
+      violet_52: -2823404215975899319
+      violet_53: 3165476659014850672
+      violet_54: -6901738666756273819
+      violet_55: -3222090005086309191
+      violet_56: 3280999893366117930
+      violet_57: -5821724657001499240
+      violet_58: 5926956880506645932
+      violet_59: 4671301337398451993
+      violet_6: 4890141615381563553
+      violet_60: -4524244884151979958
+      violet_61: 2731543111988775829
+      violet_62: 6037025782355629385
+      violet_63: -4620869959445302653
+      violet_64: -3781140582738037385
+      violet_65: 3078441551211114416
+      violet_66: -8816683880271406720
+      violet_67: -1379451158096015269
+      violet_68: 157214853611051177
+      violet_69: 7287472866260960574
+      violet_7: -7845776066353735085
+      violet_70: 4328048589444220007
+      violet_71: 961240609404014046
+      violet_72: 3487242305969299945
+      violet_73: 8684157133016452234
+      violet_74: -2390951678236947181
+      violet_75: 7072507925500956814
+      violet_76: -8292189217192820671
+      violet_77: -6666460767085701202
+      violet_78: -6248279407823743616
+      violet_79: 6684022773891225306
+      violet_8: -3003984571688513288
+      violet_80: -2291422701157044819
+      violet_81: 460467877287428115
+      violet_82: -3617050251996493908
+      violet_83: 6381804746936526603
+      violet_84: -2608093772858452504
+      violet_85: -835089025346961506
+      violet_86: 8388837647659543216
+      violet_87: 8009520521309508769
+      violet_88: 6059194021781648917
+      violet_89: 2802963488908721695
+      violet_9: -3760232965562553488
+      violet_90: 20108118270429948
+      violet_91: 1603791501510537220
+      violet_92: 4541649804469647973
+      violet_93: -2502719624722724399
+      violet_94: 4104946126621001632
+      violet_95: 1229974428658892266
+      violet_96: -4607800279456862336
+      violet_97: 5778041188555602457
+      violet_98: -9189248132209272595
+      violet_99: 3592679082312935441
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

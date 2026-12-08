@@ -1,0 +1,6773 @@
+fileFormatVersion: 2
+guid: 8cebf652e51f9d34db1184112704e737
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2411078748178230296
+    second: blonde_0
+  - first:
+      213: -7839063486855099544
+    second: blonde_1
+  - first:
+      213: -8142402356097782105
+    second: blonde_2
+  - first:
+      213: -6166850058117430302
+    second: blonde_3
+  - first:
+      213: -7647337691204697921
+    second: blonde_4
+  - first:
+      213: 7799303452296018324
+    second: blonde_5
+  - first:
+      213: 7422936937357593843
+    second: blonde_6
+  - first:
+      213: 4416757017469272481
+    second: blonde_7
+  - first:
+      213: -6699702089346407686
+    second: blonde_8
+  - first:
+      213: 3579223212906819359
+    second: blonde_9
+  - first:
+      213: -5321314570814456358
+    second: blonde_10
+  - first:
+      213: -4298538196839804887
+    second: blonde_11
+  - first:
+      213: 4469889362106438447
+    second: blonde_12
+  - first:
+      213: 7707271676491851744
+    second: blonde_13
+  - first:
+      213: 452041130043393515
+    second: blonde_14
+  - first:
+      213: 5660040681523675227
+    second: blonde_15
+  - first:
+      213: -1315493752475804821
+    second: blonde_16
+  - first:
+      213: 2022770280360002931
+    second: blonde_17
+  - first:
+      213: 7404184061318310901
+    second: blonde_18
+  - first:
+      213: 5267626312822284907
+    second: blonde_19
+  - first:
+      213: -4016980030413909816
+    second: blonde_20
+  - first:
+      213: 762689456043950569
+    second: blonde_21
+  - first:
+      213: 8645234339005341237
+    second: blonde_22
+  - first:
+      213: 7357520215966769961
+    second: blonde_23
+  - first:
+      213: -4502451834987958065
+    second: blonde_24
+  - first:
+      213: 7382601243420064322
+    second: blonde_25
+  - first:
+      213: -6192415691312621333
+    second: blonde_26
+  - first:
+      213: -2826007019837497183
+    second: blonde_27
+  - first:
+      213: 1676943560194271070
+    second: blonde_28
+  - first:
+      213: -258128169341989663
+    second: blonde_29
+  - first:
+      213: 6049709660228918440
+    second: blonde_30
+  - first:
+      213: -6334203474757914846
+    second: blonde_31
+  - first:
+      213: 223288925479850947
+    second: blonde_32
+  - first:
+      213: -2789163108360183069
+    second: blonde_33
+  - first:
+      213: -2408255263515852340
+    second: blonde_34
+  - first:
+      213: 8127062864476477640
+    second: blonde_35
+  - first:
+      213: 1226371742643256125
+    second: blonde_36
+  - first:
+      213: -7459423014294726324
+    second: blonde_37
+  - first:
+      213: -1172691824547594828
+    second: blonde_38
+  - first:
+      213: 7276025041012003633
+    second: blonde_39
+  - first:
+      213: 1697429710746874708
+    second: blonde_40
+  - first:
+      213: 3631973322739899620
+    second: blonde_41
+  - first:
+      213: -3778955917266730387
+    second: blonde_42
+  - first:
+      213: 3957661975459610017
+    second: blonde_43
+  - first:
+      213: -9199935656178774564
+    second: blonde_44
+  - first:
+      213: -5645736587017615689
+    second: blonde_45
+  - first:
+      213: -321824845349010109
+    second: blonde_46
+  - first:
+      213: -4568333325621739830
+    second: blonde_47
+  - first:
+      213: 2211765034591873780
+    second: blonde_48
+  - first:
+      213: 4040728054089517512
+    second: blonde_49
+  - first:
+      213: -2490624790808856526
+    second: blonde_50
+  - first:
+      213: 313521978602760769
+    second: blonde_51
+  - first:
+      213: -5841024436807571086
+    second: blonde_52
+  - first:
+      213: -7458236374707076284
+    second: blonde_53
+  - first:
+      213: -8931634336796182859
+    second: blonde_54
+  - first:
+      213: -3626358725557930120
+    second: blonde_55
+  - first:
+      213: 7731661391312699763
+    second: blonde_56
+  - first:
+      213: -117108558653090954
+    second: blonde_57
+  - first:
+      213: 8441079161709728306
+    second: blonde_58
+  - first:
+      213: 1981908304823818673
+    second: blonde_59
+  - first:
+      213: 7495025501254548657
+    second: blonde_60
+  - first:
+      213: 774427358267079468
+    second: blonde_61
+  - first:
+      213: 4589609317257657256
+    second: blonde_62
+  - first:
+      213: -2010650558075550648
+    second: blonde_63
+  - first:
+      213: 7621023791824362048
+    second: blonde_64
+  - first:
+      213: 1960910533222754167
+    second: blonde_65
+  - first:
+      213: 3626434822383665457
+    second: blonde_66
+  - first:
+      213: -6405261551300884559
+    second: blonde_67
+  - first:
+      213: -5857391992877837200
+    second: blonde_68
+  - first:
+      213: -5463621847087267755
+    second: blonde_69
+  - first:
+      213: 1709297818937689460
+    second: blonde_70
+  - first:
+      213: 5805952107616724185
+    second: blonde_71
+  - first:
+      213: 4978711626438425665
+    second: blonde_72
+  - first:
+      213: -912961577212395371
+    second: blonde_73
+  - first:
+      213: 6601469155848887807
+    second: blonde_74
+  - first:
+      213: -8198087155812079551
+    second: blonde_75
+  - first:
+      213: 1411046065631406350
+    second: blonde_76
+  - first:
+      213: 4270743357164112729
+    second: blonde_77
+  - first:
+      213: 4005344839501644947
+    second: blonde_78
+  - first:
+      213: 4669068480371863824
+    second: blonde_79
+  - first:
+      213: -794752115596975202
+    second: blonde_80
+  - first:
+      213: 1800414365283159668
+    second: blonde_81
+  - first:
+      213: -5599680009708749561
+    second: blonde_82
+  - first:
+      213: 3237258299573164733
+    second: blonde_83
+  - first:
+      213: -2691436714633034648
+    second: blonde_84
+  - first:
+      213: -7769494125235428338
+    second: blonde_85
+  - first:
+      213: -3432010184640820539
+    second: blonde_86
+  - first:
+      213: 3989277866963662707
+    second: blonde_87
+  - first:
+      213: 1377088878630234376
+    second: blonde_88
+  - first:
+      213: -7262736190868369427
+    second: blonde_89
+  - first:
+      213: 2618730545790377942
+    second: blonde_90
+  - first:
+      213: -4951898447241680122
+    second: blonde_91
+  - first:
+      213: 8683233541083554283
+    second: blonde_92
+  - first:
+      213: 3795888935697636471
+    second: blonde_93
+  - first:
+      213: 4780991913475631608
+    second: blonde_94
+  - first:
+      213: 2477292892495884234
+    second: blonde_95
+  - first:
+      213: -2149355966268217911
+    second: blonde_96
+  - first:
+      213: -3784149632792953041
+    second: blonde_97
+  - first:
+      213: 3743818123350547433
+    second: blonde_98
+  - first:
+      213: -5706267667212885318
+    second: blonde_99
+  - first:
+      213: -6290106433176767478
+    second: blonde_100
+  - first:
+      213: -4435115393819459855
+    second: blonde_101
+  - first:
+      213: -3198204789581684808
+    second: blonde_102
+  - first:
+      213: -9181936806025568826
+    second: blonde_103
+  - first:
+      213: -2334482603437903304
+    second: blonde_104
+  - first:
+      213: -4474832643094441490
+    second: blonde_105
+  - first:
+      213: 7960082494842261503
+    second: blonde_106
+  - first:
+      213: 8169623004425336380
+    second: blonde_107
+  - first:
+      213: -8719058046176585207
+    second: blonde_108
+  - first:
+      213: 7592742628811667959
+    second: blonde_109
+  - first:
+      213: -3576431439161959889
+    second: blonde_110
+  - first:
+      213: 1559406913116715190
+    second: blonde_111
+  - first:
+      213: 537977280429617420
+    second: blonde_112
+  - first:
+      213: -8550279250744710368
+    second: blonde_113
+  - first:
+      213: 1064666479338842103
+    second: blonde_114
+  - first:
+      213: -1985977737574595880
+    second: blonde_115
+  - first:
+      213: 8488244679293208149
+    second: blonde_116
+  - first:
+      213: 7455710994607575317
+    second: blonde_117
+  - first:
+      213: -5950526412732166517
+    second: blonde_118
+  - first:
+      213: -1853782010413722992
+    second: blonde_119
+  - first:
+      213: 2887499906460655215
+    second: blonde_120
+  - first:
+      213: -8331514593970949504
+    second: blonde_121
+  - first:
+      213: 4564279639970048997
+    second: blonde_122
+  - first:
+      213: -4450225851305961714
+    second: blonde_123
+  - first:
+      213: -2752864163129865985
+    second: blonde_124
+  - first:
+      213: 31986318371488674
+    second: blonde_125
+  - first:
+      213: -7960569951101353272
+    second: blonde_126
+  - first:
+      213: 4195391679754610611
+    second: blonde_127
+  - first:
+      213: 3463633072363665830
+    second: blonde_128
+  - first:
+      213: 7327021078418675088
+    second: blonde_129
+  - first:
+      213: -5585026559711018674
+    second: blonde_130
+  - first:
+      213: 8589945992997203741
+    second: blonde_131
+  - first:
+      213: -2756517889498125943
+    second: blonde_132
+  - first:
+      213: -9137261596916388054
+    second: blonde_133
+  - first:
+      213: 801648144324392687
+    second: blonde_134
+  - first:
+      213: 5118058862472654294
+    second: blonde_135
+  - first:
+      213: 7068253603728358497
+    second: blonde_136
+  - first:
+      213: 1099416641368190352
+    second: blonde_137
+  - first:
+      213: -8402240387963065631
+    second: blonde_138
+  - first:
+      213: 8563499515474645639
+    second: blonde_139
+  - first:
+      213: -3845785417739534375
+    second: blonde_140
+  - first:
+      213: -5732698536488965395
+    second: blonde_141
+  - first:
+      213: -8889728227370283014
+    second: blonde_142
+  - first:
+      213: 3296292811543698586
+    second: blonde_143
+  - first:
+      213: -442112934763364135
+    second: blonde_144
+  - first:
+      213: -9130601941595738577
+    second: blonde_145
+  - first:
+      213: 1212604130683572739
+    second: blonde_146
+  - first:
+      213: 5864546506983129242
+    second: blonde_147
+  - first:
+      213: -303830661947655639
+    second: blonde_148
+  - first:
+      213: 6860257863021087483
+    second: blonde_149
+  - first:
+      213: -8306577462088322612
+    second: blonde_150
+  - first:
+      213: -275407397141848494
+    second: blonde_151
+  - first:
+      213: -3308878327019889296
+    second: blonde_152
+  - first:
+      213: -4059113665156514826
+    second: blonde_153
+  - first:
+      213: 5728269841439296363
+    second: blonde_154
+  - first:
+      213: 6587428498158838271
+    second: blonde_155
+  - first:
+      213: -3389742107161728523
+    second: blonde_156
+  - first:
+      213: 4461551367500770877
+    second: blonde_157
+  - first:
+      213: 8147347436609981806
+    second: blonde_158
+  - first:
+      213: 4598208515571684968
+    second: blonde_159
+  - first:
+      213: 3641461179209606429
+    second: blonde_160
+  - first:
+      213: 5650275947913356371
+    second: blonde_161
+  - first:
+      213: -1584086780899500161
+    second: blonde_162
+  - first:
+      213: -4418887435747288028
+    second: blonde_163
+  - first:
+      213: -1427364151689486511
+    second: blonde_164
+  - first:
+      213: 6588275193127002494
+    second: blonde_165
+  - first:
+      213: 2972753374939203592
+    second: blonde_166
+  - first:
+      213: -4827918078079280757
+    second: blonde_167
+  - first:
+      213: -3622778774657714071
+    second: blonde_168
+  - first:
+      213: -4412977514852651521
+    second: blonde_169
+  - first:
+      213: 3721008198409181885
+    second: blonde_170
+  - first:
+      213: 1579670776006040123
+    second: blonde_171
+  - first:
+      213: 7970320153009421714
+    second: blonde_172
+  - first:
+      213: -693722605998475663
+    second: blonde_173
+  - first:
+      213: -8697118918232279983
+    second: blonde_174
+  - first:
+      213: 1559175863828296788
+    second: blonde_175
+  - first:
+      213: 5413880510939254216
+    second: blonde_176
+  - first:
+      213: 8447534626304321028
+    second: blonde_177
+  - first:
+      213: -7001085411100588833
+    second: blonde_178
+  - first:
+      213: -8197530644581854159
+    second: blonde_179
+  - first:
+      213: -5348405402194610661
+    second: blonde_180
+  - first:
+      213: 3690622987845373180
+    second: blonde_181
+  - first:
+      213: -5730160163559653037
+    second: blonde_182
+  - first:
+      213: -914940485243580282
+    second: blonde_183
+  - first:
+      213: -5621750443253669566
+    second: blonde_184
+  - first:
+      213: -3131096625350068898
+    second: blonde_185
+  - first:
+      213: 7140238629791338382
+    second: blonde_186
+  - first:
+      213: 8009107443394491189
+    second: blonde_187
+  - first:
+      213: 3411827592037677062
+    second: blonde_188
+  - first:
+      213: 7617319968129392129
+    second: blonde_189
+  - first:
+      213: -8588459924139196310
+    second: blonde_190
+  - first:
+      213: 55626262209915874
+    second: blonde_191
+  - first:
+      213: -5874986766646380161
+    second: blonde_192
+  - first:
+      213: -8800235960681032895
+    second: blonde_193
+  - first:
+      213: -6670627765074816563
+    second: blonde_194
+  - first:
+      213: 4110785039470493268
+    second: blonde_195
+  - first:
+      213: -1720920867712788638
+    second: blonde_196
+  - first:
+      213: 4652821521291720573
+    second: blonde_197
+  - first:
+      213: -3224627357779371256
+    second: blonde_198
+  - first:
+      213: -5468174787736953842
+    second: blonde_199
+  - first:
+      213: -7715171487204825045
+    second: blonde_200
+  - first:
+      213: -4591654980326644953
+    second: blonde_201
+  - first:
+      213: -3472815659519002700
+    second: blonde_202
+  - first:
+      213: -8607344114611967542
+    second: blonde_203
+  - first:
+      213: 719140295100453938
+    second: blonde_204
+  - first:
+      213: 4129483457403177644
+    second: blonde_205
+  - first:
+      213: -8625597510924761396
+    second: blonde_206
+  - first:
+      213: -2658489422342077415
+    second: blonde_207
+  - first:
+      213: 375683777191869027
+    second: blonde_208
+  - first:
+      213: -2391545511479962783
+    second: blonde_209
+  - first:
+      213: -8223235483724359640
+    second: blonde_210
+  - first:
+      213: 2059949069260818536
+    second: blonde_211
+  - first:
+      213: -6775487074771603016
+    second: blonde_212
+  - first:
+      213: 6804934247888285998
+    second: blonde_213
+  - first:
+      213: 5933014880564799955
+    second: blonde_214
+  - first:
+      213: 4177033089778083074
+    second: blonde_215
+  - first:
+      213: -2092931867111578595
+    second: blonde_216
+  - first:
+      213: -491939029460689287
+    second: blonde_217
+  - first:
+      213: -8998586175666340484
+    second: blonde_218
+  - first:
+      213: 4806429163341236956
+    second: blonde_219
+  - first:
+      213: -434876626480437745
+    second: blonde_220
+  - first:
+      213: 6178516500956466777
+    second: blonde_221
+  - first:
+      213: 2805308008601657101
+    second: blonde_222
+  - first:
+      213: 7193564212612127260
+    second: blonde_223
+  - first:
+      213: 8327064030892893853
+    second: blonde_224
+  - first:
+      213: 8048844086527087211
+    second: blonde_225
+  - first:
+      213: 8673881304969802827
+    second: blonde_226
+  - first:
+      213: -4416107402812596916
+    second: blonde_227
+  - first:
+      213: -2931493904492479401
+    second: blonde_228
+  - first:
+      213: 4530028340905695893
+    second: blonde_229
+  - first:
+      213: 8506436188482685857
+    second: blonde_230
+  - first:
+      213: -6960060289282490668
+    second: blonde_231
+  - first:
+      213: 4518962241114748472
+    second: blonde_232
+  - first:
+      213: -2591232705651655436
+    second: blonde_233
+  - first:
+      213: -9128371809021850126
+    second: blonde_234
+  - first:
+      213: -8921953073427241808
+    second: blonde_235
+  - first:
+      213: -3864135625202175544
+    second: blonde_236
+  - first:
+      213: -8336687823638309307
+    second: blonde_237
+  - first:
+      213: 2723997649350125751
+    second: blonde_238
+  - first:
+      213: -8610544417360916245
+    second: blonde_239
+  - first:
+      213: -1496839753619971454
+    second: blonde_240
+  - first:
+      213: -1555359667702306225
+    second: blonde_241
+  - first:
+      213: 5650139062754147495
+    second: blonde_242
+  - first:
+      213: -8397113638072557654
+    second: blonde_243
+  - first:
+      213: 8326554971429565707
+    second: blonde_244
+  - first:
+      213: 5009621508481194344
+    second: blonde_245
+  - first:
+      213: -6075958786529446995
+    second: blonde_246
+  - first:
+      213: -1008812037383984416
+    second: blonde_247
+  - first:
+      213: -8872396319080384413
+    second: blonde_248
+  - first:
+      213: 3033765907818678053
+    second: blonde_249
+  - first:
+      213: 5607150430507689019
+    second: blonde_250
+  - first:
+      213: 2856733600896660591
+    second: blonde_251
+  - first:
+      213: 5020543143047811826
+    second: blonde_252
+  - first:
+      213: -6701265626573460189
+    second: blonde_253
+  - first:
+      213: 7080088464759614444
+    second: blonde_254
+  - first:
+      213: 3121371442503634670
+    second: blonde_255
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blonde_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3d75927a02a8ed0800000000000000
+      internalID: -2411078748178230296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b4446ba4d063390800000000000000
+      internalID: -7839063486855099544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_2
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aeec7a8230600f80800000000000000
+      internalID: -8142402356097782105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_3
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e340d6ab82fa6aa0800000000000000
+      internalID: -6166850058117430302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_4
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0c94e13e23fd590800000000000000
+      internalID: -7647337691204697921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_5
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499f499da21bc3c60800000000000000
+      internalID: 7799303452296018324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_6
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc435de0d1930760800000000000000
+      internalID: 7422936937357593843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_7
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1487d3b197b4d30800000000000000
+      internalID: 4416757017469272481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2a09f3270e503a0800000000000000
+      internalID: -6699702089346407686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_9
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fa4217c84fba130800000000000000
+      internalID: 3579223212906819359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_10
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add7e746794e626b0800000000000000
+      internalID: -5321314570814456358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_11
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9205aebd8468854c0800000000000000
+      internalID: -4298538196839804887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_12
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23d6ad31bc380e30800000000000000
+      internalID: 4469889362106438447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_13
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7e9b041cab5fa60800000000000000
+      internalID: 7707271676491851744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be54a144309f54600800000000000000
+      internalID: 452041130043393515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_15
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b508a7cf2018c8e40800000000000000
+      internalID: 5660040681523675227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_16
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b1f63e66d6ebde0800000000000000
+      internalID: -1315493752475804821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_17
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37543175ad2521c10800000000000000
+      internalID: 2022770280360002931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_18
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbac7abc22f0c660800000000000000
+      internalID: 7404184061318310901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_19
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62e541f83e5a1940800000000000000
+      internalID: 5267626312822284907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_20
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c05759f1f1d048c0800000000000000
+      internalID: -4016980030413909816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_21
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e18f65f40e959a00800000000000000
+      internalID: 762689456043950569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_22
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e1c60b3da0af770800000000000000
+      internalID: 8645234339005341237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_23
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923647497a92b1660800000000000000
+      internalID: 7357520215966769961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_24
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0bc3d39e31481c0800000000000000
+      internalID: -4502451834987958065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_25
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24af86857b4447660800000000000000
+      internalID: 7382601243420064322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_26
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be891c1dcbe101aa0800000000000000
+      internalID: -6192415691312621333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_27
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a063d9969108c8d0800000000000000
+      internalID: -2826007019837497183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_28
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5722cd7843b54710800000000000000
+      internalID: 1676943560194271070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_29
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec49df2cc1fa6cf0800000000000000
+      internalID: -258128169341989663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_30
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac913c12e2e4f350800000000000000
+      internalID: 6049709660228918440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_31
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f6200ff736818a0800000000000000
+      internalID: -6334203474757914846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_32
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3518d3818491300800000000000000
+      internalID: 223288925479850947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_33
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e221993ee6ea49d0800000000000000
+      internalID: -2789163108360183069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_34
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc14ca9e898249ed0800000000000000
+      internalID: -2408255263515852340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_35
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c89360cd9029c070800000000000000
+      internalID: 8127062864476477640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_36
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bf3d23a92f40110800000000000000
+      internalID: 1226371742643256125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_37
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49d69b4a4eca7890800000000000000
+      internalID: -7459423014294726324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_38
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdf5deaff2c9bfe0800000000000000
+      internalID: -1172691824547594828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_39
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1331e5a8932a9f460800000000000000
+      internalID: 7276025041012003633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_40
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453f24c145b7e8710800000000000000
+      internalID: 1697429710746874708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_41
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec5b977e7c576230800000000000000
+      internalID: 3631973322739899620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_42
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62c4717d937e8bc0800000000000000
+      internalID: -3778955917266730387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_43
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad375c19907ce630800000000000000
+      internalID: 3957661975459610017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd83099343435080800000000000000
+      internalID: -9199935656178774564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_45
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6836b8c7056a1b0800000000000000
+      internalID: -5645736587017615689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_46
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2317
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345c31d1206a88bf0800000000000000
+      internalID: -321824845349010109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_47
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acebcbe5b050a90c0800000000000000
+      internalID: -4568333325621739830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_48
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa6a7d9494c1be10800000000000000
+      internalID: 2211765034591873780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_49
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c906f9a1cc831830800000000000000
+      internalID: 4040728054089517512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_50
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2317
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2387e0bd2f58f6dd0800000000000000
+      internalID: -2490624790808856526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_51
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a25e3149ad95400800000000000000
+      internalID: 313521978602760769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_52
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27965b7c83380fea0800000000000000
+      internalID: -5841024436807571086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_53
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44300ba58850f7890800000000000000
+      internalID: -7458236374707076284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_54
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6f49b74e57c0480800000000000000
+      internalID: -8931634336796182859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_55
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8773bfec3f59cadc0800000000000000
+      internalID: -3626358725557930120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_56
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371cbc042116c4b60800000000000000
+      internalID: 7731661391312699763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_57
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2252
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6731359e262ff5ef0800000000000000
+      internalID: -117108558653090954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_58
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23219aa56ccb42570800000000000000
+      internalID: 8441079161709728306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_59
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b99b664a17218b10800000000000000
+      internalID: 1981908304823818673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_60
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc75c8abfda30860800000000000000
+      internalID: 7495025501254548657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_61
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2252
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b7ad944915fba00800000000000000
+      internalID: 774427358267079468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_62
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab37f47b5191bf30800000000000000
+      internalID: 4589609317257657256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_63
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844477668fbb814e0800000000000000
+      internalID: -2010650558075550648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_64
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2189
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04add70c2c053c960800000000000000
+      internalID: 7621023791824362048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_65
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77760199dbd863b10800000000000000
+      internalID: 1960910533222754167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_66
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131094dd14fa35230800000000000000
+      internalID: 3626434822383665457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_67
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b74e3d3e80fb17a0800000000000000
+      internalID: -6405261551300884559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_68
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2189
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0749c4a240d56bea0800000000000000
+      internalID: -5857391992877837200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_69
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550cc49a0e05d24b0800000000000000
+      internalID: -5463621847087267755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_70
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47581216f45a8b710800000000000000
+      internalID: 1709297818937689460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_71
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4ec6d3ea2e29050800000000000000
+      internalID: 5805952107616724185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_72
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c38fc88dfe71540800000000000000
+      internalID: 4978711626438425665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_73
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 2061
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590cca858428453f0800000000000000
+      internalID: -912961577212395371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_74
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd121e98312d9b50800000000000000
+      internalID: 6601469155848887807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_75
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148e028ca2b8a3e80800000000000000
+      internalID: -8198087155812079551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_76
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e092cafabea059310800000000000000
+      internalID: 1411046065631406350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_77
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b40aab47ab44b30800000000000000
+      internalID: 4270743357164112729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_78
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1997
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394807909e7d59730800000000000000
+      internalID: 4005344839501644947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_79
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1997
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011b98c8b0ddbc040800000000000000
+      internalID: 4669068480371863824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_80
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e932a51692978f4f0800000000000000
+      internalID: -794752115596975202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_81
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e8633835b5cf810800000000000000
+      internalID: 1800414365283159668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_82
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d347513b0f942b0800000000000000
+      internalID: -5599680009708749561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_83
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba5e30954d0dec20800000000000000
+      internalID: 3237258299573164733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_84
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8648ad0619816aad0800000000000000
+      internalID: -2691436714633034648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_85
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04abd4f1463d2490800000000000000
+      internalID: -7769494125235428338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_86
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca06feabec0f50d0800000000000000
+      internalID: -3432010184640820539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_87
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37772ba7513cc5730800000000000000
+      internalID: 3989277866963662707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_88
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80965eaf9076c1310800000000000000
+      internalID: 1377088878630234376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_89
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defcaedf9e3953b90800000000000000
+      internalID: -7262736190868369427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_90
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfdc488e89975420800000000000000
+      internalID: 2618730545790377942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_91
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60be9583992574bb0800000000000000
+      internalID: -4951898447241680122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_92
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1ea0e56ea018870800000000000000
+      internalID: 8683233541083554283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_93
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cd71320e4bda430800000000000000
+      internalID: 3795888935697636471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_94
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9eab480de795240800000000000000
+      internalID: 4780991913475631608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_95
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf21dda2cc116220800000000000000
+      internalID: 2477292892495884234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_96
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c567bee224fb22e0800000000000000
+      internalID: -2149355966268217911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_97
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f737055fffb7bc0800000000000000
+      internalID: -3784149632792953041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_98
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb9af16fb6b4f330800000000000000
+      internalID: 3743818123350547433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_99
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2aa7e2ac34fc0b0800000000000000
+      internalID: -5706267667212885318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_100
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a047913868d05b8a0800000000000000
+      internalID: -6290106433176767478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_101
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe368d2c0e4372c0800000000000000
+      internalID: -4435115393819459855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_102
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfd70e40b1bd93d0800000000000000
+      internalID: -3198204789581684808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_103
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdd2c67f15339080800000000000000
+      internalID: -9181936806025568826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_104
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83231c7d0704a9fd0800000000000000
+      internalID: -2334482603437903304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_105
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee198077b6336e1c0800000000000000
+      internalID: -4474832643094441490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_106
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffc0efcad4e77e60800000000000000
+      internalID: 7960082494842261503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_107
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36b1a786d4506170800000000000000
+      internalID: 8169623004425336380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_108
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a12ad07eeaff680800000000000000
+      internalID: -8719058046176585207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_109
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9f84d5137de5960800000000000000
+      internalID: 7592742628811667959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_110
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a56390e86fd5ec0800000000000000
+      internalID: -3576431439161959889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_111
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b83c9c435024a510800000000000000
+      internalID: 1559406913116715190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_112
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01fc397c77477700800000000000000
+      internalID: 537977280429617420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_113
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02be7f0a25e475980800000000000000
+      internalID: -8550279250744710368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_114
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7e149a58476ce00800000000000000
+      internalID: 1064666479338842103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_115
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2480415c36074e0800000000000000
+      internalID: -1985977737574595880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_116
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5560fdb209d4cc570800000000000000
+      internalID: 8488244679293208149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_117
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5111f85c5a1087760800000000000000
+      internalID: 7455710994607575317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_118
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e058e31cb7b6da0800000000000000
+      internalID: -5950526412732166517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_119
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092d742551b0646e0800000000000000
+      internalID: -1853782010413722992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_120
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e9f85cdd5721820800000000000000
+      internalID: 2887499906460655215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_121
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082f0697e93806c80800000000000000
+      internalID: -8331514593970949504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_122
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb66f36624975f30800000000000000
+      internalID: 4564279639970048997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_123
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07d5a2aa2f9d32c0800000000000000
+      internalID: -4450225851305961714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_124
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8cdb101acdbc9d0800000000000000
+      internalID: -2752864163129865985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_125
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a384381363a17000800000000000000
+      internalID: 31986318371488674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_126
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c284fe6ecf568190800000000000000
+      internalID: -7960569951101353272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_127
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7276d2186093a30800000000000000
+      internalID: 4195391679754610611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_128
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9f78e9deb411030800000000000000
+      internalID: 3463633072363665830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_129
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1613
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095d1f0c9decea560800000000000000
+      internalID: 7327021078418675088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_130
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e418d474feffd72b0800000000000000
+      internalID: -5585026559711018674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_131
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1423
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f63608e5e953770800000000000000
+      internalID: 8589945992997203741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_132
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989647b8591eeb9d0800000000000000
+      internalID: -2756517889498125943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_133
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2feaf72dfce13180800000000000000
+      internalID: -9137261596916388054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_134
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe67e4d6db6002b00800000000000000
+      internalID: 801648144324392687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_135
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1358
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dde8353b6ff60740800000000000000
+      internalID: 5118058862472654294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_136
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c7a90143b771260800000000000000
+      internalID: 7068253603728358497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_137
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d67e04c99e14f00800000000000000
+      internalID: 1099416641368190352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_138
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea650652ee356b80800000000000000
+      internalID: -8402240387963065631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_139
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1295
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782981e1079a7d670800000000000000
+      internalID: 8563499515474645639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_140
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dff145d98601aac0800000000000000
+      internalID: -3845785417739534375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_141
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea6c20ed0d5170b0800000000000000
+      internalID: -5732698536488965395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_142
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1165
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affc4d9e64751a480800000000000000
+      internalID: -8889728227370283014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_143
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1163
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c5cbbf8d8cebd20800000000000000
+      internalID: 3296292811543698586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_144
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1166
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d003d4d0ac4dd9f0800000000000000
+      internalID: -442112934763364135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_145
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1168
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ea1bdf8e5994180800000000000000
+      internalID: -9130601941595738577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_146
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1169
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302d09e380904d010800000000000000
+      internalID: 1212604130683572739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_147
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1100
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90cc75f9fd036150800000000000000
+      internalID: 5864546506983129242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_148
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1095
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92afcba6f9398cbf0800000000000000
+      internalID: -303830661947655639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_149
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1101
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfac3f0ed28843f50800000000000000
+      internalID: 6860257863021087483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_150
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1104
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1b5f0fecb19bc80800000000000000
+      internalID: -8306577462088322612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_151
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1100
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e58d47e6e8d2cf0800000000000000
+      internalID: -275407397141848494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_152
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1037
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d9df851b08412d0800000000000000
+      internalID: -3308878327019889296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_153
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1035
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb796da0a12ba7c0800000000000000
+      internalID: -4059113665156514826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_154
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1038
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b82943217ee7f40800000000000000
+      internalID: 5728269841439296363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_155
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1040
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1ea00415f3b6b50800000000000000
+      internalID: 6587428498158838271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_156
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1041
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9e07e538735f0d0800000000000000
+      internalID: -3389742107161728523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_157
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 904
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3eaa07945d9aed30800000000000000
+      internalID: 4461551367500770877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_158
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 904
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dc3dcb351311170800000000000000
+      internalID: 8147347436609981806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_159
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 913
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86693d5584e10df30800000000000000
+      internalID: 4598208515571684968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_160
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15e92236a1198230800000000000000
+      internalID: 3641461179209606429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_161
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3542f46c900d96e40800000000000000
+      internalID: 5650275947913356371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_162
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fd7133771340ae0800000000000000
+      internalID: -1584086780899500161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_163
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 844
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c98d91a45fca2c0800000000000000
+      internalID: -4418887435747288028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_164
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 839
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fdb65dddbf03ce0800000000000000
+      internalID: -1427364151689486511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_165
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 846
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e716ad8c1614e6b50800000000000000
+      internalID: 6588275193127002494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_166
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8084816b177514920800000000000000
+      internalID: 2972753374939203592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_167
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89d56f561acffcb0800000000000000
+      internalID: -4827918078079280757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_168
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968b3b416ed49bdc0800000000000000
+      internalID: -3622778774657714071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_169
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 777
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdeb69c454f1c2c0800000000000000
+      internalID: -4412977514852651521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_170
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 777
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbade70ed3da3a330800000000000000
+      internalID: 3721008198409181885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_171
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 785
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ad7e9833e1ce510800000000000000
+      internalID: 1579670776006040123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_172
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d734a53f34c9e60800000000000000
+      internalID: 7970320153009421714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_173
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1767dc027f66f56f0800000000000000
+      internalID: -693722605998475663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_174
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1547f655c60ad4780800000000000000
+      internalID: -8697118918232279983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_175
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45439d1ff2e43a510800000000000000
+      internalID: 1559175863828296788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_176
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdc1f604a7f12b40800000000000000
+      internalID: 5413880510939254216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_177
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4066ea45cfbab3570800000000000000
+      internalID: 8447534626304321028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_178
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd40e2579e527de90800000000000000
+      internalID: -7001085411100588833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_179
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134d156af458c3e80800000000000000
+      internalID: -8197530644581854159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_180
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16f86faf95a6c5b0800000000000000
+      internalID: -5348405402194610661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_181
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc0a6ebd0ab73330800000000000000
+      internalID: 3690622987845373180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_182
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351cee0e0b16a70b0800000000000000
+      internalID: -5730160163559653037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_183
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680de6ae97a7d43f0800000000000000
+      internalID: -914940485243580282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_184
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24168f5d1c78bf1b0800000000000000
+      internalID: -5621750443253669566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_185
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55b590653c1c84d0800000000000000
+      internalID: -3131096625350068898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_186
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f0c340439371360800000000000000
+      internalID: 7140238629791338382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_187
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533377329c0162f60800000000000000
+      internalID: 8009107443394491189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_188
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608384a4e1f395f20800000000000000
+      internalID: 3411827592037677062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_189
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e97d8172826b960800000000000000
+      internalID: 7617319968129392129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_190
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60410ed339afc880800000000000000
+      internalID: -8588459924139196310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_191
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb643f6acf95c000800000000000000
+      internalID: 55626262209915874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_192
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79fbe9a9aad77ea0800000000000000
+      internalID: -5874986766646380161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_193
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1431df7f4084fd580800000000000000
+      internalID: -8800235960681032895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_194
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc19bd1e36b2d63a0800000000000000
+      internalID: -6670627765074816563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_195
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ef0a9a6317c0930800000000000000
+      internalID: 4110785039470493268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_196
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2671c61b69f0e18e0800000000000000
+      internalID: -1720920867712788638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_197
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77b2eb9584229040800000000000000
+      internalID: 4652821521291720573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_198
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80bdd8eb082df33d0800000000000000
+      internalID: -3224627357779371256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_199
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c113f80042d14b0800000000000000
+      internalID: -5468174787736953842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_200
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b282febb8643ee490800000000000000
+      internalID: -7715171487204825045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_201
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7232a7e7f1a2740c0800000000000000
+      internalID: -4591654980326644953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_202
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7b4f3be841ecfc0800000000000000
+      internalID: -3472815659519002700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_203
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac92105a1229c8880800000000000000
+      internalID: -8607344114611967542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_204
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234d129c946eaf900800000000000000
+      internalID: 719140295100453938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_205
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa4e58535fde4930800000000000000
+      internalID: 4129483457403177644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_206
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc606d1a3c8bb4880800000000000000
+      internalID: -8625597510924761396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_207
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914ca26a4f52b1bd0800000000000000
+      internalID: -2658489422342077415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_208
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36af567a762b63500800000000000000
+      internalID: 375683777191869027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_209
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1639e0c37068fced0800000000000000
+      internalID: -2391545511479962783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_210
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828d83865e231ed80800000000000000
+      internalID: -8223235483724359640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_211
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86800b0b3c8669c10800000000000000
+      internalID: 2059949069260818536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_212
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1fcff4762a8f1a0800000000000000
+      internalID: -6775487074771603016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_213
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e217545f4abff6e50800000000000000
+      internalID: 6804934247888285998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_214
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9eb23799d465250800000000000000
+      internalID: 5933014880564799955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_215
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205664bd67dc7f930800000000000000
+      internalID: 4177033089778083074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_216
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1428b14e8964f2e0800000000000000
+      internalID: -2092931867111578595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_217
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e58d12f084c29f0800000000000000
+      internalID: -491939029460689287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_218
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dbaaebc899e1380800000000000000
+      internalID: -8998586175666340484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_219
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda4807cbddd3b240800000000000000
+      internalID: 4806429163341236956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_220
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f066385230207f9f0800000000000000
+      internalID: -434876626480437745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_221
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e466eb5008eb550800000000000000
+      internalID: 6178516500956466777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_222
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f924a45c47ee620800000000000000
+      internalID: 2805308008601657101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_223
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a55b9c98ca4d360800000000000000
+      internalID: 7193564212612127260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_224
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96ad4f0e9caf8370800000000000000
+      internalID: 8327064030892893853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_225
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6253f55d0d33bf60800000000000000
+      internalID: 8048844086527087211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_226
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4470a63711df5870800000000000000
+      internalID: 8673881304969802827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_227
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4dd165f6b5d6b2c0800000000000000
+      internalID: -4416107402812596916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_228
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cb08953dd3157d0800000000000000
+      internalID: -2931493904492479401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_229
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ad22266c4edde30800000000000000
+      internalID: 4530028340905695893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_230
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abc907f4aeec0670800000000000000
+      internalID: 8506436188482685857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_231
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4deb30afa06e86f90800000000000000
+      internalID: -6960060289282490668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_232
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8363c0f373496be30800000000000000
+      internalID: 4518962241114748472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_233
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc324945971a0cd0800000000000000
+      internalID: -2591232705651655436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_234
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd00913432815180800000000000000
+      internalID: -9128371809021850126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_235
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b42aa343fade2480800000000000000
+      internalID: -8921953073427241808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_236
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c174e73f15df5ac0800000000000000
+      internalID: -3864135625202175544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_237
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546d6b418922e4c80800000000000000
+      internalID: -8336687823638309307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_238
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b863820e659dc520800000000000000
+      internalID: 2723997649350125751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_239
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0da781973318880800000000000000
+      internalID: -8610544417360916245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_240
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2826cc7bc282a3be0800000000000000
+      internalID: -1496839753619971454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_241
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a62a47f904a6ae0800000000000000
+      internalID: -1555359667702306225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_242
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acf407ba83596e40800000000000000
+      internalID: 5650139062754147495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_243
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafd810d2a5777b80800000000000000
+      internalID: -8397113638072557654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_244
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0572da61addd8370800000000000000
+      internalID: 8326554971429565707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_245
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8699d284830c58540800000000000000
+      internalID: 5009621508481194344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_246
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3bffaecabddaba0800000000000000
+      internalID: -6075958786529446995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_247
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eae6920ccafff1f0800000000000000
+      internalID: -1008812037383984416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_248
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368fab64e8aeed480800000000000000
+      internalID: -8872396319080384413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_249
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5270933050a1a1a20800000000000000
+      internalID: 3033765907818678053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_250
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34e69ccb9990dd40800000000000000
+      internalID: 5607150430507689019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_251
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f643e5b031825a720800000000000000
+      internalID: 2856733600896660591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_252
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f253ec736d8ca540800000000000000
+      internalID: 5020543143047811826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_253
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dad8eda625003a0800000000000000
+      internalID: -6701265626573460189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_254
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb665062f6814260800000000000000
+      internalID: 7080088464759614444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blonde_255
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee4a7a0ac6515b20800000000000000
+      internalID: 3121371442503634670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blonde_0: -2411078748178230296
+      blonde_1: -7839063486855099544
+      blonde_10: -5321314570814456358
+      blonde_100: -6290106433176767478
+      blonde_101: -4435115393819459855
+      blonde_102: -3198204789581684808
+      blonde_103: -9181936806025568826
+      blonde_104: -2334482603437903304
+      blonde_105: -4474832643094441490
+      blonde_106: 7960082494842261503
+      blonde_107: 8169623004425336380
+      blonde_108: -8719058046176585207
+      blonde_109: 7592742628811667959
+      blonde_11: -4298538196839804887
+      blonde_110: -3576431439161959889
+      blonde_111: 1559406913116715190
+      blonde_112: 537977280429617420
+      blonde_113: -8550279250744710368
+      blonde_114: 1064666479338842103
+      blonde_115: -1985977737574595880
+      blonde_116: 8488244679293208149
+      blonde_117: 7455710994607575317
+      blonde_118: -5950526412732166517
+      blonde_119: -1853782010413722992
+      blonde_12: 4469889362106438447
+      blonde_120: 2887499906460655215
+      blonde_121: -8331514593970949504
+      blonde_122: 4564279639970048997
+      blonde_123: -4450225851305961714
+      blonde_124: -2752864163129865985
+      blonde_125: 31986318371488674
+      blonde_126: -7960569951101353272
+      blonde_127: 4195391679754610611
+      blonde_128: 3463633072363665830
+      blonde_129: 7327021078418675088
+      blonde_13: 7707271676491851744
+      blonde_130: -5585026559711018674
+      blonde_131: 8589945992997203741
+      blonde_132: -2756517889498125943
+      blonde_133: -9137261596916388054
+      blonde_134: 801648144324392687
+      blonde_135: 5118058862472654294
+      blonde_136: 7068253603728358497
+      blonde_137: 1099416641368190352
+      blonde_138: -8402240387963065631
+      blonde_139: 8563499515474645639
+      blonde_14: 452041130043393515
+      blonde_140: -3845785417739534375
+      blonde_141: -5732698536488965395
+      blonde_142: -8889728227370283014
+      blonde_143: 3296292811543698586
+      blonde_144: -442112934763364135
+      blonde_145: -9130601941595738577
+      blonde_146: 1212604130683572739
+      blonde_147: 5864546506983129242
+      blonde_148: -303830661947655639
+      blonde_149: 6860257863021087483
+      blonde_15: 5660040681523675227
+      blonde_150: -8306577462088322612
+      blonde_151: -275407397141848494
+      blonde_152: -3308878327019889296
+      blonde_153: -4059113665156514826
+      blonde_154: 5728269841439296363
+      blonde_155: 6587428498158838271
+      blonde_156: -3389742107161728523
+      blonde_157: 4461551367500770877
+      blonde_158: 8147347436609981806
+      blonde_159: 4598208515571684968
+      blonde_16: -1315493752475804821
+      blonde_160: 3641461179209606429
+      blonde_161: 5650275947913356371
+      blonde_162: -1584086780899500161
+      blonde_163: -4418887435747288028
+      blonde_164: -1427364151689486511
+      blonde_165: 6588275193127002494
+      blonde_166: 2972753374939203592
+      blonde_167: -4827918078079280757
+      blonde_168: -3622778774657714071
+      blonde_169: -4412977514852651521
+      blonde_17: 2022770280360002931
+      blonde_170: 3721008198409181885
+      blonde_171: 1579670776006040123
+      blonde_172: 7970320153009421714
+      blonde_173: -693722605998475663
+      blonde_174: -8697118918232279983
+      blonde_175: 1559175863828296788
+      blonde_176: 5413880510939254216
+      blonde_177: 8447534626304321028
+      blonde_178: -7001085411100588833
+      blonde_179: -8197530644581854159
+      blonde_18: 7404184061318310901
+      blonde_180: -5348405402194610661
+      blonde_181: 3690622987845373180
+      blonde_182: -5730160163559653037
+      blonde_183: -914940485243580282
+      blonde_184: -5621750443253669566
+      blonde_185: -3131096625350068898
+      blonde_186: 7140238629791338382
+      blonde_187: 8009107443394491189
+      blonde_188: 3411827592037677062
+      blonde_189: 7617319968129392129
+      blonde_19: 5267626312822284907
+      blonde_190: -8588459924139196310
+      blonde_191: 55626262209915874
+      blonde_192: -5874986766646380161
+      blonde_193: -8800235960681032895
+      blonde_194: -6670627765074816563
+      blonde_195: 4110785039470493268
+      blonde_196: -1720920867712788638
+      blonde_197: 4652821521291720573
+      blonde_198: -3224627357779371256
+      blonde_199: -5468174787736953842
+      blonde_2: -8142402356097782105
+      blonde_20: -4016980030413909816
+      blonde_200: -7715171487204825045
+      blonde_201: -4591654980326644953
+      blonde_202: -3472815659519002700
+      blonde_203: -8607344114611967542
+      blonde_204: 719140295100453938
+      blonde_205: 4129483457403177644
+      blonde_206: -8625597510924761396
+      blonde_207: -2658489422342077415
+      blonde_208: 375683777191869027
+      blonde_209: -2391545511479962783
+      blonde_21: 762689456043950569
+      blonde_210: -8223235483724359640
+      blonde_211: 2059949069260818536
+      blonde_212: -6775487074771603016
+      blonde_213: 6804934247888285998
+      blonde_214: 5933014880564799955
+      blonde_215: 4177033089778083074
+      blonde_216: -2092931867111578595
+      blonde_217: -491939029460689287
+      blonde_218: -8998586175666340484
+      blonde_219: 4806429163341236956
+      blonde_22: 8645234339005341237
+      blonde_220: -434876626480437745
+      blonde_221: 6178516500956466777
+      blonde_222: 2805308008601657101
+      blonde_223: 7193564212612127260
+      blonde_224: 8327064030892893853
+      blonde_225: 8048844086527087211
+      blonde_226: 8673881304969802827
+      blonde_227: -4416107402812596916
+      blonde_228: -2931493904492479401
+      blonde_229: 4530028340905695893
+      blonde_23: 7357520215966769961
+      blonde_230: 8506436188482685857
+      blonde_231: -6960060289282490668
+      blonde_232: 4518962241114748472
+      blonde_233: -2591232705651655436
+      blonde_234: -9128371809021850126
+      blonde_235: -8921953073427241808
+      blonde_236: -3864135625202175544
+      blonde_237: -8336687823638309307
+      blonde_238: 2723997649350125751
+      blonde_239: -8610544417360916245
+      blonde_24: -4502451834987958065
+      blonde_240: -1496839753619971454
+      blonde_241: -1555359667702306225
+      blonde_242: 5650139062754147495
+      blonde_243: -8397113638072557654
+      blonde_244: 8326554971429565707
+      blonde_245: 5009621508481194344
+      blonde_246: -6075958786529446995
+      blonde_247: -1008812037383984416
+      blonde_248: -8872396319080384413
+      blonde_249: 3033765907818678053
+      blonde_25: 7382601243420064322
+      blonde_250: 5607150430507689019
+      blonde_251: 2856733600896660591
+      blonde_252: 5020543143047811826
+      blonde_253: -6701265626573460189
+      blonde_254: 7080088464759614444
+      blonde_255: 3121371442503634670
+      blonde_26: -6192415691312621333
+      blonde_27: -2826007019837497183
+      blonde_28: 1676943560194271070
+      blonde_29: -258128169341989663
+      blonde_3: -6166850058117430302
+      blonde_30: 6049709660228918440
+      blonde_31: -6334203474757914846
+      blonde_32: 223288925479850947
+      blonde_33: -2789163108360183069
+      blonde_34: -2408255263515852340
+      blonde_35: 8127062864476477640
+      blonde_36: 1226371742643256125
+      blonde_37: -7459423014294726324
+      blonde_38: -1172691824547594828
+      blonde_39: 7276025041012003633
+      blonde_4: -7647337691204697921
+      blonde_40: 1697429710746874708
+      blonde_41: 3631973322739899620
+      blonde_42: -3778955917266730387
+      blonde_43: 3957661975459610017
+      blonde_44: -9199935656178774564
+      blonde_45: -5645736587017615689
+      blonde_46: -321824845349010109
+      blonde_47: -4568333325621739830
+      blonde_48: 2211765034591873780
+      blonde_49: 4040728054089517512
+      blonde_5: 7799303452296018324
+      blonde_50: -2490624790808856526
+      blonde_51: 313521978602760769
+      blonde_52: -5841024436807571086
+      blonde_53: -7458236374707076284
+      blonde_54: -8931634336796182859
+      blonde_55: -3626358725557930120
+      blonde_56: 7731661391312699763
+      blonde_57: -117108558653090954
+      blonde_58: 8441079161709728306
+      blonde_59: 1981908304823818673
+      blonde_6: 7422936937357593843
+      blonde_60: 7495025501254548657
+      blonde_61: 774427358267079468
+      blonde_62: 4589609317257657256
+      blonde_63: -2010650558075550648
+      blonde_64: 7621023791824362048
+      blonde_65: 1960910533222754167
+      blonde_66: 3626434822383665457
+      blonde_67: -6405261551300884559
+      blonde_68: -5857391992877837200
+      blonde_69: -5463621847087267755
+      blonde_7: 4416757017469272481
+      blonde_70: 1709297818937689460
+      blonde_71: 5805952107616724185
+      blonde_72: 4978711626438425665
+      blonde_73: -912961577212395371
+      blonde_74: 6601469155848887807
+      blonde_75: -8198087155812079551
+      blonde_76: 1411046065631406350
+      blonde_77: 4270743357164112729
+      blonde_78: 4005344839501644947
+      blonde_79: 4669068480371863824
+      blonde_8: -6699702089346407686
+      blonde_80: -794752115596975202
+      blonde_81: 1800414365283159668
+      blonde_82: -5599680009708749561
+      blonde_83: 3237258299573164733
+      blonde_84: -2691436714633034648
+      blonde_85: -7769494125235428338
+      blonde_86: -3432010184640820539
+      blonde_87: 3989277866963662707
+      blonde_88: 1377088878630234376
+      blonde_89: -7262736190868369427
+      blonde_9: 3579223212906819359
+      blonde_90: 2618730545790377942
+      blonde_91: -4951898447241680122
+      blonde_92: 8683233541083554283
+      blonde_93: 3795888935697636471
+      blonde_94: 4780991913475631608
+      blonde_95: 2477292892495884234
+      blonde_96: -2149355966268217911
+      blonde_97: -3784149632792953041
+      blonde_98: 3743818123350547433
+      blonde_99: -5706267667212885318
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2483 @@
+fileFormatVersion: 2
+guid: a957316c138dad1458ff56e9f050a7ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1669490993913548592
+    second: strawberry_0
+  - first:
+      213: 5645405102435153569
+    second: strawberry_1
+  - first:
+      213: 6736423790203701360
+    second: strawberry_2
+  - first:
+      213: 1204816727490024597
+    second: strawberry_3
+  - first:
+      213: 4386233140327400953
+    second: strawberry_4
+  - first:
+      213: 29359792577535132
+    second: strawberry_5
+  - first:
+      213: -4475997464730301647
+    second: strawberry_6
+  - first:
+      213: -471272706538044793
+    second: strawberry_7
+  - first:
+      213: 6875014471735069202
+    second: strawberry_8
+  - first:
+      213: 5087779835714382163
+    second: strawberry_9
+  - first:
+      213: 8598180049779934537
+    second: strawberry_10
+  - first:
+      213: 9200281610927094289
+    second: strawberry_11
+  - first:
+      213: -1320748174797777850
+    second: strawberry_12
+  - first:
+      213: 6522710996156688063
+    second: strawberry_13
+  - first:
+      213: -4152632061962158704
+    second: strawberry_14
+  - first:
+      213: 2131188394282311385
+    second: strawberry_15
+  - first:
+      213: 5224687795735136822
+    second: strawberry_16
+  - first:
+      213: 6080406592875217929
+    second: strawberry_17
+  - first:
+      213: 2562419642587175483
+    second: strawberry_18
+  - first:
+      213: 4522980289508883945
+    second: strawberry_19
+  - first:
+      213: -4168059233786259151
+    second: strawberry_20
+  - first:
+      213: 186061522428900351
+    second: strawberry_21
+  - first:
+      213: -1292350951425144142
+    second: strawberry_22
+  - first:
+      213: -6383213203443428102
+    second: strawberry_23
+  - first:
+      213: 9118617173780090539
+    second: strawberry_24
+  - first:
+      213: 3381871919381040549
+    second: strawberry_25
+  - first:
+      213: -5121287783639611773
+    second: strawberry_26
+  - first:
+      213: 421961590740057285
+    second: strawberry_27
+  - first:
+      213: -3677758504347619724
+    second: strawberry_28
+  - first:
+      213: 8581105443826099381
+    second: strawberry_29
+  - first:
+      213: 5358048279350855754
+    second: strawberry_30
+  - first:
+      213: 8701113214525606427
+    second: strawberry_31
+  - first:
+      213: -5846164659310103259
+    second: strawberry_32
+  - first:
+      213: 609363179562828802
+    second: strawberry_33
+  - first:
+      213: -2658165114791065800
+    second: strawberry_34
+  - first:
+      213: -929349755588834598
+    second: strawberry_35
+  - first:
+      213: -7693367515966904387
+    second: strawberry_36
+  - first:
+      213: 2594701617479567828
+    second: strawberry_37
+  - first:
+      213: -5063973008958666234
+    second: strawberry_38
+  - first:
+      213: 6174753946258398827
+    second: strawberry_39
+  - first:
+      213: -5884296883912480928
+    second: strawberry_40
+  - first:
+      213: -6074720825853705405
+    second: strawberry_41
+  - first:
+      213: -5303687559392590134
+    second: strawberry_42
+  - first:
+      213: 8106809707950994815
+    second: strawberry_43
+  - first:
+      213: -1612941584599438864
+    second: strawberry_44
+  - first:
+      213: -3997907761282705883
+    second: strawberry_45
+  - first:
+      213: 4771376846020359988
+    second: strawberry_46
+  - first:
+      213: 2246318297304187953
+    second: strawberry_47
+  - first:
+      213: 7448810145733639007
+    second: strawberry_48
+  - first:
+      213: -383779967930907888
+    second: strawberry_49
+  - first:
+      213: 8863816870963385170
+    second: strawberry_50
+  - first:
+      213: -2147602667070902489
+    second: strawberry_51
+  - first:
+      213: 2932569547411233961
+    second: strawberry_52
+  - first:
+      213: 9091803949318053383
+    second: strawberry_53
+  - first:
+      213: 6180096668774708694
+    second: strawberry_54
+  - first:
+      213: 2887858857000904917
+    second: strawberry_55
+  - first:
+      213: 1740932732966169885
+    second: strawberry_56
+  - first:
+      213: 7133509632352768822
+    second: strawberry_57
+  - first:
+      213: 166244702543740151
+    second: strawberry_58
+  - first:
+      213: -1637081586082746503
+    second: strawberry_59
+  - first:
+      213: 1975058876208110969
+    second: strawberry_60
+  - first:
+      213: 1478443706905336194
+    second: strawberry_61
+  - first:
+      213: 6651800060308189259
+    second: strawberry_62
+  - first:
+      213: -5303189244310631219
+    second: strawberry_63
+  - first:
+      213: -4449205505978936493
+    second: strawberry_64
+  - first:
+      213: -5914640951342931008
+    second: strawberry_65
+  - first:
+      213: 1786131207283300400
+    second: strawberry_66
+  - first:
+      213: 7079210783664220999
+    second: strawberry_67
+  - first:
+      213: -4830978899921814166
+    second: strawberry_68
+  - first:
+      213: -88318276911353449
+    second: strawberry_69
+  - first:
+      213: -5157496204972291452
+    second: strawberry_70
+  - first:
+      213: -7009142105405280034
+    second: strawberry_71
+  - first:
+      213: -4601283925039153011
+    second: strawberry_72
+  - first:
+      213: 1098531014966562231
+    second: strawberry_73
+  - first:
+      213: -3290171542318539034
+    second: strawberry_74
+  - first:
+      213: 2542447421854236924
+    second: strawberry_75
+  - first:
+      213: -1326392366660849336
+    second: strawberry_76
+  - first:
+      213: -99293462707208432
+    second: strawberry_77
+  - first:
+      213: 6462282872010990176
+    second: strawberry_78
+  - first:
+      213: 2937733729451954599
+    second: strawberry_79
+  - first:
+      213: -6857362666365278547
+    second: strawberry_80
+  - first:
+      213: 1528272345343659433
+    second: strawberry_81
+  - first:
+      213: -7079476414040454948
+    second: strawberry_82
+  - first:
+      213: 6355774279514501228
+    second: strawberry_83
+  - first:
+      213: 1574749612962740520
+    second: strawberry_84
+  - first:
+      213: 914978778642762758
+    second: strawberry_85
+  - first:
+      213: -3954679673189969313
+    second: strawberry_86
+  - first:
+      213: -301874181080199564
+    second: strawberry_87
+  - first:
+      213: 1150178682309195028
+    second: strawberry_88
+  - first:
+      213: 6998431375180226878
+    second: strawberry_89
+  - first:
+      213: -2363916808639257485
+    second: strawberry_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: strawberry_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f4eefa6393b2710800000000000000
+      internalID: 1669490993913548592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2895
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a633dfa702885e40800000000000000
+      internalID: 5645405102435153569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_2
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078059ffeb59c7d50800000000000000
+      internalID: 6736423790203701360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594dd752e6e58b010800000000000000
+      internalID: 1204816727490024597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_4
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5c2474dc70fdc30800000000000000
+      internalID: 4386233140327400953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c5347639e486000800000000000000
+      internalID: 29359792577535132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_6
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b833b450012e1c0800000000000000
+      internalID: -4475997464730301647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_7
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782867668f3b579f0800000000000000
+      internalID: -471272706538044793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2639
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a40759c35f86f50800000000000000
+      internalID: 6875014471735069202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_9
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359a62bedcc6b9640800000000000000
+      internalID: 5087779835714382163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_10
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945cbfd333fd25770800000000000000
+      internalID: 8598180049779934537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_11
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a3ed44167fdaf70800000000000000
+      internalID: 9200281610927094289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_12
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644de6b5882cbade0800000000000000
+      internalID: -1320748174797777850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_13
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6247a9713558a50800000000000000
+      internalID: 6522710996156688063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_14
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09df8d72423ee56c0800000000000000
+      internalID: -4152632061962158704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_15
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ded1a69d80839d10800000000000000
+      internalID: 2131188394282311385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_16
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a8c1f5ed1d18840800000000000000
+      internalID: 5224687795735136822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_17
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9044542b491f16450800000000000000
+      internalID: 6080406592875217929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_18
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2381
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a54e1b61b8f8320800000000000000
+      internalID: 2562419642587175483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_19
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed354a0c9ad4ce30800000000000000
+      internalID: 4522980289508883945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_20
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139126fc5341826c0800000000000000
+      internalID: -4168059233786259151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_21
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff33eb608f5059200800000000000000
+      internalID: 186061522428900351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_22
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2381
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba8a2728a5a01ee0800000000000000
+      internalID: -1292350951425144142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_23
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4db2349654a67a0800000000000000
+      internalID: -6383213203443428102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_24
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2126
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae40fdc106db8e70800000000000000
+      internalID: 9118617173780090539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_25
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2125
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad439eb792deee20800000000000000
+      internalID: 3381871919381040549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_26
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2125
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3860d9ff4e78de8b0800000000000000
+      internalID: -5121287783639611773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_27
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2126
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc7be4c4db1bd500800000000000000
+      internalID: 421961590740057285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_28
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 2126
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e20ba302af5fcc0800000000000000
+      internalID: -3677758504347619724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_29
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 2126
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4ec6fbfe5361770800000000000000
+      internalID: 8581105443826099381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_30
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48c91c958c9b5a40800000000000000
+      internalID: 5358048279350855754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_31
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a814e3e5090c870800000000000000
+      internalID: 8701113214525606427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_32
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525f06777304edea0800000000000000
+      internalID: -5846164659310103259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_33
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2048b015594e47800800000000000000
+      internalID: 609363179562828802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8370b8269ec4c1bd0800000000000000
+      internalID: -2658165114791065800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_35
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada080a32594a13f0800000000000000
+      internalID: -929349755588834598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_36
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db76344610bab3590800000000000000
+      internalID: -7693367515966904387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_37
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d94000bf5b320420800000000000000
+      internalID: 2594701617479567828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_38
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a4ad0e06729b9b0800000000000000
+      internalID: -5063973008958666234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_39
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e5c26bff121b550800000000000000
+      internalID: 6174753946258398827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_40
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06765711927c65ea0800000000000000
+      internalID: -5884296883912480928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_41
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3438259189142bba0800000000000000
+      internalID: -6074720825853705405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_42
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac60fbec3448566b0800000000000000
+      internalID: -5303687559392590134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_43
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f757b184a7c218070800000000000000
+      internalID: 8106809707950994815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_44
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9ae7eac2ead99e0800000000000000
+      internalID: -1612941584599438864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_45
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52697fba2149488c0800000000000000
+      internalID: -3997907761282705883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_46
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437319c26f5573240800000000000000
+      internalID: 4771376846020359988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_47
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134c64307968c2f10800000000000000
+      internalID: 2246318297304187953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_48
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b77cfac5d7f5760800000000000000
+      internalID: 7448810145733639007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_49
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1486
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013419b072a8caaf0800000000000000
+      internalID: -383779967930907888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_50
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1487
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25313eb4b7a920b70800000000000000
+      internalID: 8863816870963385170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_51
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1486
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fae86b0ce2232e0800000000000000
+      internalID: -2147602667070902489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_52
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1486
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac1398477492b820800000000000000
+      internalID: 2932569547411233961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_53
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1230
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e989e75839c2e70800000000000000
+      internalID: 9091803949318053383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_54
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1227
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d534eb3d2d14c550800000000000000
+      internalID: 6180096668774708694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_55
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1231
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d82105745cb31820800000000000000
+      internalID: 2887858857000904917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_56
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1240
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d6c46c819092810800000000000000
+      internalID: 1740932732966169885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_57
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1236
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633d63637315ff260800000000000000
+      internalID: 7133509632352768822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_58
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 964
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcf8e81dae9e4200800000000000000
+      internalID: 166244702543740151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_59
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 965
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f643998fae749e0800000000000000
+      internalID: -1637081586082746503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_60
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97dddd66591d86b10800000000000000
+      internalID: 1975058876208110969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_61
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2891182e7bc748410800000000000000
+      internalID: 1478443706905336194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_62
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40779f79e0ff4c50800000000000000
+      internalID: 6651800060308189259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_63
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc4134da794766b0800000000000000
+      internalID: -5303189244310631219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_64
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353d96b4a2f3142c0800000000000000
+      internalID: -4449205505978936493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_65
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3e9315469faeda0800000000000000
+      internalID: -5914640951342931008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_66
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0385c54aedc99c810800000000000000
+      internalID: 1786131207283300400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_67
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bab6253b86e3260800000000000000
+      internalID: 7079210783664220999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_68
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6db0c0494ae4fcb0800000000000000
+      internalID: -4830978899921814166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_69
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791368dbefa36cef0800000000000000
+      internalID: -88318276911353449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_70
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a8334f684ec68b0800000000000000
+      internalID: -5157496204972291452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_71
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0b51324668abe90800000000000000
+      internalID: -7009142105405280034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_72
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80835916a4f420c0800000000000000
+      internalID: -4601283925039153011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_73
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdc4d94324ce3f00800000000000000
+      internalID: 1098531014966562231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_74
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee11021a66f652d0800000000000000
+      internalID: -3290171542318539034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_75
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0cabfa576984320800000000000000
+      internalID: 2542447421854236924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_76
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841f3688b25b79de0800000000000000
+      internalID: -1326392366660849336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_77
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f71da2f1d3f9ef0800000000000000
+      internalID: -99293462707208432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_78
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0626e409804aea950800000000000000
+      internalID: 6462282872010990176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_79
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1daac134de4c820800000000000000
+      internalID: 2937733729451954599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_80
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6a54f9cf0c5d0a0800000000000000
+      internalID: -6857362666365278547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_81
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad0348d993853510800000000000000
+      internalID: 1528272345343659433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_82
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8cc59c5b5a0cd90800000000000000
+      internalID: -7079476414040454948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_83
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60b60b680f343850800000000000000
+      internalID: 6355774279514501228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_84
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829f3dafd62aad510800000000000000
+      internalID: 1574749612962740520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_85
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cc506f958a2bc00800000000000000
+      internalID: 914978778642762758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_86
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52dd0f3ac72e19c0800000000000000
+      internalID: -3954679673189969313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_87
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e4add18078fcbf0800000000000000
+      internalID: -301874181080199564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_88
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415344bea6146ff00800000000000000
+      internalID: 1150178682309195028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_89
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31e096a14c6f1160800000000000000
+      internalID: 6998431375180226878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: strawberry_90
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3746b76ef2ea13fd0800000000000000
+      internalID: -2363916808639257485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      strawberry_0: 1669490993913548592
+      strawberry_1: 5645405102435153569
+      strawberry_10: 8598180049779934537
+      strawberry_11: 9200281610927094289
+      strawberry_12: -1320748174797777850
+      strawberry_13: 6522710996156688063
+      strawberry_14: -4152632061962158704
+      strawberry_15: 2131188394282311385
+      strawberry_16: 5224687795735136822
+      strawberry_17: 6080406592875217929
+      strawberry_18: 2562419642587175483
+      strawberry_19: 4522980289508883945
+      strawberry_2: 6736423790203701360
+      strawberry_20: -4168059233786259151
+      strawberry_21: 186061522428900351
+      strawberry_22: -1292350951425144142
+      strawberry_23: -6383213203443428102
+      strawberry_24: 9118617173780090539
+      strawberry_25: 3381871919381040549
+      strawberry_26: -5121287783639611773
+      strawberry_27: 421961590740057285
+      strawberry_28: -3677758504347619724
+      strawberry_29: 8581105443826099381
+      strawberry_3: 1204816727490024597
+      strawberry_30: 5358048279350855754
+      strawberry_31: 8701113214525606427
+      strawberry_32: -5846164659310103259
+      strawberry_33: 609363179562828802
+      strawberry_34: -2658165114791065800
+      strawberry_35: -929349755588834598
+      strawberry_36: -7693367515966904387
+      strawberry_37: 2594701617479567828
+      strawberry_38: -5063973008958666234
+      strawberry_39: 6174753946258398827
+      strawberry_4: 4386233140327400953
+      strawberry_40: -5884296883912480928
+      strawberry_41: -6074720825853705405
+      strawberry_42: -5303687559392590134
+      strawberry_43: 8106809707950994815
+      strawberry_44: -1612941584599438864
+      strawberry_45: -3997907761282705883
+      strawberry_46: 4771376846020359988
+      strawberry_47: 2246318297304187953
+      strawberry_48: 7448810145733639007
+      strawberry_49: -383779967930907888
+      strawberry_5: 29359792577535132
+      strawberry_50: 8863816870963385170
+      strawberry_51: -2147602667070902489
+      strawberry_52: 2932569547411233961
+      strawberry_53: 9091803949318053383
+      strawberry_54: 6180096668774708694
+      strawberry_55: 2887858857000904917
+      strawberry_56: 1740932732966169885
+      strawberry_57: 7133509632352768822
+      strawberry_58: 166244702543740151
+      strawberry_59: -1637081586082746503
+      strawberry_6: -4475997464730301647
+      strawberry_60: 1975058876208110969
+      strawberry_61: 1478443706905336194
+      strawberry_62: 6651800060308189259
+      strawberry_63: -5303189244310631219
+      strawberry_64: -4449205505978936493
+      strawberry_65: -5914640951342931008
+      strawberry_66: 1786131207283300400
+      strawberry_67: 7079210783664220999
+      strawberry_68: -4830978899921814166
+      strawberry_69: -88318276911353449
+      strawberry_7: -471272706538044793
+      strawberry_70: -5157496204972291452
+      strawberry_71: -7009142105405280034
+      strawberry_72: -4601283925039153011
+      strawberry_73: 1098531014966562231
+      strawberry_74: -3290171542318539034
+      strawberry_75: 2542447421854236924
+      strawberry_76: -1326392366660849336
+      strawberry_77: -99293462707208432
+      strawberry_78: 6462282872010990176
+      strawberry_79: 2937733729451954599
+      strawberry_8: 6875014471735069202
+      strawberry_80: -6857362666365278547
+      strawberry_81: 1528272345343659433
+      strawberry_82: -7079476414040454948
+      strawberry_83: 6355774279514501228
+      strawberry_84: 1574749612962740520
+      strawberry_85: 914978778642762758
+      strawberry_86: -3954679673189969313
+      strawberry_87: -301874181080199564
+      strawberry_88: 1150178682309195028
+      strawberry_89: 6998431375180226878
+      strawberry_9: 5087779835714382163
+      strawberry_90: -2363916808639257485
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

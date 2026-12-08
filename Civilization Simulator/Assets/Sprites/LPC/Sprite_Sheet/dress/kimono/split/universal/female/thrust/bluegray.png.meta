@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: 6f93d7554a93c0740b5579862de14bf7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5494595964555450869
+    second: bluegray_0
+  - first:
+      213: 8751905981662930241
+    second: bluegray_1
+  - first:
+      213: 6361395556262375211
+    second: bluegray_2
+  - first:
+      213: -4797415931543416894
+    second: bluegray_3
+  - first:
+      213: -1620292835999999883
+    second: bluegray_4
+  - first:
+      213: -535200259771840180
+    second: bluegray_5
+  - first:
+      213: -8130013825541008163
+    second: bluegray_6
+  - first:
+      213: -7622745638912472548
+    second: bluegray_7
+  - first:
+      213: -1806151323482472601
+    second: bluegray_8
+  - first:
+      213: -7823978208354094231
+    second: bluegray_9
+  - first:
+      213: 6275657804596851484
+    second: bluegray_10
+  - first:
+      213: -8663179565844403526
+    second: bluegray_11
+  - first:
+      213: 7393750395013113050
+    second: bluegray_12
+  - first:
+      213: -4574746823109290762
+    second: bluegray_13
+  - first:
+      213: 6005431451105016114
+    second: bluegray_14
+  - first:
+      213: 4512308583895019992
+    second: bluegray_15
+  - first:
+      213: -8127969848955303269
+    second: bluegray_16
+  - first:
+      213: 2459491437456441378
+    second: bluegray_17
+  - first:
+      213: 7815024884700065963
+    second: bluegray_18
+  - first:
+      213: 6650163595993118548
+    second: bluegray_19
+  - first:
+      213: -2310465560165220745
+    second: bluegray_20
+  - first:
+      213: -6985666094943135514
+    second: bluegray_21
+  - first:
+      213: -7772177096632115027
+    second: bluegray_22
+  - first:
+      213: 167989604981315759
+    second: bluegray_23
+  - first:
+      213: -5693872521304000855
+    second: bluegray_24
+  - first:
+      213: 1631458643552219935
+    second: bluegray_25
+  - first:
+      213: 5103135038826227044
+    second: bluegray_26
+  - first:
+      213: -669913587947436206
+    second: bluegray_27
+  - first:
+      213: -1148737275239511742
+    second: bluegray_28
+  - first:
+      213: 6086232440014133569
+    second: bluegray_29
+  - first:
+      213: -1936459158478321431
+    second: bluegray_30
+  - first:
+      213: -8907585242918706206
+    second: bluegray_31
+  - first:
+      213: -6423879302052505209
+    second: bluegray_32
+  - first:
+      213: -7376430836190185567
+    second: bluegray_33
+  - first:
+      213: 3333764762922167044
+    second: bluegray_34
+  - first:
+      213: 9190596927449078806
+    second: bluegray_35
+  - first:
+      213: -1524027125079796508
+    second: bluegray_36
+  - first:
+      213: -8678650585658116547
+    second: bluegray_37
+  - first:
+      213: 1940386026354724691
+    second: bluegray_38
+  - first:
+      213: -6383425472917251185
+    second: bluegray_39
+  - first:
+      213: -6826306288530041873
+    second: bluegray_40
+  - first:
+      213: 8986462251081944397
+    second: bluegray_41
+  - first:
+      213: 703731799623008169
+    second: bluegray_42
+  - first:
+      213: -1388795280775710810
+    second: bluegray_43
+  - first:
+      213: -8007205357651196368
+    second: bluegray_44
+  - first:
+      213: 9093464882806788569
+    second: bluegray_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bluegray_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 195
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f95f9b0be9b04c40800000000000000
+      internalID: 5494595964555450869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 194
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145a2a8ee14057970800000000000000
+      internalID: 8751905981662930241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 194
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f64c6ed87384850800000000000000
+      internalID: 6361395556262375211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 194
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf0e88c0a72c6db0800000000000000
+      internalID: -4797415931543416894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_4
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 194
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5781c1610409389e0800000000000000
+      internalID: -1620292835999999883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 194
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c494a9803369298f0800000000000000
+      internalID: -535200259771840180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_6
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 194
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd41d9510836c2f80800000000000000
+      internalID: -8130013825541008163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 194
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ac67b7a31963690800000000000000
+      internalID: -7622745638912472548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 133
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fb931d0f24fe6e0800000000000000
+      internalID: -1806151323482472601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_9
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 134
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96338a0d545ab6390800000000000000
+      internalID: -7823978208354094231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_10
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 133
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1337eef58d971750800000000000000
+      internalID: 6275657804596851484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_11
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 133
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abaeb68951436c780800000000000000
+      internalID: -8663179565844403526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_12
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 133
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad429ac7fc0eb9660800000000000000
+      internalID: 7393750395013113050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_13
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 135
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4593f900c3380c0800000000000000
+      internalID: -4574746823109290762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_14
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 133
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239b21e2614975350800000000000000
+      internalID: 6005431451105016114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_15
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 135
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d13204ffb0fe9e30800000000000000
+      internalID: 4512308583895019992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_16
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 133
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a0fe77c76a33f80800000000000000
+      internalID: -8127969848955303269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_17
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 135
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220c4b17e6ed12220800000000000000
+      internalID: 2459491437456441378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_18
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 133
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0b2631abb847c60800000000000000
+      internalID: 7815024884700065963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_19
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 133
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45777657e802a4c50800000000000000
+      internalID: 6650163595993118548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_20
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 67
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ef39c70d39fefd0800000000000000
+      internalID: -2310465560165220745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_21
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 67
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e89c63c2bded0f90800000000000000
+      internalID: -6985666094943135514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_22
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 85
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0e0dffb1ea32490800000000000000
+      internalID: -7772177096632115027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_23
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 87
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa89edad7a1d45200800000000000000
+      internalID: 167989604981315759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_24
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 84
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6315bfb1d4bf0b0800000000000000
+      internalID: -5693872521304000855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_25
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 83
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13bba21efa14a610800000000000000
+      internalID: 1631458643552219935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_26
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 84
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465261eb74af1d640800000000000000
+      internalID: 5103135038826227044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_27
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 87
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2578f20242df3b6f0800000000000000
+      internalID: -669913587947436206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_28
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 67
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2494911d88dde00f0800000000000000
+      internalID: -1148737275239511742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_29
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 68
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149508f6824a67450800000000000000
+      internalID: 6086232440014133569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_30
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 68
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e809d8b7a05025e0800000000000000
+      internalID: -1936459158478321431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_31
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 70
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3a15d7a66e16480800000000000000
+      internalID: -8907585242918706206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_32
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 68
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7891d295fcbc9d6a0800000000000000
+      internalID: -6423879302052505209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_33
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 70
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a775aa8c37a1a990800000000000000
+      internalID: -7376430836190185567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_34
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 68
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ba0ba8369e34e20800000000000000
+      internalID: 3333764762922167044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_35
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 70
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c166e263f8b8f70800000000000000
+      internalID: 9190596927449078806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_36
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 68
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e41f85876199dae0800000000000000
+      internalID: -1524027125079796508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_37
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 68
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36bc18164d3f8780800000000000000
+      internalID: -8678650585658116547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_38
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 4
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f41047fc2adea10800000000000000
+      internalID: 1940386026354724691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_39
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 4
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b569c6a548967a0800000000000000
+      internalID: -6383425472917251185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_40
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 4
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3d62019961441a0800000000000000
+      internalID: -6826306288530041873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_41
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 4
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d42371ec356bc70800000000000000
+      internalID: 8986462251081944397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_42
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 4
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9affcadd75824c900800000000000000
+      internalID: 703731799623008169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_43
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 4
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7ff9fdc020abce0800000000000000
+      internalID: -1388795280775710810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_44
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 4
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0368895b621b0e090800000000000000
+      internalID: -8007205357651196368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluegray_45
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 4
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d11035b12a723e70800000000000000
+      internalID: 9093464882806788569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bluegray_0: 5494595964555450869
+      bluegray_1: 8751905981662930241
+      bluegray_10: 6275657804596851484
+      bluegray_11: -8663179565844403526
+      bluegray_12: 7393750395013113050
+      bluegray_13: -4574746823109290762
+      bluegray_14: 6005431451105016114
+      bluegray_15: 4512308583895019992
+      bluegray_16: -8127969848955303269
+      bluegray_17: 2459491437456441378
+      bluegray_18: 7815024884700065963
+      bluegray_19: 6650163595993118548
+      bluegray_2: 6361395556262375211
+      bluegray_20: -2310465560165220745
+      bluegray_21: -6985666094943135514
+      bluegray_22: -7772177096632115027
+      bluegray_23: 167989604981315759
+      bluegray_24: -5693872521304000855
+      bluegray_25: 1631458643552219935
+      bluegray_26: 5103135038826227044
+      bluegray_27: -669913587947436206
+      bluegray_28: -1148737275239511742
+      bluegray_29: 6086232440014133569
+      bluegray_3: -4797415931543416894
+      bluegray_30: -1936459158478321431
+      bluegray_31: -8907585242918706206
+      bluegray_32: -6423879302052505209
+      bluegray_33: -7376430836190185567
+      bluegray_34: 3333764762922167044
+      bluegray_35: 9190596927449078806
+      bluegray_36: -1524027125079796508
+      bluegray_37: -8678650585658116547
+      bluegray_38: 1940386026354724691
+      bluegray_39: -6383425472917251185
+      bluegray_4: -1620292835999999883
+      bluegray_40: -6826306288530041873
+      bluegray_41: 8986462251081944397
+      bluegray_42: 703731799623008169
+      bluegray_43: -1388795280775710810
+      bluegray_44: -8007205357651196368
+      bluegray_45: 9093464882806788569
+      bluegray_5: -535200259771840180
+      bluegray_6: -8130013825541008163
+      bluegray_7: -7622745638912472548
+      bluegray_8: -1806151323482472601
+      bluegray_9: -7823978208354094231
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

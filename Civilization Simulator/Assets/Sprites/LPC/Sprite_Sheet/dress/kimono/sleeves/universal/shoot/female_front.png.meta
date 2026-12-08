@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: f754689c6a39551498d93e3f22784480
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1232430682683063229
+    second: female_front_0
+  - first:
+      213: -7463373721629189182
+    second: female_front_1
+  - first:
+      213: 5566833405583317755
+    second: female_front_2
+  - first:
+      213: 2323583184606064722
+    second: female_front_3
+  - first:
+      213: -5769929759284144367
+    second: female_front_4
+  - first:
+      213: -8235960832703495589
+    second: female_front_5
+  - first:
+      213: -5137776609049965187
+    second: female_front_6
+  - first:
+      213: 2481150719050637894
+    second: female_front_7
+  - first:
+      213: -5977753133095089007
+    second: female_front_8
+  - first:
+      213: 4218738297862470796
+    second: female_front_9
+  - first:
+      213: -497676820491279879
+    second: female_front_10
+  - first:
+      213: 1943590998101675412
+    second: female_front_11
+  - first:
+      213: -3244864051190712052
+    second: female_front_12
+  - first:
+      213: -225788572194344399
+    second: female_front_13
+  - first:
+      213: 233479544367738207
+    second: female_front_14
+  - first:
+      213: -5848248078369807998
+    second: female_front_15
+  - first:
+      213: -4602787496951111868
+    second: female_front_16
+  - first:
+      213: 2179264947810649438
+    second: female_front_17
+  - first:
+      213: 5341043777820643900
+    second: female_front_18
+  - first:
+      213: -7692060637522951614
+    second: female_front_19
+  - first:
+      213: -6610480850989487536
+    second: female_front_20
+  - first:
+      213: 3019425811946056717
+    second: female_front_21
+  - first:
+      213: 8419906900943424120
+    second: female_front_22
+  - first:
+      213: 497005568365284885
+    second: female_front_23
+  - first:
+      213: 5753330900132767895
+    second: female_front_24
+  - first:
+      213: 8921803868360704385
+    second: female_front_25
+  - first:
+      213: -4657596427156581961
+    second: female_front_26
+  - first:
+      213: 5853011516150610657
+    second: female_front_27
+  - first:
+      213: -7633607526658863221
+    second: female_front_28
+  - first:
+      213: -8464081767734311910
+    second: female_front_29
+  - first:
+      213: -3318692458602950364
+    second: female_front_30
+  - first:
+      213: -4537923154873991177
+    second: female_front_31
+  - first:
+      213: -6347477154751626523
+    second: female_front_32
+  - first:
+      213: -1809301325351062017
+    second: female_front_33
+  - first:
+      213: -7445620385851183207
+    second: female_front_34
+  - first:
+      213: 4221546830564357570
+    second: female_front_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: female_front_0
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 150
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbbd9b1d297a1110800000000000000
+      internalID: 1232430682683063229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_1
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 148
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb9e409425cc6890800000000000000
+      internalID: -7463373721629189182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_2
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 150
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa529fec7d514d40800000000000000
+      internalID: 5566833405583317755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_3
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 150
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250f38478960f3020800000000000000
+      internalID: 2323583184606064722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_4
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 151
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117d9ee44771defa0800000000000000
+      internalID: -5769929759284144367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_5
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 151
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b528da6324df3bd80800000000000000
+      internalID: -8235960832703495589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_6
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 151
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d044a2563f2b8b0800000000000000
+      internalID: -5137776609049965187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_7
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 151
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642e73bee61de6220800000000000000
+      internalID: 2481150719050637894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 151
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c83ea6231ca0da0800000000000000
+      internalID: -5977753133095089007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_9
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 152
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cbd6c4128fb8a30800000000000000
+      internalID: 4218738297862470796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_10
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 150
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1ebad8195e719f0800000000000000
+      internalID: -497676820491279879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_11
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 147
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d4f7617b509fa10800000000000000
+      internalID: 1943590998101675412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_12
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 150
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09b754665de7f2d0800000000000000
+      internalID: -3244864051190712052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_13
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 150
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13273086d76dddcf0800000000000000
+      internalID: -225788572194344399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_14
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 150
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5deb58986c7d3300800000000000000
+      internalID: 233479544367738207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_15
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 87
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281286aab59d6dea0800000000000000
+      internalID: -5848248078369807998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_16
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 85
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f9e9b782d9f10c0800000000000000
+      internalID: -4602787496951111868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_17
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 87
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55c6bd7ced4e3e10800000000000000
+      internalID: 2179264947810649438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_18
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 89
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c325fc294033f1a40800000000000000
+      internalID: 5341043777820643900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_19
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 89
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2420eadba9f404590800000000000000
+      internalID: -7692060637522951614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_20
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 87
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05aef3a90bad244a0800000000000000
+      internalID: -6610480850989487536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_21
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 20
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ca0b247c727e920800000000000000
+      internalID: 3019425811946056717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_22
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 22
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ac79047b489d470800000000000000
+      internalID: 8419906900943424120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_23
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 22
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ecdc16ee7b5e600800000000000000
+      internalID: 497005568365284885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_24
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 22
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79821b1a8ffe7df40800000000000000
+      internalID: 5753330900132767895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_25
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 23
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1818859395d90db70800000000000000
+      internalID: 8921803868360704385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_26
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 23
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1143cf9b4ec5fb0800000000000000
+      internalID: -4657596427156581961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_27
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 23
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea7d6e96f21a3150800000000000000
+      internalID: 5853011516150610657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_28
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 23
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f00ca266aff0690800000000000000
+      internalID: -7633607526658863221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_29
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 24
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1406541a7a898a80800000000000000
+      internalID: -8464081767734311910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_30
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 23
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4211436cac2a1f1d0800000000000000
+      internalID: -3318692458602950364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_31
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 19
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff37bffeee0601c0800000000000000
+      internalID: -4537923154873991177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_32
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 22
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e24f1b782b39e7a0800000000000000
+      internalID: -6347477154751626523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_33
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 22
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff57ecad70214e6e0800000000000000
+      internalID: -1809301325351062017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_34
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 22
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99feee825b7dba890800000000000000
+      internalID: -7445620385851183207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female_front_35
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 22
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5f676c972f59a30800000000000000
+      internalID: 4221546830564357570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      female_front_0: 1232430682683063229
+      female_front_1: -7463373721629189182
+      female_front_10: -497676820491279879
+      female_front_11: 1943590998101675412
+      female_front_12: -3244864051190712052
+      female_front_13: -225788572194344399
+      female_front_14: 233479544367738207
+      female_front_15: -5848248078369807998
+      female_front_16: -4602787496951111868
+      female_front_17: 2179264947810649438
+      female_front_18: 5341043777820643900
+      female_front_19: -7692060637522951614
+      female_front_2: 5566833405583317755
+      female_front_20: -6610480850989487536
+      female_front_21: 3019425811946056717
+      female_front_22: 8419906900943424120
+      female_front_23: 497005568365284885
+      female_front_24: 5753330900132767895
+      female_front_25: 8921803868360704385
+      female_front_26: -4657596427156581961
+      female_front_27: 5853011516150610657
+      female_front_28: -7633607526658863221
+      female_front_29: -8464081767734311910
+      female_front_3: 2323583184606064722
+      female_front_30: -3318692458602950364
+      female_front_31: -4537923154873991177
+      female_front_32: -6347477154751626523
+      female_front_33: -1809301325351062017
+      female_front_34: -7445620385851183207
+      female_front_35: 4221546830564357570
+      female_front_4: -5769929759284144367
+      female_front_5: -8235960832703495589
+      female_front_6: -5137776609049965187
+      female_front_7: 2481150719050637894
+      female_front_8: -5977753133095089007
+      female_front_9: 4218738297862470796
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

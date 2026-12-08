@@ -1,0 +1,1443 @@
+fileFormatVersion: 2
+guid: 86bd904ee6283b8428dd718b52aa5523
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7890422612879964709
+    second: walnut_0
+  - first:
+      213: -4407667336091371809
+    second: walnut_1
+  - first:
+      213: 1716194221622743134
+    second: walnut_2
+  - first:
+      213: 6969641346740470314
+    second: walnut_3
+  - first:
+      213: -8901572132950240105
+    second: walnut_4
+  - first:
+      213: 5319146223588301793
+    second: walnut_5
+  - first:
+      213: -7970601702761336443
+    second: walnut_6
+  - first:
+      213: 4062599864839869738
+    second: walnut_7
+  - first:
+      213: 3531729849506529001
+    second: walnut_8
+  - first:
+      213: 2157179526041113668
+    second: walnut_9
+  - first:
+      213: -2113280889457140268
+    second: walnut_10
+  - first:
+      213: -9024295099600633328
+    second: walnut_11
+  - first:
+      213: -2148982845385510395
+    second: walnut_12
+  - first:
+      213: 2767247933951980566
+    second: walnut_13
+  - first:
+      213: 6794845025608721558
+    second: walnut_14
+  - first:
+      213: 5041136405388962462
+    second: walnut_15
+  - first:
+      213: -8815034693097735455
+    second: walnut_16
+  - first:
+      213: 3592644245151083021
+    second: walnut_17
+  - first:
+      213: 6080611626894164392
+    second: walnut_18
+  - first:
+      213: 2659009196768144765
+    second: walnut_19
+  - first:
+      213: -2928079274646330049
+    second: walnut_20
+  - first:
+      213: -1318289004586088277
+    second: walnut_21
+  - first:
+      213: 8825416720551693062
+    second: walnut_22
+  - first:
+      213: -973469079512310721
+    second: walnut_23
+  - first:
+      213: 2719986142273496526
+    second: walnut_24
+  - first:
+      213: -1849069458487166113
+    second: walnut_25
+  - first:
+      213: -7691297602254358200
+    second: walnut_26
+  - first:
+      213: 6729435998622886619
+    second: walnut_27
+  - first:
+      213: -855846161428490954
+    second: walnut_28
+  - first:
+      213: -9141317872499548362
+    second: walnut_29
+  - first:
+      213: 8626487555053486949
+    second: walnut_30
+  - first:
+      213: 370297927602679613
+    second: walnut_31
+  - first:
+      213: 5633665588794686288
+    second: walnut_32
+  - first:
+      213: 5711150637948468083
+    second: walnut_33
+  - first:
+      213: 8332668613504676248
+    second: walnut_34
+  - first:
+      213: -662750125624130499
+    second: walnut_35
+  - first:
+      213: 35448700739130934
+    second: walnut_36
+  - first:
+      213: -1204360039798419845
+    second: walnut_37
+  - first:
+      213: -8019518513018675481
+    second: walnut_38
+  - first:
+      213: 5793263248193062767
+    second: walnut_39
+  - first:
+      213: 1218673231266864874
+    second: walnut_40
+  - first:
+      213: -8267554343348490548
+    second: walnut_41
+  - first:
+      213: 1872558012013921314
+    second: walnut_42
+  - first:
+      213: 3092291759779224121
+    second: walnut_43
+  - first:
+      213: 9096395341534332359
+    second: walnut_44
+  - first:
+      213: 7209846036774882637
+    second: walnut_45
+  - first:
+      213: -5183853564670013413
+    second: walnut_46
+  - first:
+      213: -8240291049085715736
+    second: walnut_47
+  - first:
+      213: -5874104732259705626
+    second: walnut_48
+  - first:
+      213: 5798478349169409211
+    second: walnut_49
+  - first:
+      213: 8976007220646621230
+    second: walnut_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: walnut_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 217
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5849750769f7290800000000000000
+      internalID: -7890422612879964709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 216
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd67e2029e1d4d2c0800000000000000
+      internalID: -4407667336091371809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 216
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50d6614d8521d710800000000000000
+      internalID: 1716194221622743134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 215
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22475cc0e329b060800000000000000
+      internalID: 6969641346740470314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_4
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 216
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7941cf0ce43477480800000000000000
+      internalID: -8901572132950240105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_5
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 216
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb575dee4761d940800000000000000
+      internalID: 5319146223588301793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_6
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 216
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58179cc3bfbb26190800000000000000
+      internalID: -7970601702761336443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_7
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 215
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2594507d01416830800000000000000
+      internalID: 4062599864839869738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_8
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 216
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eefa721699330130800000000000000
+      internalID: 3531729849506529001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_9
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 196
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4441d668957dfed10800000000000000
+      internalID: 2157179526041113668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_10
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 195
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd19494a3e1ca2e0800000000000000
+      internalID: -2113280889457140268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_11
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 194
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01281007b6343c280800000000000000
+      internalID: -9024295099600633328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_12
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 193
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5027368ec774d22e0800000000000000
+      internalID: -2148982845385510395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_13
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 194
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61434ac955d376620800000000000000
+      internalID: 2767247933951980566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_14
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 195
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694ec37dc832c4e50800000000000000
+      internalID: 6794845025608721558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_15
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 194
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9aaf730ad6b5f540800000000000000
+      internalID: 5041136405388962462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_16
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 194
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea3a2396a4baa580800000000000000
+      internalID: -8815034693097735455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_17
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 194
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ae49408e2abd130800000000000000
+      internalID: 3592644245151083021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_18
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 133
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a10326ee0ca26450800000000000000
+      internalID: 6080611626894164392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_19
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 146
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7dacd3c6c2b6e420800000000000000
+      internalID: 2659009196768144765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_20
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 144
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35a580d96f5d57d0800000000000000
+      internalID: -2928079274646330049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_21
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 133
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8c75a822f74bde0800000000000000
+      internalID: -1318289004586088277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_22
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 132
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bc64f8fbd2a7a70800000000000000
+      internalID: 8825416720551693062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_23
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 132
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c97d3a70b8d72f0800000000000000
+      internalID: -973469079512310721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_24
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 132
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5623c3cf45fb520800000000000000
+      internalID: 2719986142273496526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_25
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 132
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b39d1df19c656e0800000000000000
+      internalID: -1849069458487166113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_26
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 133
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849b0dbb495034590800000000000000
+      internalID: -7691297602254358200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_27
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 133
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdaa4acf262c36d50800000000000000
+      internalID: 6729435998622886619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_28
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 132
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6355cad537c6f14f0800000000000000
+      internalID: -855846161428490954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_29
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 133
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f1cb6e3d3832180800000000000000
+      internalID: -9141317872499548362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_30
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 133
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5638a4ae9b077b770800000000000000
+      internalID: 8626487555053486949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_31
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 132
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f22d3d000932500800000000000000
+      internalID: 370297927602679613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_32
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 67
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05bf27b210dce2e40800000000000000
+      internalID: 5633665588794686288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_33
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 67
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bf9a90f35124f40800000000000000
+      internalID: 5711150637948468083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_34
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 67
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8913ef2a4f593a370800000000000000
+      internalID: 8332668613504676248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_35
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 67
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34045ba5407dc6f0800000000000000
+      internalID: -662750125624130499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_36
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 67
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6361e4fc760fd7000800000000000000
+      internalID: 35448700739130934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_37
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 68
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ec32ebce0494fe0800000000000000
+      internalID: -1204360039798419845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_38
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 68
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee5ad1d662f4b090800000000000000
+      internalID: -8019518513018675481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_39
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 68
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f678fdeea3ec56050800000000000000
+      internalID: 5793263248193062767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_40
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 68
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee50f6d8d899e010800000000000000
+      internalID: 1218673231266864874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_41
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 4
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccea97bc02fb34d80800000000000000
+      internalID: -8267554343348490548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_42
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 3
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224c6673799acf910800000000000000
+      internalID: 1872558012013921314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_43
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 6
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a128bc8f60aea20800000000000000
+      internalID: 3092291759779224121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_44
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 4
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c50cac4e53ec3e70800000000000000
+      internalID: 9096395341534332359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_45
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 6
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d893365c48e0460800000000000000
+      internalID: 7209846036774882637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_46
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 5
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10933ee5a04f08b0800000000000000
+      internalID: -5183853564670013413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_47
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 5
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea3a6523fa94ad80800000000000000
+      internalID: -8240291049085715736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_48
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 5
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec183c4edcfa7ea0800000000000000
+      internalID: -5874104732259705626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_49
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 5
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc39004655587050800000000000000
+      internalID: 5798478349169409211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walnut_50
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 4
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20bbff920f219c70800000000000000
+      internalID: 8976007220646621230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      walnut_0: -7890422612879964709
+      walnut_1: -4407667336091371809
+      walnut_10: -2113280889457140268
+      walnut_11: -9024295099600633328
+      walnut_12: -2148982845385510395
+      walnut_13: 2767247933951980566
+      walnut_14: 6794845025608721558
+      walnut_15: 5041136405388962462
+      walnut_16: -8815034693097735455
+      walnut_17: 3592644245151083021
+      walnut_18: 6080611626894164392
+      walnut_19: 2659009196768144765
+      walnut_2: 1716194221622743134
+      walnut_20: -2928079274646330049
+      walnut_21: -1318289004586088277
+      walnut_22: 8825416720551693062
+      walnut_23: -973469079512310721
+      walnut_24: 2719986142273496526
+      walnut_25: -1849069458487166113
+      walnut_26: -7691297602254358200
+      walnut_27: 6729435998622886619
+      walnut_28: -855846161428490954
+      walnut_29: -9141317872499548362
+      walnut_3: 6969641346740470314
+      walnut_30: 8626487555053486949
+      walnut_31: 370297927602679613
+      walnut_32: 5633665588794686288
+      walnut_33: 5711150637948468083
+      walnut_34: 8332668613504676248
+      walnut_35: -662750125624130499
+      walnut_36: 35448700739130934
+      walnut_37: -1204360039798419845
+      walnut_38: -8019518513018675481
+      walnut_39: 5793263248193062767
+      walnut_4: -8901572132950240105
+      walnut_40: 1218673231266864874
+      walnut_41: -8267554343348490548
+      walnut_42: 1872558012013921314
+      walnut_43: 3092291759779224121
+      walnut_44: 9096395341534332359
+      walnut_45: 7209846036774882637
+      walnut_46: -5183853564670013413
+      walnut_47: -8240291049085715736
+      walnut_48: -5874104732259705626
+      walnut_49: 5798478349169409211
+      walnut_5: 5319146223588301793
+      walnut_50: 8976007220646621230
+      walnut_6: -7970601702761336443
+      walnut_7: 4062599864839869738
+      walnut_8: 3531729849506529001
+      walnut_9: 2157179526041113668
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2301 @@
+fileFormatVersion: 2
+guid: a1ef31dc2eea6ed4e9d8b0a8af746f2c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2910426783829766218
+    second: charcoal_0
+  - first:
+      213: 1756158537734846535
+    second: charcoal_1
+  - first:
+      213: 2674394271748743542
+    second: charcoal_2
+  - first:
+      213: -7751907115662999467
+    second: charcoal_3
+  - first:
+      213: -555673866375363157
+    second: charcoal_4
+  - first:
+      213: 3978055827750946213
+    second: charcoal_5
+  - first:
+      213: -3763430396036370243
+    second: charcoal_6
+  - first:
+      213: -4902890065969085133
+    second: charcoal_7
+  - first:
+      213: -2156000243664129033
+    second: charcoal_8
+  - first:
+      213: -6259996238433936959
+    second: charcoal_9
+  - first:
+      213: 5384122571766126685
+    second: charcoal_10
+  - first:
+      213: 3062524822965057687
+    second: charcoal_11
+  - first:
+      213: -6458913117212714117
+    second: charcoal_12
+  - first:
+      213: 2538579102895116540
+    second: charcoal_13
+  - first:
+      213: 8022911412239817333
+    second: charcoal_14
+  - first:
+      213: 4972019752894558983
+    second: charcoal_15
+  - first:
+      213: -2571574732544333088
+    second: charcoal_16
+  - first:
+      213: 2974752577731155009
+    second: charcoal_17
+  - first:
+      213: 8633887127836057102
+    second: charcoal_18
+  - first:
+      213: 7467801161468159628
+    second: charcoal_19
+  - first:
+      213: -3449161926300996151
+    second: charcoal_20
+  - first:
+      213: -4024063241951109705
+    second: charcoal_21
+  - first:
+      213: -6775060107759115093
+    second: charcoal_22
+  - first:
+      213: -3325914881564559347
+    second: charcoal_23
+  - first:
+      213: 7925366727384995422
+    second: charcoal_24
+  - first:
+      213: 6944923196737945954
+    second: charcoal_25
+  - first:
+      213: 4252257711430096312
+    second: charcoal_26
+  - first:
+      213: 3272210378339025855
+    second: charcoal_27
+  - first:
+      213: 8386176215763433497
+    second: charcoal_28
+  - first:
+      213: 5697570588403526898
+    second: charcoal_29
+  - first:
+      213: 1886376610740031480
+    second: charcoal_30
+  - first:
+      213: -3373476312440821630
+    second: charcoal_31
+  - first:
+      213: -9189908185420476473
+    second: charcoal_32
+  - first:
+      213: -5646786206872412754
+    second: charcoal_33
+  - first:
+      213: -6334645693723680106
+    second: charcoal_34
+  - first:
+      213: 2493362280480717923
+    second: charcoal_35
+  - first:
+      213: -8962188908875685856
+    second: charcoal_36
+  - first:
+      213: 4807969483826279926
+    second: charcoal_37
+  - first:
+      213: -3911960886237831861
+    second: charcoal_38
+  - first:
+      213: -726134147645989651
+    second: charcoal_39
+  - first:
+      213: -7749494131975817927
+    second: charcoal_40
+  - first:
+      213: 5481926811827384929
+    second: charcoal_41
+  - first:
+      213: 3522906079191417501
+    second: charcoal_42
+  - first:
+      213: -8959876539989483464
+    second: charcoal_43
+  - first:
+      213: -6764004098331001141
+    second: charcoal_44
+  - first:
+      213: 8577254954680698283
+    second: charcoal_45
+  - first:
+      213: -1073205361394594865
+    second: charcoal_46
+  - first:
+      213: -5763156513995622539
+    second: charcoal_47
+  - first:
+      213: -224351657042560711
+    second: charcoal_48
+  - first:
+      213: -1667445117434907492
+    second: charcoal_49
+  - first:
+      213: -6216591192389696648
+    second: charcoal_50
+  - first:
+      213: 8565862517748052486
+    second: charcoal_51
+  - first:
+      213: -9187922240620243563
+    second: charcoal_52
+  - first:
+      213: -9135043638065411739
+    second: charcoal_53
+  - first:
+      213: -9113972932166049395
+    second: charcoal_54
+  - first:
+      213: -8817082537359558034
+    second: charcoal_55
+  - first:
+      213: 6084486225290454046
+    second: charcoal_56
+  - first:
+      213: -4491925249042583079
+    second: charcoal_57
+  - first:
+      213: 3803935826925379279
+    second: charcoal_58
+  - first:
+      213: -4610719874123229475
+    second: charcoal_59
+  - first:
+      213: -2493182288062701872
+    second: charcoal_60
+  - first:
+      213: -115196698558093123
+    second: charcoal_61
+  - first:
+      213: -4614602608533029557
+    second: charcoal_62
+  - first:
+      213: 6373998831806689580
+    second: charcoal_63
+  - first:
+      213: -9151181516742457952
+    second: charcoal_64
+  - first:
+      213: -7101423965052490398
+    second: charcoal_65
+  - first:
+      213: -2994063168824240197
+    second: charcoal_66
+  - first:
+      213: 44617499062325798
+    second: charcoal_67
+  - first:
+      213: -4859376391892126378
+    second: charcoal_68
+  - first:
+      213: 9174342243242303791
+    second: charcoal_69
+  - first:
+      213: -3123443351939351145
+    second: charcoal_70
+  - first:
+      213: 570027548062107651
+    second: charcoal_71
+  - first:
+      213: -1928358455093776556
+    second: charcoal_72
+  - first:
+      213: 3563679334814134793
+    second: charcoal_73
+  - first:
+      213: -6968622175941841340
+    second: charcoal_74
+  - first:
+      213: -4839336285135275858
+    second: charcoal_75
+  - first:
+      213: -1836868400231050076
+    second: charcoal_76
+  - first:
+      213: -4281525641736170875
+    second: charcoal_77
+  - first:
+      213: 1266905553955210391
+    second: charcoal_78
+  - first:
+      213: -6822634304065545851
+    second: charcoal_79
+  - first:
+      213: 2723955383443253235
+    second: charcoal_80
+  - first:
+      213: -3539756600240764814
+    second: charcoal_81
+  - first:
+      213: -2215730236148508085
+    second: charcoal_82
+  - first:
+      213: 1201560095064713059
+    second: charcoal_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: charcoal_0
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 144
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40b4f26db9e36820800000000000000
+      internalID: 2910426783829766218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_1
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 214
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74874f2b2e02f5810800000000000000
+      internalID: 1756158537734846535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_2
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 217
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6716cecab6b5d1520800000000000000
+      internalID: 2674394271748743542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_3
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 216
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5508517bc81bb6490800000000000000
+      internalID: -7751907115662999467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_4
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 214
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba58ab70099d948f0800000000000000
+      internalID: -555673866375363157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_5
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 150
+        width: 28
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a584cdd2b4e43730800000000000000
+      internalID: 3978055827750946213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_6
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 150
+        width: 28
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0385b8efb95cbc0800000000000000
+      internalID: -3763430396036370243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_7
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 208
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3350f1d267f65fbb0800000000000000
+      internalID: -4902890065969085133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_8
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 208
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f37ebc83395412e0800000000000000
+      internalID: -2156000243664129033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_9
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 208
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c91dd886960029a0800000000000000
+      internalID: -6259996238433936959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_10
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 204
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d585845e3fe38ba40800000000000000
+      internalID: 5384122571766126685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_11
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 150
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798f5acb916408a20800000000000000
+      internalID: 3062524822965057687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_12
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 147
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bdc6d9db45d56a0800000000000000
+      internalID: -6458913117212714117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_13
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 152
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf01b4e7e38da3320800000000000000
+      internalID: 2538579102895116540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_14
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 154
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a5bf61c6b175f60800000000000000
+      internalID: 8022911412239817333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_15
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 154
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70371835f99200540800000000000000
+      internalID: 4972019752894558983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_16
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 155
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea2351d76eef4cd0800000000000000
+      internalID: -2571574732544333088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_17
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 153
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144d75265b1784920800000000000000
+      internalID: 2974752577731155009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_18
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 155
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e5c75399ab1d770800000000000000
+      internalID: 8633887127836057102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_19
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 151
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c862f8a1795f2a760800000000000000
+      internalID: 7467801161468159628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_20
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 152
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cde602a08d1220d0800000000000000
+      internalID: -3449161926300996151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_21
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 150
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd1cc54dc7a728c0800000000000000
+      internalID: -4024063241951109705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_22
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 147
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba429115ab62af1a0800000000000000
+      internalID: -6775060107759115093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_23
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 150
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08b823690af7d1d0800000000000000
+      internalID: -3325914881564559347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_24
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 143
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e569b745c0f8cfd60800000000000000
+      internalID: 7925366727384995422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_25
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 142
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2618fe50ad2516060800000000000000
+      internalID: 6944923196737945954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_26
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 143
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5d43febdd030b30800000000000000
+      internalID: 4252257711430096312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_27
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 142
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb38e3f800a396d20800000000000000
+      internalID: 3272210378339025855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_28
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 143
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918b86c16dea16470800000000000000
+      internalID: 8386176215763433497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_29
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc618c5346d11f40800000000000000
+      internalID: 5697570588403526898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_30
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffc3c37881cd2a10800000000000000
+      internalID: 1886376610740031480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_31
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 141
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28825c2da210f21d0800000000000000
+      internalID: -3373476312440821630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_32
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfce811233e67080800000000000000
+      internalID: -9189908185420476473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_33
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 80
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead5bc0ecd592a1b0800000000000000
+      internalID: -5646786206872412754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_34
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 83
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69264afcd41d618a0800000000000000
+      internalID: -6334645693723680106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_35
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c3960a8c33a9220800000000000000
+      internalID: 2493362280480717923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_36
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020e48ccba8ef9380800000000000000
+      internalID: -8962188908875685856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_37
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 87
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5326695c659b240800000000000000
+      internalID: 4807969483826279926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_38
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 79
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d5298ec4ce5b9c0800000000000000
+      internalID: -3911960886237831861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_39
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 85
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec974607d04ce5f0800000000000000
+      internalID: -726134147645989651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_40
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 81
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9357b924524447490800000000000000
+      internalID: -7749494131975817927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_41
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 87
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16239af0467b31c40800000000000000
+      internalID: 5481926811827384929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_42
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 81
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92c443f960e3e030800000000000000
+      internalID: 3522906079191417501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_43
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 89
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830229222cf18a380800000000000000
+      internalID: -8959876539989483464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_44
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 82
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bceb1bb1c1e6122a0800000000000000
+      internalID: -6764004098331001141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_45
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 89
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5c3b1efe7880770800000000000000
+      internalID: 8577254954680698283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_46
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbc70fe8653b11f0800000000000000
+      internalID: -1073205361394594865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_47
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 87
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577ff4e5fa72500b0800000000000000
+      internalID: -5763156513995622539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_48
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93935394b51f2ecf0800000000000000
+      internalID: -224351657042560711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_49
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9435dc008b0cd8e0800000000000000
+      internalID: -1667445117434907492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_50
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8734ac75f3b3ab9a0800000000000000
+      internalID: -6216591192389696648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_51
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 81
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602b435739e00e670800000000000000
+      internalID: 8565862517748052486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_52
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5955befd661fd7080800000000000000
+      internalID: -9187922240620243563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_53
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5694b61f53ec93180800000000000000
+      internalID: -9135043638065411739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_54
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81a7b5f7e9a48180800000000000000
+      internalID: -9113972932166049395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_55
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 81
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a326da52e63a580800000000000000
+      internalID: -8817082537359558034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_56
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 80
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14e1332cff607450800000000000000
+      internalID: 6084486225290454046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_57
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 82
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1753509c979a1c0800000000000000
+      internalID: -4491925249042583079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_58
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 77
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fced4400b7b4ac430800000000000000
+      internalID: 3803935826925379279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_59
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 16
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd61d0004be6300c0800000000000000
+      internalID: -4610719874123229475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_60
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 19
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de1abf1bef666dd0800000000000000
+      internalID: -2493182288062701872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_61
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 22
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8a527863db66ef0800000000000000
+      internalID: -115196698558093123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_62
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 26
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d3cc27063a5ffb0800000000000000
+      internalID: -4614602608533029557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_63
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 24
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21b798aa2ef47850800000000000000
+      internalID: 6373998831806689580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_64
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 27
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5027345e8700180800000000000000
+      internalID: -9151181516742457952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_65
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 26
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26da99b578ca27d90800000000000000
+      internalID: -7101423965052490398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_66
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 27
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb796234963f276d0800000000000000
+      internalID: -2994063168824240197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_67
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 25
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622506601638e9000800000000000000
+      internalID: 44617499062325798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_68
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 24
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655b95beae6009cb0800000000000000
+      internalID: -4859376391892126378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_69
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 23
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21615899afc15f70800000000000000
+      internalID: 9174342243242303791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_70
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 19
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d7993f1dc47a4d0800000000000000
+      internalID: -3123443351939351145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_71
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308cd6ae80529e700800000000000000
+      internalID: 570027548062107651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_72
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fa384b3381d35e0800000000000000
+      internalID: -1928358455093776556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_73
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9023ffc497bb47130800000000000000
+      internalID: 3563679334814134793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_74
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ea3156d0b7a4f90800000000000000
+      internalID: -6968622175941841340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_75
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 15
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea87adfd94937dcb0800000000000000
+      internalID: -4839336285135275858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_76
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 15
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a496111ce12286e0800000000000000
+      internalID: -1836868400231050076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_77
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 14
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582d6930d17f494c0800000000000000
+      internalID: -4281525641736170875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_78
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 15
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794487393e3f49110800000000000000
+      internalID: 1266905553955210391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_79
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 14
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58957c19f322151a0800000000000000
+      internalID: -6822634304065545851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_80
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 16
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7e5263dfe6dc520800000000000000
+      internalID: 2723955383443253235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_81
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 16
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2780e43602240eec0800000000000000
+      internalID: -3539756600240764814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_82
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 13
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a9644f6152041e0800000000000000
+      internalID: -2215730236148508085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: charcoal_83
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 16
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367ed925a8ccca010800000000000000
+      internalID: 1201560095064713059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      charcoal_0: 2910426783829766218
+      charcoal_1: 1756158537734846535
+      charcoal_10: 5384122571766126685
+      charcoal_11: 3062524822965057687
+      charcoal_12: -6458913117212714117
+      charcoal_13: 2538579102895116540
+      charcoal_14: 8022911412239817333
+      charcoal_15: 4972019752894558983
+      charcoal_16: -2571574732544333088
+      charcoal_17: 2974752577731155009
+      charcoal_18: 8633887127836057102
+      charcoal_19: 7467801161468159628
+      charcoal_2: 2674394271748743542
+      charcoal_20: -3449161926300996151
+      charcoal_21: -4024063241951109705
+      charcoal_22: -6775060107759115093
+      charcoal_23: -3325914881564559347
+      charcoal_24: 7925366727384995422
+      charcoal_25: 6944923196737945954
+      charcoal_26: 4252257711430096312
+      charcoal_27: 3272210378339025855
+      charcoal_28: 8386176215763433497
+      charcoal_29: 5697570588403526898
+      charcoal_3: -7751907115662999467
+      charcoal_30: 1886376610740031480
+      charcoal_31: -3373476312440821630
+      charcoal_32: -9189908185420476473
+      charcoal_33: -5646786206872412754
+      charcoal_34: -6334645693723680106
+      charcoal_35: 2493362280480717923
+      charcoal_36: -8962188908875685856
+      charcoal_37: 4807969483826279926
+      charcoal_38: -3911960886237831861
+      charcoal_39: -726134147645989651
+      charcoal_4: -555673866375363157
+      charcoal_40: -7749494131975817927
+      charcoal_41: 5481926811827384929
+      charcoal_42: 3522906079191417501
+      charcoal_43: -8959876539989483464
+      charcoal_44: -6764004098331001141
+      charcoal_45: 8577254954680698283
+      charcoal_46: -1073205361394594865
+      charcoal_47: -5763156513995622539
+      charcoal_48: -224351657042560711
+      charcoal_49: -1667445117434907492
+      charcoal_5: 3978055827750946213
+      charcoal_50: -6216591192389696648
+      charcoal_51: 8565862517748052486
+      charcoal_52: -9187922240620243563
+      charcoal_53: -9135043638065411739
+      charcoal_54: -9113972932166049395
+      charcoal_55: -8817082537359558034
+      charcoal_56: 6084486225290454046
+      charcoal_57: -4491925249042583079
+      charcoal_58: 3803935826925379279
+      charcoal_59: -4610719874123229475
+      charcoal_6: -3763430396036370243
+      charcoal_60: -2493182288062701872
+      charcoal_61: -115196698558093123
+      charcoal_62: -4614602608533029557
+      charcoal_63: 6373998831806689580
+      charcoal_64: -9151181516742457952
+      charcoal_65: -7101423965052490398
+      charcoal_66: -2994063168824240197
+      charcoal_67: 44617499062325798
+      charcoal_68: -4859376391892126378
+      charcoal_69: 9174342243242303791
+      charcoal_7: -4902890065969085133
+      charcoal_70: -3123443351939351145
+      charcoal_71: 570027548062107651
+      charcoal_72: -1928358455093776556
+      charcoal_73: 3563679334814134793
+      charcoal_74: -6968622175941841340
+      charcoal_75: -4839336285135275858
+      charcoal_76: -1836868400231050076
+      charcoal_77: -4281525641736170875
+      charcoal_78: 1266905553955210391
+      charcoal_79: -6822634304065545851
+      charcoal_8: -2156000243664129033
+      charcoal_80: 2723955383443253235
+      charcoal_81: -3539756600240764814
+      charcoal_82: -2215730236148508085
+      charcoal_83: 1201560095064713059
+      charcoal_9: -6259996238433936959
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
