@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
 using SimulationCore;
 
 namespace ConsoleHarness
@@ -8,62 +9,61 @@ namespace ConsoleHarness
     {
         private static void Main(string[] args)
         {
-            Console.WriteLine("=== Stage 4 Skills & Reproduction Test ===\n");
+            Console.WriteLine("=== Stage 5 QTable Persistence & Population Stats Test ===\n");
 
-            var rng = new Random(42);
+            // 1. Create a QTable, set a learned value, save to disk, and reload it
+            var qTable = new QTable(alpha: 0.1f, gamma: 0.9f, epsilon: 0.20f, minEpsilon: 0.05f);
+            var sampleState = new AgentState(
+                Species.Rabbit,
+                HungerLevel.Hungry,
+                EnergyLevel.Rested,
+                HealthLevel.Healthy,
+                MaturityStage.Adult,
+                TerrainType.Grass,
+                ThreatStatus.None,
+                FoodStatus.PlantFoodVisible,
+                SocialStatus.Alone);
 
-            // 1. Test SkillProgression (10 XP needed for level 1 -> 2, +4% bonus / -4% drain per level above 1)
-            var skills = new CharacterSkills();
-            bool leveledUp = false;
-            for (int i = 0; i < 10; i++)
-            {
-                leveledUp = SkillProgression.GainXp(skills, SkillType.Foraging, xpAmount: 1);
-            }
+            qTable.SetQ(sampleState, AgentAction.Graze, 14.5f);
 
-            float forageMult = SkillProgression.GetPositiveBonusMultiplier(skills, SkillType.Foraging);
-            float enduranceDrainMult = SkillProgression.GetReducedDrainMultiplier(skills, SkillType.Endurance);
+            string tempFile = Path.Combine(Path.GetTempPath(), "simcore_rabbit_qtable_test.txt");
+            QTablePersistence.SaveToFile(tempFile, Species.Rabbit, qTable);
+
+            QTable loadedTable = QTablePersistence.LoadFromFile(tempFile, out Species loadedSpecies);
+            float reloadedQ = loadedTable.GetQ(sampleState, AgentAction.Graze);
 
             Console.WriteLine(
-                $"[Skills] Foraging Level={skills.Foraging} (LeveledUp={leveledUp}), " +
-                $"ForageMult={forageMult:0.00}, EnduranceDrainMult={enduranceDrainMult:0.00}\n");
+                $"[Persistence] Species={loadedSpecies}, SavedEntries={qTable.Count}, " +
+                $"LoadedEntries={loadedTable.Count}, GrazeQ={reloadedQ:0.00}\n");
 
-            // 2. Test ReproductionSystem (Rabbit mating -> gestation -> birth -> SpawnRequests -> cooldown)
-            var maleRabbit = new Vitals(Gender.Male, maxHealth: 40f, initialHunger: 20f, initialEnergy: 90f)
+            if (File.Exists(tempFile))
             {
-                AgeSeconds = 70f
-            };
-            var femaleRabbit = new Vitals(Gender.Female, maxHealth: 40f, initialHunger: 25f, initialEnergy: 85f)
+                File.Delete(tempFile);
+            }
+
+            // 2. Test PopulationTracker snapshots, births, and deaths
+            var tracker = new PopulationTracker();
+            var rabbit1 = new Vitals(Gender.Female, maxHealth: 40f, initialHunger: 20f, initialEnergy: 90f)
             {
-                AgeSeconds = 70f
+                AgeSeconds = 75f // Adult (>= 60s)
             };
-            var safeBelief = new BeliefState();
+            var rabbit2 = new Vitals(Gender.Male, maxHealth: 40f, initialHunger: 45f, initialEnergy: 70f)
+            {
+                AgeSeconds = 15f // Juvenile (< 60s)
+            };
 
-            bool pregnancyStarted = ReproductionSystem.TryStartPregnancy(
+            tracker.RecordBirths(Species.Rabbit, 2);
+            tracker.RecordDeaths(Species.Rabbit, 1);
+
+            SpeciesPopulationSnapshot snap = tracker.GetSnapshot(
                 Species.Rabbit,
-                maleRabbit,
-                safeBelief,
-                femaleRabbit,
-                safeBelief);
-
-            Console.WriteLine($"[Mating] PregnancyStarted={pregnancyStarted}, FemaleIsPregnant={femaleRabbit.IsPregnant}");
-
-            // Advance 30s (Rabbit gestation = 30s)
-            List<SpawnRequest> spawns = ReproductionSystem.StepGestationAndBirth(
-                Species.Rabbit,
-                femaleRabbit,
-                deltaSeconds: 30f,
-                rng: rng);
+                new List<Vitals> { rabbit1, rabbit2 });
 
             Console.WriteLine(
-                $"[Birth] Spawns={spawns.Count}, FemalePregnantAfterBirth={femaleRabbit.IsPregnant}, " +
-                $"CooldownRemaining={ReproductionSystem.GetRemainingCooldownSeconds(femaleRabbit):0.0}s");
-
-            foreach (SpawnRequest req in spawns)
-            {
-                Console.WriteLine(
-                    $"  -> Spawn {req.Species} ({req.Gender}) HP={req.InitialHealth:0.0} " +
-                    $"Hunger={req.InitialHunger:0.0} Energy={req.InitialEnergy:0.0}");
-            }
+                $"[Population - {snap.Species}] Alive={snap.AliveCount} " +
+                $"(Adults={snap.AdultCount}, Juveniles={snap.JuvenileCount}), " +
+                $"Births={snap.TotalBirths}, Deaths={snap.TotalDeaths}, " +
+                $"AvgHP={snap.AverageHealth:0.0}, AvgHunger={snap.AverageHunger:0.0}, AvgEnergy={snap.AverageEnergy:0.0}");
         }
     }
 }
