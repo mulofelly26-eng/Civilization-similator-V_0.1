@@ -8,85 +8,61 @@ namespace ConsoleHarness
     {
         private static void Main(string[] args)
         {
-            Console.WriteLine("=== Stage 3 Multi-Tick Brain & Life-Cycle Test ===\n");
+            Console.WriteLine("=== Stage 4 Skills & Reproduction Test ===\n");
 
             var rng = new Random(42);
-            var clock = new SeasonAndClock(SeasonType.Cold);
-            var wolfQTable = new QTable(alpha: 0.1f, gamma: 0.9f, epsilon: 0.20f, minEpsilon: 0.05f);
 
-            var wolfVitals = new Vitals(Gender.Male, maxHealth: 100f, initialHunger: 45f, initialEnergy: 80f);
-            wolfVitals.AgeSeconds = 130f; // Adult wolf
-            var wolfBelief = new BeliefState();
-            wolfBelief.ObserveFood(isPrey: true, memoryDurationSeconds: 8f);
-
-            const int ticks = 10;
-            const float dt = 1.0f;
-
-            for (int tick = 1; tick <= ticks; tick++)
+            // 1. Test SkillProgression (10 XP needed for level 1 -> 2, +4% bonus / -4% drain per level above 1)
+            var skills = new CharacterSkills();
+            bool leveledUp = false;
+            for (int i = 0; i < 10; i++)
             {
-                clock.Advance(dt);
-                wolfBelief.Tick(dt);
+                leveledUp = SkillProgression.GainXp(skills, SkillType.Foraging, xpAmount: 1);
+            }
 
-                AgentState prevState = AgentState.Build(Species.Wolf, wolfVitals, TerrainType.Grass, wolfBelief);
+            float forageMult = SkillProgression.GetPositiveBonusMultiplier(skills, SkillType.Foraging);
+            float enduranceDrainMult = SkillProgression.GetReducedDrainMultiplier(skills, SkillType.Endurance);
 
-                // Layer 1: Tactical rules override; Layer 2: Q-table over legal actions
-                IReadOnlyList<AgentAction> legalActions = ActionCatalog.GetLegalActions(Species.Wolf);
-                AgentAction chosenAction;
-                bool usedTacticalRule = TacticalRules.TryGetAction(prevState, wolfVitals, out AgentAction tacticalAction);
+            Console.WriteLine(
+                $"[Skills] Foraging Level={skills.Foraging} (LeveledUp={leveledUp}), " +
+                $"ForageMult={forageMult:0.00}, EnduranceDrainMult={enduranceDrainMult:0.00}\n");
 
-                if (usedTacticalRule)
-                {
-                    chosenAction = tacticalAction;
-                }
-                else
-                {
-                    chosenAction = wolfQTable.SelectAction(prevState, legalActions, rng);
-                }
+            // 2. Test ReproductionSystem (Rabbit mating -> gestation -> birth -> SpawnRequests -> cooldown)
+            var maleRabbit = new Vitals(Gender.Male, maxHealth: 40f, initialHunger: 20f, initialEnergy: 90f)
+            {
+                AgeSeconds = 70f
+            };
+            var femaleRabbit = new Vitals(Gender.Female, maxHealth: 40f, initialHunger: 25f, initialEnergy: 85f)
+            {
+                AgeSeconds = 70f
+            };
+            var safeBelief = new BeliefState();
 
-                bool isSprinting = chosenAction == AgentAction.StalkAndHuntRabbit || chosenAction == AgentAction.PackAttackHuman;
-                bool isResting = chosenAction == AgentAction.RestInDen;
+            bool pregnancyStarted = ReproductionSystem.TryStartPregnancy(
+                Species.Rabbit,
+                maleRabbit,
+                safeBelief,
+                femaleRabbit,
+                safeBelief);
 
-                LifeCycleStepResult stepResult = VitalsAndLifeCycleStepper.Step(
-                    Species.Wolf,
-                    wolfVitals,
-                    wolfBelief,
-                    dt,
-                    isSprinting: isSprinting,
-                    isResting: isResting,
-                    rng: rng);
+            Console.WriteLine($"[Mating] PregnancyStarted={pregnancyStarted}, FemaleIsPregnant={femaleRabbit.IsPregnant}");
 
-                // Simulate a successful hunt on tick 4 to verify reward + Q-update
-                bool ateFood = false;
-                if (tick == 4 && chosenAction == AgentAction.StalkAndHuntRabbit)
-                {
-                    wolfVitals.Hunger = Math.Max(0f, wolfVitals.Hunger - 35f);
-                    ateFood = true;
-                }
+            // Advance 30s (Rabbit gestation = 30s)
+            List<SpawnRequest> spawns = ReproductionSystem.StepGestationAndBirth(
+                Species.Rabbit,
+                femaleRabbit,
+                deltaSeconds: 30f,
+                rng: rng);
 
-                AgentState nextState = AgentState.Build(Species.Wolf, wolfVitals, TerrainType.Grass, wolfBelief);
-                float reward = RewardCalculator.ComputeReward(
-                    prevState,
-                    chosenAction,
-                    nextState,
-                    dt,
-                    ateFood: ateFood,
-                    died: stepResult.Died);
+            Console.WriteLine(
+                $"[Birth] Spawns={spawns.Count}, FemalePregnantAfterBirth={femaleRabbit.IsPregnant}, " +
+                $"CooldownRemaining={ReproductionSystem.GetRemainingCooldownSeconds(femaleRabbit):0.0}s");
 
-                if (!usedTacticalRule)
-                {
-                    wolfQTable.Update(prevState, chosenAction, reward, nextState, legalActions, epsilonDecay: 0.005f);
-                }
-
+            foreach (SpawnRequest req in spawns)
+            {
                 Console.WriteLine(
-                    $"Tick {tick:00} | Season={clock.Season} (Night={clock.IsNight}) | " +
-                    $"Action={chosenAction} | Hunger={wolfVitals.Hunger:0.0} | Energy={wolfVitals.Energy:0.0} | " +
-                    $"Reward={reward:+0.0;-0.0} | QEntries={wolfQTable.Count}");
-
-                if (stepResult.Died)
-                {
-                    Console.WriteLine("Agent died during simulation.");
-                    break;
-                }
+                    $"  -> Spawn {req.Species} ({req.Gender}) HP={req.InitialHealth:0.0} " +
+                    $"Hunger={req.InitialHunger:0.0} Energy={req.InitialEnergy:0.0}");
             }
         }
     }
