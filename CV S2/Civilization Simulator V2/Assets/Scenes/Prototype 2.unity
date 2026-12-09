@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 33ab377b49aa14f6fae6e5bac230a5d4, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -119,6 +119,83 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &2761826
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2761828}
+  - component: {fileID: 2761827}
+  m_Layer: 0
+  m_Name: Cycle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2761827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2761826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 205600f104fd2af4a86293c2ab346ad5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  daySkybox: {fileID: 2100000, guid: 12ccb828343c3405fb94289774b51aad, type: 2}
+  nightSkybox: {fileID: 2100000, guid: 8202c457dff32486ba5ae1f2f548d983, type: 2}
+  sunLight: {fileID: 0}
+  startYear: 1400
+  startMonth: 1
+  startDay: 1
+  daysPerMonth: 30
+  hotMonths: 000000000101010101010000
+  sunriseHour: 6
+  sunsetHour: 18
+  coldDay:
+    normalSeconds: 180
+    fastSeconds: 20
+  coldNight:
+    normalSeconds: 120
+    fastSeconds: 15
+  hotDay:
+    normalSeconds: 120
+    fastSeconds: 15
+  hotNight:
+    normalSeconds: 180
+    fastSeconds: 20
+  fastForward: 0
+  speedUpWholeSimulation: 1
+  sunAzimuth: 30
+  horizonColor: {r: 1, g: 0.55, b: 0.3, a: 1}
+  noonColor: {r: 1, g: 0.96, b: 0.88, a: 1}
+  moonColor: {r: 0.45, g: 0.55, b: 0.9, a: 1}
+  sunIntensity: 1.1
+  moonIntensity: 0.2
+  dayAmbient: {r: 0.55, g: 0.6, b: 0.7, a: 1}
+  nightAmbient: {r: 0.06, g: 0.08, b: 0.16, a: 1}
+  skyFadeFraction: 0.1
+--- !u!4 &2761828
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2761826}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 339.35913, y: 23.8342, z: 157.05019}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1372836601
 GameObject:
   m_ObjectHideFlags: 0
@@ -227,6 +304,7 @@ GameObject:
   - component: {fileID: 2014212117}
   - component: {fileID: 2014212116}
   - component: {fileID: 2014212115}
+  - component: {fileID: 2014212118}
   m_Layer: 0
   m_Name: World3d
   m_TagString: Untagged
@@ -314,6 +392,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2014212118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014212114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7af45a8157794614c8cf5587abf9a775, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &2022756739
 GameObject:
   m_ObjectHideFlags: 0
@@ -429,3 +519,4 @@ SceneRoots:
   - {fileID: 2022756742}
   - {fileID: 1372836603}
   - {fileID: 2014212117}
+  - {fileID: 2761828}
