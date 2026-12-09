@@ -1,0 +1,1755 @@
+fileFormatVersion: 2
+guid: 57a7cd7f9cdf171468eda4817701d1ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7748819261645216319
+    second: bronze_0
+  - first:
+      213: 4269298722081072831
+    second: bronze_1
+  - first:
+      213: -8171231330292200708
+    second: bronze_2
+  - first:
+      213: -7427065870603254005
+    second: bronze_3
+  - first:
+      213: -8700832849463472278
+    second: bronze_4
+  - first:
+      213: 6179235198710680579
+    second: bronze_5
+  - first:
+      213: 2124915590767466692
+    second: bronze_6
+  - first:
+      213: -1860087519121451637
+    second: bronze_7
+  - first:
+      213: -8018399639999772830
+    second: bronze_8
+  - first:
+      213: 243898322901197822
+    second: bronze_9
+  - first:
+      213: 4773101646539231775
+    second: bronze_10
+  - first:
+      213: -5107582934752367915
+    second: bronze_11
+  - first:
+      213: -3216717100358122318
+    second: bronze_12
+  - first:
+      213: 3525716617071953501
+    second: bronze_13
+  - first:
+      213: -254004749977639724
+    second: bronze_14
+  - first:
+      213: -384775634871722065
+    second: bronze_15
+  - first:
+      213: -5109546728296934419
+    second: bronze_16
+  - first:
+      213: -3335999885016738206
+    second: bronze_17
+  - first:
+      213: 6374799114695324835
+    second: bronze_18
+  - first:
+      213: 771960455845852005
+    second: bronze_19
+  - first:
+      213: -3503194206317194891
+    second: bronze_20
+  - first:
+      213: -8050827036554759298
+    second: bronze_21
+  - first:
+      213: -7054869102842906749
+    second: bronze_22
+  - first:
+      213: 3278679556636793893
+    second: bronze_23
+  - first:
+      213: -5878909142512870982
+    second: bronze_24
+  - first:
+      213: 1822762379119423815
+    second: bronze_25
+  - first:
+      213: -9083155477960789840
+    second: bronze_26
+  - first:
+      213: -1187257923978240526
+    second: bronze_27
+  - first:
+      213: -3469407238907723023
+    second: bronze_28
+  - first:
+      213: -6760145206728488804
+    second: bronze_29
+  - first:
+      213: -4900004286850337017
+    second: bronze_30
+  - first:
+      213: -3962548371495010731
+    second: bronze_31
+  - first:
+      213: -3848105260991255729
+    second: bronze_32
+  - first:
+      213: 3897305498072547684
+    second: bronze_33
+  - first:
+      213: -2586590670208320283
+    second: bronze_34
+  - first:
+      213: -8589634023308485341
+    second: bronze_35
+  - first:
+      213: 5764803624774906589
+    second: bronze_36
+  - first:
+      213: 7410718783879464279
+    second: bronze_37
+  - first:
+      213: 575791489559760704
+    second: bronze_38
+  - first:
+      213: -356471340297545884
+    second: bronze_39
+  - first:
+      213: -8832157626144544899
+    second: bronze_40
+  - first:
+      213: -5597245408167437910
+    second: bronze_41
+  - first:
+      213: 4536140948229658982
+    second: bronze_42
+  - first:
+      213: -1665615124555007063
+    second: bronze_43
+  - first:
+      213: -6701635711700675899
+    second: bronze_44
+  - first:
+      213: 486195643903484893
+    second: bronze_45
+  - first:
+      213: 1319940510395767092
+    second: bronze_46
+  - first:
+      213: -6078456563486594013
+    second: bronze_47
+  - first:
+      213: 2405748642947742982
+    second: bronze_48
+  - first:
+      213: -5244744125799061491
+    second: bronze_49
+  - first:
+      213: -4953843766220483736
+    second: bronze_50
+  - first:
+      213: 41312627328945604
+    second: bronze_51
+  - first:
+      213: -3431172775523708500
+    second: bronze_52
+  - first:
+      213: -3314083197794485791
+    second: bronze_53
+  - first:
+      213: -2560520258672260797
+    second: bronze_54
+  - first:
+      213: -8299952668900375942
+    second: bronze_55
+  - first:
+      213: 8730138005715960324
+    second: bronze_56
+  - first:
+      213: -4025770182022328504
+    second: bronze_57
+  - first:
+      213: -8247192035792835819
+    second: bronze_58
+  - first:
+      213: -7805868997049132581
+    second: bronze_59
+  - first:
+      213: 8090840730819599459
+    second: bronze_60
+  - first:
+      213: 3204029049794846125
+    second: bronze_61
+  - first:
+      213: -1015884275665899240
+    second: bronze_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bronze_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 218
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5aee0cfe9a67490800000000000000
+      internalID: -7748819261645216319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 218
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6eba961989f3b30800000000000000
+      internalID: 4269298722081072831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 218
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa046ce564f99e80800000000000000
+      internalID: -8171231330292200708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_3
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 217
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b070443e0f2cde890800000000000000
+      internalID: -7427065870603254005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_4
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 218
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f0ea55f9e604780800000000000000
+      internalID: -8700832849463472278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_5
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 218
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c8dba9cad01c550800000000000000
+      internalID: 6179235198710680579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_6
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 218
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c85265b8773d7d10800000000000000
+      internalID: 2124915590767466692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_7
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 217
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85d0aba144af26e0800000000000000
+      internalID: -1860087519121451637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_8
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 218
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26781beb20ce8b090800000000000000
+      internalID: -8018399639999772830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3e6d18b30826300800000000000000
+      internalID: 243898322901197822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_10
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 152
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f129dc698a67d3240800000000000000
+      internalID: 4773101646539231775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_11
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5daec39c1683e19b0800000000000000
+      internalID: -5107582934752367915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_12
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 151
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4ca3217dceb53d0800000000000000
+      internalID: -3216717100358122318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_13
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56044b459cdde030800000000000000
+      internalID: 3525716617071953501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_14
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 152
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d422529608997cf0800000000000000
+      internalID: -254004749977639724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_15
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafde35499009aaf0800000000000000
+      internalID: -384775634871722065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_16
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 152
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de31a98725e3719b0800000000000000
+      internalID: -5109546728296934419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_17
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26655da87c524b1d0800000000000000
+      internalID: -3335999885016738206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_18
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 152
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4b3e90506d77850800000000000000
+      internalID: 6374799114695324835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_19
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563375fc1fd86ba00800000000000000
+      internalID: 771960455845852005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_20
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 151
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571d1491e67226fc0800000000000000
+      internalID: -3503194206317194891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_21
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73fa022777b54090800000000000000
+      internalID: -8050827036554759298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_22
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 152
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3877b24ede1181e90800000000000000
+      internalID: -7054869102842906749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_23
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52cdba18fa5308d20800000000000000
+      internalID: 3278679556636793893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_24
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 152
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab959bd584be96ea0800000000000000
+      internalID: -5878909142512870982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_25
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741fb55f9b0cb4910800000000000000
+      internalID: 1822762379119423815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_26
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 152
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0f088a73622f180800000000000000
+      internalID: -9083155477960789840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_27
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd52806533068fe0800000000000000
+      internalID: -1187257923978240526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_28
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f28cb77f703adfc0800000000000000
+      internalID: -3469407238907723023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_29
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9883e250c32f22a0800000000000000
+      internalID: -6760145206728488804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_30
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707f46cff00bffbb0800000000000000
+      internalID: -4900004286850337017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_31
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ebcb720433209c0800000000000000
+      internalID: -3962548371495010731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_32
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bed4c37a8c89ac0800000000000000
+      internalID: -3848105260991255729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_33
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 88
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4618ac1a3b2061630800000000000000
+      internalID: 3897305498072547684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_34
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecb4e26d759a1cd0800000000000000
+      internalID: -2586590670208320283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_35
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d961a9d5d7bc880800000000000000
+      internalID: -8589634023308485341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_36
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2b79e7a52b00050800000000000000
+      internalID: 5764803624774906589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_37
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7554373687928d660800000000000000
+      internalID: 7410718783879464279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_38
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f07ef1f4f9df700800000000000000
+      internalID: 575791489559760704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_39
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46715f4643f8d0bf0800000000000000
+      internalID: -356471340297545884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_40
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77a56d0f6fdd6580800000000000000
+      internalID: -8832157626144544899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_41
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa95e7de4f69252b0800000000000000
+      internalID: -5597245408167437910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_42
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 88
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669155ea82c93fe30800000000000000
+      internalID: 4536140948229658982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_43
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab71687edb82e8e0800000000000000
+      internalID: -1665615124555007063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_44
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c25206b3d10ff2a0800000000000000
+      internalID: -6701635711700675899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_45
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3a536bc505fb600800000000000000
+      internalID: 486195643903484893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_46
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43999ce96ee515210800000000000000
+      internalID: 1319940510395767092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_47
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c6db6e5fbf4aba0800000000000000
+      internalID: -6078456563486594013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_48
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d37c105afe26120800000000000000
+      internalID: 2405748642947742982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_49
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d082ee3610de637b0800000000000000
+      internalID: -5244744125799061491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_50
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86315a95759604bb0800000000000000
+      internalID: -4953843766220483736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_51
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd0eac9d95c29000800000000000000
+      internalID: 41312627328945604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_52
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca11bef2a860260d0800000000000000
+      internalID: -3431172775523708500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_53
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e97e5fe3e20202d0800000000000000
+      internalID: -3314083197794485791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_54
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34906a51464377cd0800000000000000
+      internalID: -2560520258672260797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_55
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7243adc505a0dc80800000000000000
+      internalID: -8299952668900375942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_56
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40246de034ea72970800000000000000
+      internalID: 8730138005715960324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_57
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f033159579128c0800000000000000
+      internalID: -4025770182022328504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_58
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b2328f9861c8d80800000000000000
+      internalID: -8247192035792835819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_59
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9d6a3218bfba390800000000000000
+      internalID: -7805868997049132581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_60
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c93ce07c0784070800000000000000
+      internalID: 8090840730819599459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_61
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daddd03f17ff67c20800000000000000
+      internalID: 3204029049794846125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bronze_62
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811770832aad6e1f0800000000000000
+      internalID: -1015884275665899240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bronze_0: -7748819261645216319
+      bronze_1: 4269298722081072831
+      bronze_10: 4773101646539231775
+      bronze_11: -5107582934752367915
+      bronze_12: -3216717100358122318
+      bronze_13: 3525716617071953501
+      bronze_14: -254004749977639724
+      bronze_15: -384775634871722065
+      bronze_16: -5109546728296934419
+      bronze_17: -3335999885016738206
+      bronze_18: 6374799114695324835
+      bronze_19: 771960455845852005
+      bronze_2: -8171231330292200708
+      bronze_20: -3503194206317194891
+      bronze_21: -8050827036554759298
+      bronze_22: -7054869102842906749
+      bronze_23: 3278679556636793893
+      bronze_24: -5878909142512870982
+      bronze_25: 1822762379119423815
+      bronze_26: -9083155477960789840
+      bronze_27: -1187257923978240526
+      bronze_28: -3469407238907723023
+      bronze_29: -6760145206728488804
+      bronze_3: -7427065870603254005
+      bronze_30: -4900004286850337017
+      bronze_31: -3962548371495010731
+      bronze_32: -3848105260991255729
+      bronze_33: 3897305498072547684
+      bronze_34: -2586590670208320283
+      bronze_35: -8589634023308485341
+      bronze_36: 5764803624774906589
+      bronze_37: 7410718783879464279
+      bronze_38: 575791489559760704
+      bronze_39: -356471340297545884
+      bronze_4: -8700832849463472278
+      bronze_40: -8832157626144544899
+      bronze_41: -5597245408167437910
+      bronze_42: 4536140948229658982
+      bronze_43: -1665615124555007063
+      bronze_44: -6701635711700675899
+      bronze_45: 486195643903484893
+      bronze_46: 1319940510395767092
+      bronze_47: -6078456563486594013
+      bronze_48: 2405748642947742982
+      bronze_49: -5244744125799061491
+      bronze_5: 6179235198710680579
+      bronze_50: -4953843766220483736
+      bronze_51: 41312627328945604
+      bronze_52: -3431172775523708500
+      bronze_53: -3314083197794485791
+      bronze_54: -2560520258672260797
+      bronze_55: -8299952668900375942
+      bronze_56: 8730138005715960324
+      bronze_57: -4025770182022328504
+      bronze_58: -8247192035792835819
+      bronze_59: -7805868997049132581
+      bronze_6: 2124915590767466692
+      bronze_60: 8090840730819599459
+      bronze_61: 3204029049794846125
+      bronze_62: -1015884275665899240
+      bronze_7: -1860087519121451637
+      bronze_8: -8018399639999772830
+      bronze_9: 243898322901197822
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

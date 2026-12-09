@@ -1,0 +1,2665 @@
+fileFormatVersion: 2
+guid: 2e67691fca0626b4eb0196850af14cb5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5390370496338201522
+    second: tan_0
+  - first:
+      213: 9200522003095833580
+    second: tan_1
+  - first:
+      213: -7369178985977127941
+    second: tan_2
+  - first:
+      213: -793021777817764151
+    second: tan_3
+  - first:
+      213: -4688456133091148442
+    second: tan_4
+  - first:
+      213: -5011830667937956941
+    second: tan_5
+  - first:
+      213: 1899142421892239069
+    second: tan_6
+  - first:
+      213: 2401885483126730152
+    second: tan_7
+  - first:
+      213: 6238976592822481187
+    second: tan_8
+  - first:
+      213: -5796968430734132534
+    second: tan_9
+  - first:
+      213: -6758359825561971485
+    second: tan_10
+  - first:
+      213: -666673805039092687
+    second: tan_11
+  - first:
+      213: 2741997538234819389
+    second: tan_12
+  - first:
+      213: 8942455674730152586
+    second: tan_13
+  - first:
+      213: -7393619498696951877
+    second: tan_14
+  - first:
+      213: 6694264323324917477
+    second: tan_15
+  - first:
+      213: -5403423260569044361
+    second: tan_16
+  - first:
+      213: 8492069303355845665
+    second: tan_17
+  - first:
+      213: -3539430762671339835
+    second: tan_18
+  - first:
+      213: -4779722441036350839
+    second: tan_19
+  - first:
+      213: 4688653014044154297
+    second: tan_20
+  - first:
+      213: 4398177312529756151
+    second: tan_21
+  - first:
+      213: -1316669562137893439
+    second: tan_22
+  - first:
+      213: -1280657129738315762
+    second: tan_23
+  - first:
+      213: -2585438633247455077
+    second: tan_24
+  - first:
+      213: -1102590631409888154
+    second: tan_25
+  - first:
+      213: 109951420763854102
+    second: tan_26
+  - first:
+      213: -5028631079365309932
+    second: tan_27
+  - first:
+      213: -1213749288922982594
+    second: tan_28
+  - first:
+      213: 5762764337976787208
+    second: tan_29
+  - first:
+      213: 5294365609347280296
+    second: tan_30
+  - first:
+      213: 2502270483161185494
+    second: tan_31
+  - first:
+      213: 4268215181412656037
+    second: tan_32
+  - first:
+      213: 5760105788816370688
+    second: tan_33
+  - first:
+      213: -7943388280049407395
+    second: tan_34
+  - first:
+      213: -2434952941732954318
+    second: tan_35
+  - first:
+      213: 4893401711151941774
+    second: tan_36
+  - first:
+      213: -7138675318620522656
+    second: tan_37
+  - first:
+      213: -2427123047741218612
+    second: tan_38
+  - first:
+      213: 1633347367174227909
+    second: tan_39
+  - first:
+      213: -1170620038210406052
+    second: tan_40
+  - first:
+      213: 6925851824846144336
+    second: tan_41
+  - first:
+      213: -1488156379800600013
+    second: tan_42
+  - first:
+      213: 3730425020657276057
+    second: tan_43
+  - first:
+      213: 3890445251392576206
+    second: tan_44
+  - first:
+      213: 9157183128675342593
+    second: tan_45
+  - first:
+      213: 6581644710645750822
+    second: tan_46
+  - first:
+      213: -8467735329688120905
+    second: tan_47
+  - first:
+      213: 6239514021003163953
+    second: tan_48
+  - first:
+      213: -8988190798821899093
+    second: tan_49
+  - first:
+      213: 6352659481019242995
+    second: tan_50
+  - first:
+      213: -3958797460292695059
+    second: tan_51
+  - first:
+      213: 1045512624186483293
+    second: tan_52
+  - first:
+      213: -7296889784492685073
+    second: tan_53
+  - first:
+      213: 9177936340050425574
+    second: tan_54
+  - first:
+      213: 4496320181711342531
+    second: tan_55
+  - first:
+      213: 2340131843559353539
+    second: tan_56
+  - first:
+      213: -1080472156359674604
+    second: tan_57
+  - first:
+      213: 5026966163971347199
+    second: tan_58
+  - first:
+      213: 1211142465823204895
+    second: tan_59
+  - first:
+      213: -7103955137104062516
+    second: tan_60
+  - first:
+      213: -8488404554897274572
+    second: tan_61
+  - first:
+      213: 8119828986442633393
+    second: tan_62
+  - first:
+      213: 4946059037636799400
+    second: tan_63
+  - first:
+      213: -951507093496827894
+    second: tan_64
+  - first:
+      213: 4507792025414469238
+    second: tan_65
+  - first:
+      213: -8999381331981954432
+    second: tan_66
+  - first:
+      213: -8970173164140174281
+    second: tan_67
+  - first:
+      213: 969314572005796802
+    second: tan_68
+  - first:
+      213: 6609966524093686453
+    second: tan_69
+  - first:
+      213: 673762678682302265
+    second: tan_70
+  - first:
+      213: 6629577599330220398
+    second: tan_71
+  - first:
+      213: 8544289498672919634
+    second: tan_72
+  - first:
+      213: 5547437148025031217
+    second: tan_73
+  - first:
+      213: -7208289634465705064
+    second: tan_74
+  - first:
+      213: 5609542528310596404
+    second: tan_75
+  - first:
+      213: -6460877213828564032
+    second: tan_76
+  - first:
+      213: 7211680178156596208
+    second: tan_77
+  - first:
+      213: 8347805543196769955
+    second: tan_78
+  - first:
+      213: -4527874711346535300
+    second: tan_79
+  - first:
+      213: -6296399815970781133
+    second: tan_80
+  - first:
+      213: 6609842978719576031
+    second: tan_81
+  - first:
+      213: 4141752145046617120
+    second: tan_82
+  - first:
+      213: 6314673450959986613
+    second: tan_83
+  - first:
+      213: -5729023187883627941
+    second: tan_84
+  - first:
+      213: 1219021754570242757
+    second: tan_85
+  - first:
+      213: 2799473499401479744
+    second: tan_86
+  - first:
+      213: 7567346826827796004
+    second: tan_87
+  - first:
+      213: 5673803298719390668
+    second: tan_88
+  - first:
+      213: -3555354109266937563
+    second: tan_89
+  - first:
+      213: 1499030539881105683
+    second: tan_90
+  - first:
+      213: 3762557850599958168
+    second: tan_91
+  - first:
+      213: 4500160875767211932
+    second: tan_92
+  - first:
+      213: -6591038482803969448
+    second: tan_93
+  - first:
+      213: -2279007931916377215
+    second: tan_94
+  - first:
+      213: -6806229001277576578
+    second: tan_95
+  - first:
+      213: -4413171391928605639
+    second: tan_96
+  - first:
+      213: -6543465160197083068
+    second: tan_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tan_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 201
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb0cf138617eca40800000000000000
+      internalID: 5390370496338201522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 199
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb41bee302deaf70800000000000000
+      internalID: 9200522003095833580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 199
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb5f8e71ca6bb990800000000000000
+      internalID: -7369178985977127941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_3
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 199
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cef50a05ee9ef4f0800000000000000
+      internalID: -793021777817764151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_4
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 199
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66db91accf14feeb0800000000000000
+      internalID: -4688456133091148442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_5
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 199
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb3623bf86627ab0800000000000000
+      internalID: -5011830667937956941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_6
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 199
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde03ca78fb1b5a10800000000000000
+      internalID: 1899142421892239069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_7
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 199
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adafe40f16355120800000000000000
+      internalID: 2401885483126730152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_8
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 199
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3213929d72c459650800000000000000
+      internalID: 6238976592822481187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_9
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 199
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca30f70de70d8fa0800000000000000
+      internalID: -5796968430734132534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_10
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 199
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e49b15cb8b7532a0800000000000000
+      internalID: -6758359825561971485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_11
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 199
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c369dd4bf7fb6f0800000000000000
+      internalID: -666673805039092687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_12
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 199
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d336b79bb388d0620800000000000000
+      internalID: 2741997538234819389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_13
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 139
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8287f79e0cf91c70800000000000000
+      internalID: 8942455674730152586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 138
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb734cf2d36946990800000000000000
+      internalID: -7393619498696951877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_15
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 139
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e63a503fedc6ec50800000000000000
+      internalID: 6694264323324917477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 138
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77af2be4c2f2305b0800000000000000
+      internalID: -5403423260569044361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_17
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 139
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c268ad904e9d570800000000000000
+      internalID: 8492069303355845665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_18
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 138
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c682eb597a61eec0800000000000000
+      internalID: -3539430762671339835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_19
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 139
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ab01193c30badb0800000000000000
+      internalID: -4779722441036350839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_20
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 138
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b99a212311711140800000000000000
+      internalID: 4688653014044154297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_21
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 139
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffa48496f6790d30800000000000000
+      internalID: 4398177312529756151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_22
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 138
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5a33e52004abde0800000000000000
+      internalID: -1316669562137893439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_23
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 141
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0850ee20213a3ee0800000000000000
+      internalID: -1280657129738315762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_24
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 139
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98c6b4e24dae1cd0800000000000000
+      internalID: -2585438633247455077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_25
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 143
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664d32a99afc2b0f0800000000000000
+      internalID: -1102590631409888154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_26
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 142
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615dd211c30a68100800000000000000
+      internalID: 109951420763854102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_27
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 142
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a01f71da6b63ab0800000000000000
+      internalID: -5028631079365309932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_28
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 141
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37dc53d375e72fe0800000000000000
+      internalID: -1213749288922982594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_29
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 142
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801456902a379ff40800000000000000
+      internalID: 5762764337976787208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_30
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 140
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad6030987d597940800000000000000
+      internalID: 5294365609347280296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_31
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 140
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc74c03fb9d9b220800000000000000
+      internalID: 2502270483161185494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_32
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 139
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3e701f71fbb3b30800000000000000
+      internalID: 4268215181412656037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_33
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 140
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c221352b100ff40800000000000000
+      internalID: 5760105788816370688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_34
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 139
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a67a6f17a63c190800000000000000
+      internalID: -7943388280049407395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_35
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 140
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ff63f433f453ed0800000000000000
+      internalID: -2434952941732954318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_36
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 138
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8800801eead8e340800000000000000
+      internalID: 4893401711151941774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_37
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 140
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06776cabe945eec90800000000000000
+      internalID: -7138675318620522656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_38
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 139
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0a8319270215ed0800000000000000
+      internalID: -2427123047741218612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_39
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 74
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c74d3fc6c0daa610800000000000000
+      internalID: 1633347367174227909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_40
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 74
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59b387074f11cfe0800000000000000
+      internalID: -1170620038210406052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_41
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 74
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05302fa3a819d1060800000000000000
+      internalID: 6925851824846144336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_42
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 74
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33201cb38a1095be0800000000000000
+      internalID: -1488156379800600013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_43
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 75
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9949189aac125c330800000000000000
+      internalID: 3730425020657276057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_44
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca1c5bf753adf530800000000000000
+      internalID: 3890445251392576206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_45
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 75
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109d4e7e989d41f70800000000000000
+      internalID: 9157183128675342593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_46
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c5ed74ef2b65b50800000000000000
+      internalID: 6581644710645750822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_47
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 90
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b11ae5e49f8c7a80800000000000000
+      internalID: -8467735329688120905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_48
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 75
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13976f891f4379650800000000000000
+      internalID: 6239514021003163953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_49
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 74
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba449c60718834380800000000000000
+      internalID: -8988190798821899093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_50
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 88
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f95b21e32e292850800000000000000
+      internalID: 6352659481019242995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_51
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb09893fa68f09c0800000000000000
+      internalID: -3958797460292695059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_52
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 90
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5262dc3138628e00800000000000000
+      internalID: 1045512624186483293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_53
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8032ec66d3cba90800000000000000
+      internalID: -7296889784492685073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_54
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 92
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6bad779749e5f70800000000000000
+      internalID: 9177936340050425574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_55
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb035bf163266e30800000000000000
+      internalID: 4496320181711342531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_56
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 92
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc6fee5381d97020800000000000000
+      internalID: 2340131843559353539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_57
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 75
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4153b726c446101f0800000000000000
+      internalID: -1080472156359674604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_58
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff29b65971f53c540800000000000000
+      internalID: 5026966163971347199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_59
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 91
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1668cfd7a7dec010800000000000000
+      internalID: 1211142465823204895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_60
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 75
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7d990f07ea96d90800000000000000
+      internalID: -7103955137104062516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_61
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4394a83e701233a80800000000000000
+      internalID: -8488404554897274572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_62
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 75
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b055d5417d6fa070800000000000000
+      internalID: 8119828986442633393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_63
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aba3784d7ee3a440800000000000000
+      internalID: 4946059037636799400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_64
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 86
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a007bdaf6519bc2f0800000000000000
+      internalID: -951507093496827894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_65
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6760b2cb6f4ee8e30800000000000000
+      internalID: 4507792025414469238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_66
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 75
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0821fecfb56cb1380800000000000000
+      internalID: -8999381331981954432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_67
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 74
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734eea1880b838380800000000000000
+      internalID: -8970173164140174281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_68
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 75
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbe304b772b37d00800000000000000
+      internalID: 969314572005796802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_69
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 75
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2e3d558815bbb50800000000000000
+      internalID: 6609966524093686453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_70
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 75
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93736c5269fa95900800000000000000
+      internalID: 673762678682302265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_71
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 75
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69f6fa93bdf00c50800000000000000
+      internalID: 6629577599330220398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_72
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 10
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254ff7a870a639670800000000000000
+      internalID: 8544289498672919634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_73
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 11
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a86ddc1b47cfc40800000000000000
+      internalID: 5547437148025031217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_74
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 10
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8939a83c4c207fb90800000000000000
+      internalID: -7208289634465705064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_75
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 11
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4335668753919dd40800000000000000
+      internalID: 5609542528310596404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_76
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 10
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb355cb76a5656a0800000000000000
+      internalID: -6460877213828564032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_77
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 11
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbefb4b9e8051460800000000000000
+      internalID: 7211680178156596208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_78
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 10
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aeb748b9ec59d370800000000000000
+      internalID: 8347805543196769955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_79
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 11
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7427b290f1c921c0800000000000000
+      internalID: -4527874711346535300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_80
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 10
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3380a352ab1be98a0800000000000000
+      internalID: -6296399815970781133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_81
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 11
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfa0bf2b21eabb50800000000000000
+      internalID: 6609842978719576031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_82
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 11
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c3739c1a57a7930800000000000000
+      internalID: 4141752145046617120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_83
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 13
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf5f0d0c0a32a750800000000000000
+      internalID: 6314673450959986613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_84
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 14
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a6838a3cb6e70b0800000000000000
+      internalID: -5729023187883627941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_85
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 15
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5caf1aeb3d5dae010800000000000000
+      internalID: 1219021754570242757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_86
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 13
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046e1f1c05ab9d620800000000000000
+      internalID: 2799473499401479744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_87
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 14
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e004178dd940960800000000000000
+      internalID: 7567346826827796004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_88
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 12
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbdb910a066dbe40800000000000000
+      internalID: 5673803298719390668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_89
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 14
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5293b625648d8aec0800000000000000
+      internalID: -3555354109266937563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_90
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 11
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31943157550adc410800000000000000
+      internalID: 1499030539881105683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_91
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 11
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8962ed32e6a473430800000000000000
+      internalID: 3762557850599958168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_92
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 11
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9727304978c37e30800000000000000
+      internalID: 4500160875767211932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_93
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 12
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8523a83bb6de784a0800000000000000
+      internalID: -6591038482803969448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_94
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 10
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183a3d15c565f50e0800000000000000
+      internalID: -2279007931916377215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_95
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 12
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a63e6c8ca6b81a0800000000000000
+      internalID: -6806229001277576578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_96
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 11
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934ed23400441c2c0800000000000000
+      internalID: -4413171391928605639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tan_97
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 12
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440fe460b11f035a0800000000000000
+      internalID: -6543465160197083068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tan_0: 5390370496338201522
+      tan_1: 9200522003095833580
+      tan_10: -6758359825561971485
+      tan_11: -666673805039092687
+      tan_12: 2741997538234819389
+      tan_13: 8942455674730152586
+      tan_14: -7393619498696951877
+      tan_15: 6694264323324917477
+      tan_16: -5403423260569044361
+      tan_17: 8492069303355845665
+      tan_18: -3539430762671339835
+      tan_19: -4779722441036350839
+      tan_2: -7369178985977127941
+      tan_20: 4688653014044154297
+      tan_21: 4398177312529756151
+      tan_22: -1316669562137893439
+      tan_23: -1280657129738315762
+      tan_24: -2585438633247455077
+      tan_25: -1102590631409888154
+      tan_26: 109951420763854102
+      tan_27: -5028631079365309932
+      tan_28: -1213749288922982594
+      tan_29: 5762764337976787208
+      tan_3: -793021777817764151
+      tan_30: 5294365609347280296
+      tan_31: 2502270483161185494
+      tan_32: 4268215181412656037
+      tan_33: 5760105788816370688
+      tan_34: -7943388280049407395
+      tan_35: -2434952941732954318
+      tan_36: 4893401711151941774
+      tan_37: -7138675318620522656
+      tan_38: -2427123047741218612
+      tan_39: 1633347367174227909
+      tan_4: -4688456133091148442
+      tan_40: -1170620038210406052
+      tan_41: 6925851824846144336
+      tan_42: -1488156379800600013
+      tan_43: 3730425020657276057
+      tan_44: 3890445251392576206
+      tan_45: 9157183128675342593
+      tan_46: 6581644710645750822
+      tan_47: -8467735329688120905
+      tan_48: 6239514021003163953
+      tan_49: -8988190798821899093
+      tan_5: -5011830667937956941
+      tan_50: 6352659481019242995
+      tan_51: -3958797460292695059
+      tan_52: 1045512624186483293
+      tan_53: -7296889784492685073
+      tan_54: 9177936340050425574
+      tan_55: 4496320181711342531
+      tan_56: 2340131843559353539
+      tan_57: -1080472156359674604
+      tan_58: 5026966163971347199
+      tan_59: 1211142465823204895
+      tan_6: 1899142421892239069
+      tan_60: -7103955137104062516
+      tan_61: -8488404554897274572
+      tan_62: 8119828986442633393
+      tan_63: 4946059037636799400
+      tan_64: -951507093496827894
+      tan_65: 4507792025414469238
+      tan_66: -8999381331981954432
+      tan_67: -8970173164140174281
+      tan_68: 969314572005796802
+      tan_69: 6609966524093686453
+      tan_7: 2401885483126730152
+      tan_70: 673762678682302265
+      tan_71: 6629577599330220398
+      tan_72: 8544289498672919634
+      tan_73: 5547437148025031217
+      tan_74: -7208289634465705064
+      tan_75: 5609542528310596404
+      tan_76: -6460877213828564032
+      tan_77: 7211680178156596208
+      tan_78: 8347805543196769955
+      tan_79: -4527874711346535300
+      tan_8: 6238976592822481187
+      tan_80: -6296399815970781133
+      tan_81: 6609842978719576031
+      tan_82: 4141752145046617120
+      tan_83: 6314673450959986613
+      tan_84: -5729023187883627941
+      tan_85: 1219021754570242757
+      tan_86: 2799473499401479744
+      tan_87: 7567346826827796004
+      tan_88: 5673803298719390668
+      tan_89: -3555354109266937563
+      tan_9: -5796968430734132534
+      tan_90: 1499030539881105683
+      tan_91: 3762557850599958168
+      tan_92: 4500160875767211932
+      tan_93: -6591038482803969448
+      tan_94: -2279007931916377215
+      tan_95: -6806229001277576578
+      tan_96: -4413171391928605639
+      tan_97: -6543465160197083068
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

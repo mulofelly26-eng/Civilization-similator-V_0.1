@@ -1,0 +1,2821 @@
+fileFormatVersion: 2
+guid: 0c864a9807c5f294d8fdbf82f3914918
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1372068464998688099
+    second: lavender_0
+  - first:
+      213: -8579206654352184843
+    second: lavender_1
+  - first:
+      213: 341639650539611718
+    second: lavender_2
+  - first:
+      213: -3567761980047028992
+    second: lavender_3
+  - first:
+      213: 808295320298062841
+    second: lavender_4
+  - first:
+      213: 252013217457757255
+    second: lavender_5
+  - first:
+      213: -6757373092067021823
+    second: lavender_6
+  - first:
+      213: 71161714505781867
+    second: lavender_7
+  - first:
+      213: 4808692105590584966
+    second: lavender_8
+  - first:
+      213: -4504959648517949754
+    second: lavender_9
+  - first:
+      213: -1266661204719149468
+    second: lavender_10
+  - first:
+      213: -8667848866618891004
+    second: lavender_11
+  - first:
+      213: 8398316431294225534
+    second: lavender_12
+  - first:
+      213: 781336892157664552
+    second: lavender_13
+  - first:
+      213: -1995220465192381035
+    second: lavender_14
+  - first:
+      213: -2511442541453855960
+    second: lavender_15
+  - first:
+      213: 1196234902656569634
+    second: lavender_16
+  - first:
+      213: 2580571184699385381
+    second: lavender_17
+  - first:
+      213: 2846121763961800906
+    second: lavender_18
+  - first:
+      213: 8076601531004498099
+    second: lavender_19
+  - first:
+      213: -7994054756770649362
+    second: lavender_20
+  - first:
+      213: 3336055969961285195
+    second: lavender_21
+  - first:
+      213: 303894657179873475
+    second: lavender_22
+  - first:
+      213: -1511852091199699861
+    second: lavender_23
+  - first:
+      213: -6956196896583387315
+    second: lavender_24
+  - first:
+      213: 3658606063945303995
+    second: lavender_25
+  - first:
+      213: -5048602182069512218
+    second: lavender_26
+  - first:
+      213: 6108942282702617261
+    second: lavender_27
+  - first:
+      213: 793939199768934747
+    second: lavender_28
+  - first:
+      213: 7049944311732215745
+    second: lavender_29
+  - first:
+      213: -9038058198973069602
+    second: lavender_30
+  - first:
+      213: -8472690002924659039
+    second: lavender_31
+  - first:
+      213: -4025230425435272079
+    second: lavender_32
+  - first:
+      213: -8368612505819124629
+    second: lavender_33
+  - first:
+      213: -5953118549003849092
+    second: lavender_34
+  - first:
+      213: 1381491595929720029
+    second: lavender_35
+  - first:
+      213: -8492663225909177737
+    second: lavender_36
+  - first:
+      213: -8622560410255047881
+    second: lavender_37
+  - first:
+      213: -5006780154105024443
+    second: lavender_38
+  - first:
+      213: -3906461931915425965
+    second: lavender_39
+  - first:
+      213: 4693312605409820364
+    second: lavender_40
+  - first:
+      213: -2867429026938232106
+    second: lavender_41
+  - first:
+      213: 5109926927427784946
+    second: lavender_42
+  - first:
+      213: -994478682061707942
+    second: lavender_43
+  - first:
+      213: 800760611742386228
+    second: lavender_44
+  - first:
+      213: 7716311441268914883
+    second: lavender_45
+  - first:
+      213: -3202571974270857384
+    second: lavender_46
+  - first:
+      213: -2171879946196485261
+    second: lavender_47
+  - first:
+      213: -3960280931655217342
+    second: lavender_48
+  - first:
+      213: -1841018331688149255
+    second: lavender_49
+  - first:
+      213: 1610203537494703351
+    second: lavender_50
+  - first:
+      213: -6677782146009694703
+    second: lavender_51
+  - first:
+      213: -7149492150108122610
+    second: lavender_52
+  - first:
+      213: 3084876211551438304
+    second: lavender_53
+  - first:
+      213: 7151670169146351466
+    second: lavender_54
+  - first:
+      213: -6722326731703614906
+    second: lavender_55
+  - first:
+      213: -5870337799703880017
+    second: lavender_56
+  - first:
+      213: -5378356479748649044
+    second: lavender_57
+  - first:
+      213: 3866883166135708671
+    second: lavender_58
+  - first:
+      213: 6249962833498986058
+    second: lavender_59
+  - first:
+      213: 6306236174689841175
+    second: lavender_60
+  - first:
+      213: -8064183415624572931
+    second: lavender_61
+  - first:
+      213: -5059371518507576184
+    second: lavender_62
+  - first:
+      213: 700270612324889093
+    second: lavender_63
+  - first:
+      213: 3008166080789861669
+    second: lavender_64
+  - first:
+      213: -488159859606343274
+    second: lavender_65
+  - first:
+      213: 1436237180570540958
+    second: lavender_66
+  - first:
+      213: 3620506140017501769
+    second: lavender_67
+  - first:
+      213: -5047501114352005799
+    second: lavender_68
+  - first:
+      213: -3618674033823662838
+    second: lavender_69
+  - first:
+      213: -1088509028146145765
+    second: lavender_70
+  - first:
+      213: -7543594091051378163
+    second: lavender_71
+  - first:
+      213: -1101042819207140766
+    second: lavender_72
+  - first:
+      213: -570202590498678739
+    second: lavender_73
+  - first:
+      213: -411410783186572535
+    second: lavender_74
+  - first:
+      213: 1990509695327688882
+    second: lavender_75
+  - first:
+      213: 5339836459703903611
+    second: lavender_76
+  - first:
+      213: -3749790392332649158
+    second: lavender_77
+  - first:
+      213: 6121951448013378933
+    second: lavender_78
+  - first:
+      213: -1025983396571402694
+    second: lavender_79
+  - first:
+      213: -6745530565885239787
+    second: lavender_80
+  - first:
+      213: 7851545235948502392
+    second: lavender_81
+  - first:
+      213: -8651830296543743702
+    second: lavender_82
+  - first:
+      213: 1558971429926322714
+    second: lavender_83
+  - first:
+      213: -3264363915210296526
+    second: lavender_84
+  - first:
+      213: 8537509808024152422
+    second: lavender_85
+  - first:
+      213: 4318758511144280832
+    second: lavender_86
+  - first:
+      213: -4365008491123069656
+    second: lavender_87
+  - first:
+      213: 37177634330969892
+    second: lavender_88
+  - first:
+      213: 3961552475313383260
+    second: lavender_89
+  - first:
+      213: -8755332786637049299
+    second: lavender_90
+  - first:
+      213: 5028737226039338354
+    second: lavender_91
+  - first:
+      213: 4543954801542036569
+    second: lavender_92
+  - first:
+      213: -2418839571569404350
+    second: lavender_93
+  - first:
+      213: -5305973265002990068
+    second: lavender_94
+  - first:
+      213: 5208936198103210124
+    second: lavender_95
+  - first:
+      213: 8222977428976353301
+    second: lavender_96
+  - first:
+      213: 5277327233232974458
+    second: lavender_97
+  - first:
+      213: 3683696462161265667
+    second: lavender_98
+  - first:
+      213: -2116937359126380218
+    second: lavender_99
+  - first:
+      213: -4032028867643622120
+    second: lavender_100
+  - first:
+      213: -5177340045345470163
+    second: lavender_101
+  - first:
+      213: -8164876056038877015
+    second: lavender_102
+  - first:
+      213: -7503375232121767589
+    second: lavender_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lavender_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 216
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9adc38200f65fce0800000000000000
+      internalID: -1372068464998688099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 215
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9aba0a00980f880800000000000000
+      internalID: -8579206654352184843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_2
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 215
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6462a9bb37fbdb400800000000000000
+      internalID: 341639650539611718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d0728c163cc7ec0800000000000000
+      internalID: -3567761980047028992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_4
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f30affaf44a73b00800000000000000
+      internalID: 808295320298062841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 215
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cd541afa45f7300800000000000000
+      internalID: 252013217457757255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_6
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 215
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cef8099fcf832a0800000000000000
+      internalID: -6757373092067021823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6299bac331dcf000800000000000000
+      internalID: 71161714505781867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_8
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686b3f31ef7ebb240800000000000000
+      internalID: 4808692105590584966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_9
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c67e96611b2b71c0800000000000000
+      internalID: -4504959648517949754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_10
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e52f9685aeb6ee0800000000000000
+      internalID: -1266661204719149468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_11
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405a86a416d95b780800000000000000
+      internalID: -8667848866618891004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_12
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c5e9e4c40dc8470800000000000000
+      internalID: 8398316431294225534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_13
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 195
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d17f283cdd7da00800000000000000
+      internalID: 781336892157664552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_14
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 194
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5955e9bde8d8f44e0800000000000000
+      internalID: -1995220465192381035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_15
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 193
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823b6d29050952dd0800000000000000
+      internalID: -2511442541453855960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_16
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221d4c85e41e99010800000000000000
+      internalID: 1196234902656569634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_17
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526ad9de1d700d320800000000000000
+      internalID: 2580571184699385381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_18
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac883783aa47f7720800000000000000
+      internalID: 2846121763961800906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_19
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b036effc4ad51070800000000000000
+      internalID: 8076601531004498099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_20
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeae9a39d896f0190800000000000000
+      internalID: -7994054756770649362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_21
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b461d50ca3d0c4e20800000000000000
+      internalID: 3336055969961285195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_22
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c07852a496a73400800000000000000
+      internalID: 303894657179873475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_23
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b644c1f7882d40be0800000000000000
+      internalID: -1511852091199699861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_24
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47f87f27cf967f90800000000000000
+      internalID: -6956196896583387315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_25
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7cc8eb4daf5c230800000000000000
+      internalID: 3658606063945303995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_26
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 141
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e71c756013cfe9b0800000000000000
+      internalID: -5048602182069512218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_27
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 141
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa7ad9b3a257c450800000000000000
+      internalID: 6108942282702617261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_28
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b593c77ee73a40b00800000000000000
+      internalID: 793939199768934747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_29
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf9513dffe66d160800000000000000
+      internalID: 7049944311732215745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_30
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed647e624fd529280800000000000000
+      internalID: -9038058198973069602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_31
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 141
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae1ca32555fa6a80800000000000000
+      internalID: -8472690002924659039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_32
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 141
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c06d031428328c0800000000000000
+      internalID: -4025230425435272079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_33
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 141
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c62c7c347bcdb80800000000000000
+      internalID: -8368612505819124629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_34
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 141
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7236dc7836426da0800000000000000
+      internalID: -5953118549003849092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_35
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4149b794b0c2310800000000000000
+      internalID: 1381491595929720029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_36
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77219a6cacff32a80800000000000000
+      internalID: -8492663225909177737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_37
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 150
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733c66cbdf2865880800000000000000
+      internalID: -8622560410255047881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_38
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54038161af7548ab0800000000000000
+      internalID: -5006780154105024443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_39
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 133
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357489bf19579c9c0800000000000000
+      internalID: -3906461931915425965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_40
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 133
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cceb059c2fef12140800000000000000
+      internalID: 4693312605409820364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_41
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 133
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2e3b60e78d438d0800000000000000
+      internalID: -2867429026938232106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_42
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f05989877b1ae640800000000000000
+      internalID: 5109926927427784946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_43
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55630b58e6e232f0800000000000000
+      internalID: -994478682061707942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_44
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4388705a88fdc1b00800000000000000
+      internalID: 800760611742386228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_45
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cabd118f58d51b60800000000000000
+      internalID: 7716311441268914883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_46
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fc6f1e1cd2e83d0800000000000000
+      internalID: -3202571974270857384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_47
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bf92032beebd1e0800000000000000
+      internalID: -2171879946196485261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_48
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f00f1a9714a09c0800000000000000
+      internalID: -3960280931655217342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_49
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fedebad4936376e0800000000000000
+      internalID: -1841018331688149255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_50
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 133
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcf27c0697985610800000000000000
+      internalID: 1610203537494703351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_51
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e75a3c480c353a0800000000000000
+      internalID: -6677782146009694703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_52
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 79
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e029c54e4c6e7cc90800000000000000
+      internalID: -7149492150108122610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_53
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 83
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5839de19eafca20800000000000000
+      internalID: 3084876211551438304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_54
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 83
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fd9bea026df3360800000000000000
+      internalID: 7151670169146351466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_55
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 82
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64281b4347f75b2a0800000000000000
+      internalID: -6722326731703614906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_56
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 85
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae1a11afde588ea0800000000000000
+      internalID: -5870337799703880017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_57
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 88
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf4925074d3c55b0800000000000000
+      internalID: -5378356479748649044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_58
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 88
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbe47180cde9a530800000000000000
+      internalID: 3866883166135708671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_59
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 85
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46d91655145cb650800000000000000
+      internalID: 6249962833498986058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_60
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 85
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7103b169360448750800000000000000
+      internalID: 6306236174689841175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_61
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 85
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffd91cc8e3461090800000000000000
+      internalID: -8064183415624572931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_62
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 85
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88490acd86089c9b0800000000000000
+      internalID: -5059371518507576184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_63
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 85
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5023546696cd7b900800000000000000
+      internalID: 700270612324889093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_64
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 85
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525dbdecc172fb920800000000000000
+      internalID: 3008166080789861669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_65
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 67
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6913f8ea135b939f0800000000000000
+      internalID: -488159859606343274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_66
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 67
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b9d113b1a8ee310800000000000000
+      internalID: 1436237180570540958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_67
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 69
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9462ddee62f9e3230800000000000000
+      internalID: 3620506140017501769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_68
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d09a3ba7ca3f9b0800000000000000
+      internalID: -5047501114352005799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_69
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0db2088323e7cdc0800000000000000
+      internalID: -3618674033823662838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_70
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b161b8a5ec6d4e0f0800000000000000
+      internalID: -1088509028146145765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_71
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a95215425cf4790800000000000000
+      internalID: -7543594091051378163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_72
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ae9a6b36f48b0f0800000000000000
+      internalID: -1101042819207140766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_73
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d289157d3cb3618f0800000000000000
+      internalID: -570202590498678739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_74
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b266b82106a4af0800000000000000
+      internalID: -411410783186572535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_75
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b85aff8506bf9b10800000000000000
+      internalID: 1990509695327688882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_76
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75a45be7f8ea1a40800000000000000
+      internalID: 5339836459703903611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_77
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3df6d2618116fbc0800000000000000
+      internalID: -3749790392332649158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_78
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 17
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575960f086a85f450800000000000000
+      internalID: 6121951448013378933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_79
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 17
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ea9e56989f2c1f0800000000000000
+      internalID: -1025983396571402694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_80
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51edede80bf0362a0800000000000000
+      internalID: -6745530565885239787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_81
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dfe96faca46fc60800000000000000
+      internalID: 7851545235948502392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_82
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a213c854f268ee780800000000000000
+      internalID: -8651830296543743702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_83
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 17
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12cdb7714492a510800000000000000
+      internalID: 1558971429926322714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_84
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 17
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23379408056a2b2d0800000000000000
+      internalID: -3264363915210296526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_85
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 17
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66961bdcfe35b7670800000000000000
+      internalID: 8537509808024152422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_86
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 17
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003237febff4feb30800000000000000
+      internalID: 4318758511144280832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_87
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82dab0577ef5c63c0800000000000000
+      internalID: -4365008491123069656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_88
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42703e78cd4148000800000000000000
+      internalID: 37177634330969892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_89
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 22
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57af12bcf24af630800000000000000
+      internalID: 3961552475313383260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_90
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22fa22e73fce7680800000000000000
+      internalID: -8755332786637049299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_91
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 5
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275abda1dd9a9c540800000000000000
+      internalID: 5028737226039338354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_92
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 5
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cf75d21de5f0f30800000000000000
+      internalID: 4543954801542036569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_93
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 5
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24692f7a93e8e6ed0800000000000000
+      internalID: -2418839571569404350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_94
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06f6cf7d656d56b0800000000000000
+      internalID: -5305973265002990068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_95
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c889d91cfdbd94840800000000000000
+      internalID: 5208936198103210124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_96
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510c03a8762ed1270800000000000000
+      internalID: 8222977428976353301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_97
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72b85c7825dc3940800000000000000
+      internalID: 5277327233232974458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_98
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3044c7f4a6e1f1330800000000000000
+      internalID: 3683696462161265667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_99
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641c48910b02f92e0800000000000000
+      internalID: -2116937359126380218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_100
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d3bf38b1b5b08c0800000000000000
+      internalID: -4032028867643622120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_101
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2947c3d8a46628b0800000000000000
+      internalID: -5177340045345470163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_102
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8d5b48c7880be80800000000000000
+      internalID: -8164876056038877015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lavender_103
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59fae02bf7aed790800000000000000
+      internalID: -7503375232121767589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lavender_0: -1372068464998688099
+      lavender_1: -8579206654352184843
+      lavender_10: -1266661204719149468
+      lavender_100: -4032028867643622120
+      lavender_101: -5177340045345470163
+      lavender_102: -8164876056038877015
+      lavender_103: -7503375232121767589
+      lavender_11: -8667848866618891004
+      lavender_12: 8398316431294225534
+      lavender_13: 781336892157664552
+      lavender_14: -1995220465192381035
+      lavender_15: -2511442541453855960
+      lavender_16: 1196234902656569634
+      lavender_17: 2580571184699385381
+      lavender_18: 2846121763961800906
+      lavender_19: 8076601531004498099
+      lavender_2: 341639650539611718
+      lavender_20: -7994054756770649362
+      lavender_21: 3336055969961285195
+      lavender_22: 303894657179873475
+      lavender_23: -1511852091199699861
+      lavender_24: -6956196896583387315
+      lavender_25: 3658606063945303995
+      lavender_26: -5048602182069512218
+      lavender_27: 6108942282702617261
+      lavender_28: 793939199768934747
+      lavender_29: 7049944311732215745
+      lavender_3: -3567761980047028992
+      lavender_30: -9038058198973069602
+      lavender_31: -8472690002924659039
+      lavender_32: -4025230425435272079
+      lavender_33: -8368612505819124629
+      lavender_34: -5953118549003849092
+      lavender_35: 1381491595929720029
+      lavender_36: -8492663225909177737
+      lavender_37: -8622560410255047881
+      lavender_38: -5006780154105024443
+      lavender_39: -3906461931915425965
+      lavender_4: 808295320298062841
+      lavender_40: 4693312605409820364
+      lavender_41: -2867429026938232106
+      lavender_42: 5109926927427784946
+      lavender_43: -994478682061707942
+      lavender_44: 800760611742386228
+      lavender_45: 7716311441268914883
+      lavender_46: -3202571974270857384
+      lavender_47: -2171879946196485261
+      lavender_48: -3960280931655217342
+      lavender_49: -1841018331688149255
+      lavender_5: 252013217457757255
+      lavender_50: 1610203537494703351
+      lavender_51: -6677782146009694703
+      lavender_52: -7149492150108122610
+      lavender_53: 3084876211551438304
+      lavender_54: 7151670169146351466
+      lavender_55: -6722326731703614906
+      lavender_56: -5870337799703880017
+      lavender_57: -5378356479748649044
+      lavender_58: 3866883166135708671
+      lavender_59: 6249962833498986058
+      lavender_6: -6757373092067021823
+      lavender_60: 6306236174689841175
+      lavender_61: -8064183415624572931
+      lavender_62: -5059371518507576184
+      lavender_63: 700270612324889093
+      lavender_64: 3008166080789861669
+      lavender_65: -488159859606343274
+      lavender_66: 1436237180570540958
+      lavender_67: 3620506140017501769
+      lavender_68: -5047501114352005799
+      lavender_69: -3618674033823662838
+      lavender_7: 71161714505781867
+      lavender_70: -1088509028146145765
+      lavender_71: -7543594091051378163
+      lavender_72: -1101042819207140766
+      lavender_73: -570202590498678739
+      lavender_74: -411410783186572535
+      lavender_75: 1990509695327688882
+      lavender_76: 5339836459703903611
+      lavender_77: -3749790392332649158
+      lavender_78: 6121951448013378933
+      lavender_79: -1025983396571402694
+      lavender_8: 4808692105590584966
+      lavender_80: -6745530565885239787
+      lavender_81: 7851545235948502392
+      lavender_82: -8651830296543743702
+      lavender_83: 1558971429926322714
+      lavender_84: -3264363915210296526
+      lavender_85: 8537509808024152422
+      lavender_86: 4318758511144280832
+      lavender_87: -4365008491123069656
+      lavender_88: 37177634330969892
+      lavender_89: 3961552475313383260
+      lavender_9: -4504959648517949754
+      lavender_90: -8755332786637049299
+      lavender_91: 5028737226039338354
+      lavender_92: 4543954801542036569
+      lavender_93: -2418839571569404350
+      lavender_94: -5305973265002990068
+      lavender_95: 5208936198103210124
+      lavender_96: 8222977428976353301
+      lavender_97: 5277327233232974458
+      lavender_98: 3683696462161265667
+      lavender_99: -2116937359126380218
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

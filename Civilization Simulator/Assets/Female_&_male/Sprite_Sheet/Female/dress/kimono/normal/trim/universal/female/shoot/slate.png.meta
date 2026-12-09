@@ -1,0 +1,2821 @@
+fileFormatVersion: 2
+guid: b8330c3e8b9d54c418badada9b2a4775
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3010704791814117667
+    second: slate_0
+  - first:
+      213: -5554158489138330912
+    second: slate_1
+  - first:
+      213: 2407206567371847565
+    second: slate_2
+  - first:
+      213: 5103078654094465534
+    second: slate_3
+  - first:
+      213: 8785407015803561769
+    second: slate_4
+  - first:
+      213: 6703498161931854851
+    second: slate_5
+  - first:
+      213: -5094688806288869905
+    second: slate_6
+  - first:
+      213: -4784748432716491420
+    second: slate_7
+  - first:
+      213: 4265347352752168867
+    second: slate_8
+  - first:
+      213: 1728729109705043874
+    second: slate_9
+  - first:
+      213: -3070813729064213744
+    second: slate_10
+  - first:
+      213: -7754360206243304468
+    second: slate_11
+  - first:
+      213: 6781295435542589402
+    second: slate_12
+  - first:
+      213: 2182429498247832346
+    second: slate_13
+  - first:
+      213: 2336424940745901382
+    second: slate_14
+  - first:
+      213: -6837686497206124147
+    second: slate_15
+  - first:
+      213: -6318761987278264432
+    second: slate_16
+  - first:
+      213: 6582847890613189321
+    second: slate_17
+  - first:
+      213: 9085415037188452455
+    second: slate_18
+  - first:
+      213: -7677599069087621331
+    second: slate_19
+  - first:
+      213: -9202044135990582752
+    second: slate_20
+  - first:
+      213: 8878044449115870104
+    second: slate_21
+  - first:
+      213: 4386544180156058299
+    second: slate_22
+  - first:
+      213: -1181243897259492575
+    second: slate_23
+  - first:
+      213: -3958885048168116208
+    second: slate_24
+  - first:
+      213: 4348382398422543135
+    second: slate_25
+  - first:
+      213: 5830563575380711759
+    second: slate_26
+  - first:
+      213: 1901816230240784665
+    second: slate_27
+  - first:
+      213: -1720811157310633165
+    second: slate_28
+  - first:
+      213: 6636720173804142533
+    second: slate_29
+  - first:
+      213: 3890476321938557977
+    second: slate_30
+  - first:
+      213: 7915626054981886803
+    second: slate_31
+  - first:
+      213: -1280492264339222343
+    second: slate_32
+  - first:
+      213: -1441024941424544201
+    second: slate_33
+  - first:
+      213: -7929190390550373567
+    second: slate_34
+  - first:
+      213: 7760921279206132401
+    second: slate_35
+  - first:
+      213: 20468013983443255
+    second: slate_36
+  - first:
+      213: 1003322308808299667
+    second: slate_37
+  - first:
+      213: 3329939732045306480
+    second: slate_38
+  - first:
+      213: -6685724959732986871
+    second: slate_39
+  - first:
+      213: -3352892042955712223
+    second: slate_40
+  - first:
+      213: -4261353847569193035
+    second: slate_41
+  - first:
+      213: 7692591675082737462
+    second: slate_42
+  - first:
+      213: 6265845709209002246
+    second: slate_43
+  - first:
+      213: -8728786330153516717
+    second: slate_44
+  - first:
+      213: -1482527902818129868
+    second: slate_45
+  - first:
+      213: -4145638507499999507
+    second: slate_46
+  - first:
+      213: 6125808121483381775
+    second: slate_47
+  - first:
+      213: -5053362031178583074
+    second: slate_48
+  - first:
+      213: 871115275546811084
+    second: slate_49
+  - first:
+      213: 8283734598727672207
+    second: slate_50
+  - first:
+      213: -5062131860446951126
+    second: slate_51
+  - first:
+      213: -1090522689768295361
+    second: slate_52
+  - first:
+      213: -522462821177434875
+    second: slate_53
+  - first:
+      213: 5861485808497118637
+    second: slate_54
+  - first:
+      213: -9146605995326117692
+    second: slate_55
+  - first:
+      213: -3042239612697149836
+    second: slate_56
+  - first:
+      213: -2549952065762715548
+    second: slate_57
+  - first:
+      213: -2250380579389403593
+    second: slate_58
+  - first:
+      213: -8704440833158848623
+    second: slate_59
+  - first:
+      213: -2909658119914789969
+    second: slate_60
+  - first:
+      213: -174552418751126741
+    second: slate_61
+  - first:
+      213: 5788061789502416817
+    second: slate_62
+  - first:
+      213: 3530142723655100819
+    second: slate_63
+  - first:
+      213: 466831733129489713
+    second: slate_64
+  - first:
+      213: 1946445886516192975
+    second: slate_65
+  - first:
+      213: 1528925514523248393
+    second: slate_66
+  - first:
+      213: 909262356564610017
+    second: slate_67
+  - first:
+      213: -3055035198042545278
+    second: slate_68
+  - first:
+      213: 8670792709252170686
+    second: slate_69
+  - first:
+      213: 4898851157562656002
+    second: slate_70
+  - first:
+      213: 2402732870283151396
+    second: slate_71
+  - first:
+      213: 8064413929710342641
+    second: slate_72
+  - first:
+      213: -5222453543881716056
+    second: slate_73
+  - first:
+      213: -1335792682400295958
+    second: slate_74
+  - first:
+      213: -2797668577744588388
+    second: slate_75
+  - first:
+      213: -2386800107920811364
+    second: slate_76
+  - first:
+      213: -8236685076681434068
+    second: slate_77
+  - first:
+      213: -1192378709715597308
+    second: slate_78
+  - first:
+      213: 6835164749937544154
+    second: slate_79
+  - first:
+      213: 4671437491151100149
+    second: slate_80
+  - first:
+      213: 6796882444742911693
+    second: slate_81
+  - first:
+      213: -2244704308228516232
+    second: slate_82
+  - first:
+      213: 3253474655114940981
+    second: slate_83
+  - first:
+      213: -3029112695912305007
+    second: slate_84
+  - first:
+      213: -6119014935809079057
+    second: slate_85
+  - first:
+      213: -407940074430899243
+    second: slate_86
+  - first:
+      213: 2932631288748594692
+    second: slate_87
+  - first:
+      213: -4261202516620245911
+    second: slate_88
+  - first:
+      213: -987896664643802589
+    second: slate_89
+  - first:
+      213: -3489401054323269811
+    second: slate_90
+  - first:
+      213: -6952023085397447140
+    second: slate_91
+  - first:
+      213: 8769053838672650272
+    second: slate_92
+  - first:
+      213: -6828960261697297855
+    second: slate_93
+  - first:
+      213: 6555273058783998296
+    second: slate_94
+  - first:
+      213: 247721370930482519
+    second: slate_95
+  - first:
+      213: -4957460505337596852
+    second: slate_96
+  - first:
+      213: -4211988204594230752
+    second: slate_97
+  - first:
+      213: -289480183966231606
+    second: slate_98
+  - first:
+      213: -7869898021978674775
+    second: slate_99
+  - first:
+      213: 3923049577242333059
+    second: slate_100
+  - first:
+      213: -1274905698929037355
+    second: slate_101
+  - first:
+      213: 5540016423862886370
+    second: slate_102
+  - first:
+      213: 7816219981267893440
+    second: slate_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: slate_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 216
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32995a78e0c28c920800000000000000
+      internalID: 3010704791814117667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 215
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e280b4084aabe2b0800000000000000
+      internalID: -5554158489138330912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_2
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 215
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87bf2d7e9d186120800000000000000
+      internalID: 2407206567371847565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9dd26aff6c1d640800000000000000
+      internalID: 5103078654094465534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_4
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927223042290ce970800000000000000
+      internalID: 8785407015803561769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 215
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304ae66cf0c970d50800000000000000
+      internalID: 6703498161931854851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_6
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 215
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe53ef306870c49b0800000000000000
+      internalID: -5094688806288869905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4659350b6a8299db0800000000000000
+      internalID: -4784748432716491420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_8
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af127c81de813b30800000000000000
+      internalID: 4265347352752168867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_9
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afa8d057fdadf710800000000000000
+      internalID: 1728729109705043874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_10
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0132cbbee274265d0800000000000000
+      internalID: -3070813729064213744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_11
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb617e0a7af26490800000000000000
+      internalID: -7754360206243304468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_12
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 215
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf6e7015400c1e50800000000000000
+      internalID: 6781295435542589402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_13
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 195
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13656ec01c894e10800000000000000
+      internalID: 2182429498247832346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_14
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 194
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645c58dca16ac6020800000000000000
+      internalID: 2336424940745901382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_15
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 193
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d814b80cb58ab11a0800000000000000
+      internalID: -6837686497206124147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_16
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097a908637f3f48a0800000000000000
+      internalID: -6318761987278264432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_17
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cabd627749fa5b50800000000000000
+      internalID: 6582847890613189321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_18
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7603c98f6d0e51e70800000000000000
+      internalID: 9085415037188452455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_19
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f99270350b37590800000000000000
+      internalID: -7677599069087621331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_20
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022a0d2ec95cb4080800000000000000
+      internalID: -9202044135990582752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_21
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8931ea97366253b70800000000000000
+      internalID: 8878044449115870104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_22
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba42c1e0b220ec30800000000000000
+      internalID: 4386544180156058299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_23
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bffb61fe06b9fe0800000000000000
+      internalID: -1181243897259492575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_24
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010955516073f09c0800000000000000
+      internalID: -3958885048168116208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_25
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 193
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b698da0ce885c30800000000000000
+      internalID: 4348382398422543135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_26
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 141
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4916ee1ea25ae050800000000000000
+      internalID: 5830563575380711759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_27
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 141
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911139ff8cb946a10800000000000000
+      internalID: 1901816230240784665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_28
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b88f2ae537e18e0800000000000000
+      internalID: -1720811157310633165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_29
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfb341d5dd5a1c50800000000000000
+      internalID: 6636720173804142533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_30
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c47382a9fbdf530800000000000000
+      internalID: 3890476321938557977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_31
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 141
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353a50e45f3f9dd60800000000000000
+      internalID: 7915626054981886803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_32
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 141
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0dc66e117ca3ee0800000000000000
+      internalID: -1280492264339222343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_33
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 141
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73679ed5373700ce0800000000000000
+      internalID: -1441024941424544201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_34
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 141
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14bddc6b95bd5f190800000000000000
+      internalID: -7929190390550373567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_35
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba0ad8c8c454bb60800000000000000
+      internalID: 7760921279206132401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_36
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739adbedc87b84000800000000000000
+      internalID: 20468013983443255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_37
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 150
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3945eb3f2548ced00800000000000000
+      internalID: 1003322308808299667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_38
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 141
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a15042b82563e20800000000000000
+      internalID: 3329939732045306480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_39
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 133
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c072552988733a0800000000000000
+      internalID: -6685724959732986871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_40
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 133
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129146983722871d0800000000000000
+      internalID: -3352892042955712223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_41
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 133
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7e465d041acd4c0800000000000000
+      internalID: -4261353847569193035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_42
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6370f631f5391ca60800000000000000
+      internalID: 7692591675082737462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_43
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601eec28971c4f650800000000000000
+      internalID: 6265845709209002246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_44
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3510aee641f1dd680800000000000000
+      internalID: -8728786330153516717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_45
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438abe62ab00d6be0800000000000000
+      internalID: -1482527902818129868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_46
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee2841fdbbb776c0800000000000000
+      internalID: -4145638507499999507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_47
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c4833d70e330550800000000000000
+      internalID: 6125808121483381775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_48
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3772aa10aded9b0800000000000000
+      internalID: -5053362031178583074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_49
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca526d4ab2d61c00800000000000000
+      internalID: 871115275546811084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_50
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 133
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81a6ca7abcb5f270800000000000000
+      internalID: 8283734598727672207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_51
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 133
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a294fdba4e1bfb9b0800000000000000
+      internalID: -5062131860446951126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_52
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 79
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f347bd8346fadd0f0800000000000000
+      internalID: -1090522689768295361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_53
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 83
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50dde5f05d6dfb8f0800000000000000
+      internalID: -522462821177434875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_54
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 83
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadc67f894e285150800000000000000
+      internalID: 5861485808497118637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_55
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 82
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8e02cde4ab01180800000000000000
+      internalID: -9146605995326117692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_56
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 85
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e7093d03bc7c5d0800000000000000
+      internalID: -3042239612697149836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_57
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 88
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46890fd3b10cc9cd0800000000000000
+      internalID: -2549952065762715548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_58
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 88
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e8e0c39ca05c0e0800000000000000
+      internalID: -2250380579389403593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_59
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 85
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f592b2e2d933780800000000000000
+      internalID: -8704440833158848623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_60
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 85
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3e5a02b51de97d0800000000000000
+      internalID: -2909658119914789969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_61
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 85
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2367adff7dd39df0800000000000000
+      internalID: -174552418751126741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_62
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 85
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7ad45f783535050800000000000000
+      internalID: 5788061789502416817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_63
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 85
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39964e98a169df030800000000000000
+      internalID: 3530142723655100819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_64
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 85
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d2017ecf48a7600800000000000000
+      internalID: 466831733129489713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_65
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 67
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc66158983a230b10800000000000000
+      internalID: 1946445886516192975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_66
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 67
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9078035a7a5d73510800000000000000
+      internalID: 1528925514523248393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_67
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 69
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb0baabb495e9c00800000000000000
+      internalID: 909262356564610017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_68
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283eb547ca55a95d0800000000000000
+      internalID: -3055035198042545278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_69
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3c50c7708d45870800000000000000
+      internalID: 8670792709252170686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_70
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205880e2c273cf340800000000000000
+      internalID: 4898851157562656002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_71
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428c167b0d8385120800000000000000
+      internalID: 2402732870283151396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_72
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1d812fdbd8aef60800000000000000
+      internalID: 8064413929710342641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_73
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae43fceb2e1687b0800000000000000
+      internalID: -5222453543881716056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_74
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3d6f7f1af467de0800000000000000
+      internalID: -1335792682400295958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_75
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91f240504fac29d0800000000000000
+      internalID: -2797668577744588388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_76
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a148992f160eed0800000000000000
+      internalID: -2386800107920811364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_77
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 69
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c54a5009a61bd80800000000000000
+      internalID: -8236685076681434068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_78
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 17
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408c9a981e1d37fe0800000000000000
+      internalID: -1192378709715597308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_79
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 17
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb8c4530226bde50800000000000000
+      internalID: 6835164749937544154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_80
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8d08ad5a744d040800000000000000
+      internalID: 4671437491151100149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_81
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc66df27290635e50800000000000000
+      internalID: 6796882444742911693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_82
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876104a135539d0e0800000000000000
+      internalID: -2244704308228516232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_83
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 17
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532dcdf06f9a62d20800000000000000
+      internalID: 3253474655114940981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_84
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 17
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e658f4d0e66f5d0800000000000000
+      internalID: -3029112695912305007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_85
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 17
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe84ac7f554e41ba0800000000000000
+      internalID: -6119014935809079057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_86
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 17
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db56e5e9a4b65af0800000000000000
+      internalID: -407940074430899243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_87
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4065e0f8e9cc2b820800000000000000
+      internalID: 2932631288748594692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_88
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96489d053ea2dd4c0800000000000000
+      internalID: -4261202516620245911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_89
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 22
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32aec15b7394a42f0800000000000000
+      internalID: -987896664643802589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_90
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f103e8a38239fc0800000000000000
+      internalID: -3489401054323269811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_91
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 5
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ee19456d3758f90800000000000000
+      internalID: -6952023085397447140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_92
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 5
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020eb5e7100f1b970800000000000000
+      internalID: 8769053838672650272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_93
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 5
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1422648c2d8aa31a0800000000000000
+      internalID: -6828960261697297855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_94
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851328a9d1209fa50800000000000000
+      internalID: 6555273058783998296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_95
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d859d3645107300800000000000000
+      internalID: 247721370930482519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_96
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44f257afef833bb0800000000000000
+      internalID: -4957460505337596852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_97
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a86034b030c85c0800000000000000
+      internalID: -4211988204594230752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_98
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac39d217e4f8bfbf0800000000000000
+      internalID: -289480183966231606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_99
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9696d027188c290800000000000000
+      internalID: -7869898021978674775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_100
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f86c72ec8717630800000000000000
+      internalID: 3923049577242333059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_101
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfa6358500ae4ee0800000000000000
+      internalID: -1274905698929037355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_102
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef5d22d59712ec40800000000000000
+      internalID: 5540016423862886370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slate_103
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 5
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc78cd29aac87c60800000000000000
+      internalID: 7816219981267893440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      slate_0: 3010704791814117667
+      slate_1: -5554158489138330912
+      slate_10: -3070813729064213744
+      slate_100: 3923049577242333059
+      slate_101: -1274905698929037355
+      slate_102: 5540016423862886370
+      slate_103: 7816219981267893440
+      slate_11: -7754360206243304468
+      slate_12: 6781295435542589402
+      slate_13: 2182429498247832346
+      slate_14: 2336424940745901382
+      slate_15: -6837686497206124147
+      slate_16: -6318761987278264432
+      slate_17: 6582847890613189321
+      slate_18: 9085415037188452455
+      slate_19: -7677599069087621331
+      slate_2: 2407206567371847565
+      slate_20: -9202044135990582752
+      slate_21: 8878044449115870104
+      slate_22: 4386544180156058299
+      slate_23: -1181243897259492575
+      slate_24: -3958885048168116208
+      slate_25: 4348382398422543135
+      slate_26: 5830563575380711759
+      slate_27: 1901816230240784665
+      slate_28: -1720811157310633165
+      slate_29: 6636720173804142533
+      slate_3: 5103078654094465534
+      slate_30: 3890476321938557977
+      slate_31: 7915626054981886803
+      slate_32: -1280492264339222343
+      slate_33: -1441024941424544201
+      slate_34: -7929190390550373567
+      slate_35: 7760921279206132401
+      slate_36: 20468013983443255
+      slate_37: 1003322308808299667
+      slate_38: 3329939732045306480
+      slate_39: -6685724959732986871
+      slate_4: 8785407015803561769
+      slate_40: -3352892042955712223
+      slate_41: -4261353847569193035
+      slate_42: 7692591675082737462
+      slate_43: 6265845709209002246
+      slate_44: -8728786330153516717
+      slate_45: -1482527902818129868
+      slate_46: -4145638507499999507
+      slate_47: 6125808121483381775
+      slate_48: -5053362031178583074
+      slate_49: 871115275546811084
+      slate_5: 6703498161931854851
+      slate_50: 8283734598727672207
+      slate_51: -5062131860446951126
+      slate_52: -1090522689768295361
+      slate_53: -522462821177434875
+      slate_54: 5861485808497118637
+      slate_55: -9146605995326117692
+      slate_56: -3042239612697149836
+      slate_57: -2549952065762715548
+      slate_58: -2250380579389403593
+      slate_59: -8704440833158848623
+      slate_6: -5094688806288869905
+      slate_60: -2909658119914789969
+      slate_61: -174552418751126741
+      slate_62: 5788061789502416817
+      slate_63: 3530142723655100819
+      slate_64: 466831733129489713
+      slate_65: 1946445886516192975
+      slate_66: 1528925514523248393
+      slate_67: 909262356564610017
+      slate_68: -3055035198042545278
+      slate_69: 8670792709252170686
+      slate_7: -4784748432716491420
+      slate_70: 4898851157562656002
+      slate_71: 2402732870283151396
+      slate_72: 8064413929710342641
+      slate_73: -5222453543881716056
+      slate_74: -1335792682400295958
+      slate_75: -2797668577744588388
+      slate_76: -2386800107920811364
+      slate_77: -8236685076681434068
+      slate_78: -1192378709715597308
+      slate_79: 6835164749937544154
+      slate_8: 4265347352752168867
+      slate_80: 4671437491151100149
+      slate_81: 6796882444742911693
+      slate_82: -2244704308228516232
+      slate_83: 3253474655114940981
+      slate_84: -3029112695912305007
+      slate_85: -6119014935809079057
+      slate_86: -407940074430899243
+      slate_87: 2932631288748594692
+      slate_88: -4261202516620245911
+      slate_89: -987896664643802589
+      slate_9: 1728729109705043874
+      slate_90: -3489401054323269811
+      slate_91: -6952023085397447140
+      slate_92: 8769053838672650272
+      slate_93: -6828960261697297855
+      slate_94: 6555273058783998296
+      slate_95: 247721370930482519
+      slate_96: -4957460505337596852
+      slate_97: -4211988204594230752
+      slate_98: -289480183966231606
+      slate_99: -7869898021978674775
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

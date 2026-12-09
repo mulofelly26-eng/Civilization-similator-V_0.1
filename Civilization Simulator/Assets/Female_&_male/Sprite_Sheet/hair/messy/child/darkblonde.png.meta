@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 90af03c5fa762474586176167c671700
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6588852352184699023
+    second: darkblonde_0
+  - first:
+      213: 6186387493871937792
+    second: darkblonde_1
+  - first:
+      213: -3987814577558094337
+    second: darkblonde_2
+  - first:
+      213: -4182801486428570125
+    second: darkblonde_3
+  - first:
+      213: -3077975062696784026
+    second: darkblonde_4
+  - first:
+      213: -4307339596233150351
+    second: darkblonde_5
+  - first:
+      213: -6512573255387166696
+    second: darkblonde_6
+  - first:
+      213: 490755363092879947
+    second: darkblonde_7
+  - first:
+      213: -167154216653073834
+    second: darkblonde_8
+  - first:
+      213: -3158630663786606601
+    second: darkblonde_9
+  - first:
+      213: 2457254638652583388
+    second: darkblonde_10
+  - first:
+      213: 271839192305715521
+    second: darkblonde_11
+  - first:
+      213: 8010905151773145944
+    second: darkblonde_12
+  - first:
+      213: 2554761350842134415
+    second: darkblonde_13
+  - first:
+      213: -3409624828598707320
+    second: darkblonde_14
+  - first:
+      213: -3338618630111602037
+    second: darkblonde_15
+  - first:
+      213: -710212428100597487
+    second: darkblonde_16
+  - first:
+      213: -887746572887926348
+    second: darkblonde_17
+  - first:
+      213: -2867419247448652413
+    second: darkblonde_18
+  - first:
+      213: 5296178413664771753
+    second: darkblonde_19
+  - first:
+      213: 2947766916077154552
+    second: darkblonde_20
+  - first:
+      213: 6746546727081670185
+    second: darkblonde_21
+  - first:
+      213: 6739336860475000165
+    second: darkblonde_22
+  - first:
+      213: -8819619771171330270
+    second: darkblonde_23
+  - first:
+      213: 4827679085283533437
+    second: darkblonde_24
+  - first:
+      213: -5164937774013900840
+    second: darkblonde_25
+  - first:
+      213: -7089624179121174757
+    second: darkblonde_26
+  - first:
+      213: -5213239277878307966
+    second: darkblonde_27
+  - first:
+      213: 75931231526201927
+    second: darkblonde_28
+  - first:
+      213: -5088866111314225939
+    second: darkblonde_29
+  - first:
+      213: -727078015228251592
+    second: darkblonde_30
+  - first:
+      213: -8677604651510906910
+    second: darkblonde_31
+  - first:
+      213: 2499200071623624659
+    second: darkblonde_32
+  - first:
+      213: 6697257453461531998
+    second: darkblonde_33
+  - first:
+      213: 7401402005944107560
+    second: darkblonde_34
+  - first:
+      213: 659975517393808096
+    second: darkblonde_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: darkblonde_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 792
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177b886e1b1bf84a0800000000000000
+      internalID: -6588852352184699023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 792
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009e72716a67ad550800000000000000
+      internalID: 6186387493871937792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 792
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd768225cf68a8c0800000000000000
+      internalID: -3987814577558094337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_3
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 791
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdf273a534b3f5c0800000000000000
+      internalID: -4182801486428570125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_4
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 792
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f82700df5d845d0800000000000000
+      internalID: -3077975062696784026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_5
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 792
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1707c8f55714934c0800000000000000
+      internalID: -4307339596233150351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_6
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 792
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81840fa1121be95a0800000000000000
+      internalID: -6512573255387166696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_7
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 791
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ad4c017638fc600800000000000000
+      internalID: 490755363092879947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_8
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 792
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6525fa520262eadf0800000000000000
+      internalID: -167154216653073834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_9
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 729
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffc75c752a4a24d0800000000000000
+      internalID: -3158630663786606601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_10
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 728
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd6193231ce91220800000000000000
+      internalID: 2457254638652583388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_11
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 729
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149496d1e44c5c300800000000000000
+      internalID: 271839192305715521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_12
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 729
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bf8ccbac37c2f60800000000000000
+      internalID: 8010905151773145944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_13
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 729
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fa7d2b9e5547320800000000000000
+      internalID: 2554761350842134415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_14
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 728
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b950a88449ea0d0800000000000000
+      internalID: -3409624828598707320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_15
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 729
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a52bf6b08daa1d0800000000000000
+      internalID: -3338618630111602037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_16
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 729
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1190ffb3f81d426f0800000000000000
+      internalID: -710212428100597487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_17
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 729
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9d17802371ea3f0800000000000000
+      internalID: -887746572887926348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_18
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 665
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38584bdf261e438d0800000000000000
+      internalID: -2867419247448652413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_19
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 665
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae9495f43ecf7940800000000000000
+      internalID: 5296178413664771753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_20
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 665
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f07d69646298e820800000000000000
+      internalID: 2947766916077154552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_21
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 664
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926f648e08c80ad50800000000000000
+      internalID: 6746546727081670185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_22
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 665
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5650f460b2fe68d50800000000000000
+      internalID: 6739336860475000165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_23
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 665
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2272255eb8a6a9580800000000000000
+      internalID: -8819619771171330270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_24
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 665
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7268e7cc8c5ff240800000000000000
+      internalID: 4827679085283533437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_25
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 664
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d797e4a5747258b0800000000000000
+      internalID: -5164937774013900840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_26
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 665
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17467c1f589c9d90800000000000000
+      internalID: -7089624179121174757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_27
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 598
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28313f86f7ad6a7b0800000000000000
+      internalID: -5213239277878307966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_28
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 597
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a2a728d03cd0100800000000000000
+      internalID: 75931231526201927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_29
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 598
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de49795db37b069b0800000000000000
+      internalID: -5088866111314225939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_30
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 598
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832f25ab566e8e5f0800000000000000
+      internalID: -727078015228251592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_31
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 598
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef3a6d9b84f29780800000000000000
+      internalID: -8677604651510906910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_32
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 597
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7c1cb4931fea220800000000000000
+      internalID: 2499200071623624659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_33
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 598
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d69ea9b2071fc50800000000000000
+      internalID: 6697257453461531998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_34
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 598
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822892cf8ef07b660800000000000000
+      internalID: 7401402005944107560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: darkblonde_35
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 598
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea66b28c34b82900800000000000000
+      internalID: 659975517393808096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      darkblonde_0: -6588852352184699023
+      darkblonde_1: 6186387493871937792
+      darkblonde_10: 2457254638652583388
+      darkblonde_11: 271839192305715521
+      darkblonde_12: 8010905151773145944
+      darkblonde_13: 2554761350842134415
+      darkblonde_14: -3409624828598707320
+      darkblonde_15: -3338618630111602037
+      darkblonde_16: -710212428100597487
+      darkblonde_17: -887746572887926348
+      darkblonde_18: -2867419247448652413
+      darkblonde_19: 5296178413664771753
+      darkblonde_2: -3987814577558094337
+      darkblonde_20: 2947766916077154552
+      darkblonde_21: 6746546727081670185
+      darkblonde_22: 6739336860475000165
+      darkblonde_23: -8819619771171330270
+      darkblonde_24: 4827679085283533437
+      darkblonde_25: -5164937774013900840
+      darkblonde_26: -7089624179121174757
+      darkblonde_27: -5213239277878307966
+      darkblonde_28: 75931231526201927
+      darkblonde_29: -5088866111314225939
+      darkblonde_3: -4182801486428570125
+      darkblonde_30: -727078015228251592
+      darkblonde_31: -8677604651510906910
+      darkblonde_32: 2499200071623624659
+      darkblonde_33: 6697257453461531998
+      darkblonde_34: 7401402005944107560
+      darkblonde_35: 659975517393808096
+      darkblonde_4: -3077975062696784026
+      darkblonde_5: -4307339596233150351
+      darkblonde_6: -6512573255387166696
+      darkblonde_7: 490755363092879947
+      darkblonde_8: -167154216653073834
+      darkblonde_9: -3158630663786606601
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
