@@ -1,3 +1,4 @@
+
 using System;
 using System.Collections.Generic;
 
@@ -35,7 +36,42 @@ namespace SimulationCore
 
         public void SetQ(AgentState state, AgentAction action, float value)
         {
+            Write(state, action, value); // PATCH: was _values[(state, action)] = value;
+        }
+
+        // ------------------------------------------------------------------
+        // PATCH: three small hooks that let a subclass (GeneralizingQTable) help the agent
+        // in situations it has never seen. The plain QTable behaves exactly as before.
+        // ------------------------------------------------------------------
+
+        // The value used when DECIDING. Plain table: the exact stored value (or 0 if never seen).
+        protected virtual float EstimateQ(AgentState state, AgentAction action)
+        {
+            return GetQ(state, action);
+        }
+
+        // Reads the exact stored value and tells you whether this pair was ever stored.
+        protected bool TryGetExact(AgentState state, AgentAction action, out float value)
+        {
+            return _values.TryGetValue((state, action), out value);
+        }
+
+        // Called after every write. Plain table: does nothing.
+        protected virtual void OnQChanged(AgentState state, AgentAction action, bool existed, float oldValue, float newValue)
+        {
+        }
+
+        private void Write(AgentState state, AgentAction action, float value)
+        {
+            bool existed = _values.TryGetValue((state, action), out float oldValue);
             _values[(state, action)] = value;
+            OnQChanged(state, action, existed, oldValue, value);
+        }
+
+        // Lets other code (for example a loader) walk through every stored value.
+        public IEnumerable<KeyValuePair<(AgentState state, AgentAction action), float>> Entries
+        {
+            get { return _values; }
         }
 
         public AgentAction SelectAction(
@@ -67,7 +103,7 @@ namespace SimulationCore
             for (int i = 0; i < legalActions.Count; i++)
             {
                 AgentAction candidate = legalActions[i];
-                float q = GetQ(state, candidate);
+                float q = EstimateQ(state, candidate); // PATCH: was GetQ
 
                 if (q > bestValue)
                 {
@@ -92,13 +128,13 @@ namespace SimulationCore
             IReadOnlyList<AgentAction> nextLegalActions,
             float epsilonDecay = 0f)
         {
-            float currentQ = GetQ(state, action);
+            float currentQ = EstimateQ(state, action); // PATCH: was GetQ
             float maxNextQ = GetMaxQ(nextState, nextLegalActions);
 
             float target = reward + Gamma * maxNextQ;
             float updatedQ = currentQ + Alpha * (target - currentQ);
 
-            _values[(state, action)] = updatedQ;
+            Write(state, action, updatedQ); // PATCH: was _values[(state, action)] = updatedQ;
 
             if (epsilonDecay > 0f)
             {
@@ -122,7 +158,7 @@ namespace SimulationCore
             float maxQ = float.NegativeInfinity;
             for (int i = 0; i < legalActions.Count; i++)
             {
-                float q = GetQ(state, legalActions[i]);
+                float q = EstimateQ(state, legalActions[i]); // PATCH: was GetQ
                 if (q > maxQ)
                 {
                     maxQ = q;

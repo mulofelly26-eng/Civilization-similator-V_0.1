@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: 81bd5a31699aec842a786ef06a4c04a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1250766342393553535
+    second: navy_0
+  - first:
+      213: 7609733832188575128
+    second: navy_1
+  - first:
+      213: -2299952103856656478
+    second: navy_2
+  - first:
+      213: -8861961215682343504
+    second: navy_3
+  - first:
+      213: 1834334732814400390
+    second: navy_4
+  - first:
+      213: 7801832425903655160
+    second: navy_5
+  - first:
+      213: -8094903230808244039
+    second: navy_6
+  - first:
+      213: 5295089964635458754
+    second: navy_7
+  - first:
+      213: -8216653335766745585
+    second: navy_8
+  - first:
+      213: 5321666749495768437
+    second: navy_9
+  - first:
+      213: 1115213815995732036
+    second: navy_10
+  - first:
+      213: -1234276031963099046
+    second: navy_11
+  - first:
+      213: -8826146413887732784
+    second: navy_12
+  - first:
+      213: 410123542757444460
+    second: navy_13
+  - first:
+      213: -3485806397273118754
+    second: navy_14
+  - first:
+      213: -4538713662189577724
+    second: navy_15
+  - first:
+      213: 1885101192455267005
+    second: navy_16
+  - first:
+      213: 7832540705940875345
+    second: navy_17
+  - first:
+      213: -8300943737882748658
+    second: navy_18
+  - first:
+      213: -4853797369092301696
+    second: navy_19
+  - first:
+      213: -5327106490263303796
+    second: navy_20
+  - first:
+      213: 6428958634558464354
+    second: navy_21
+  - first:
+      213: -8516053966503586576
+    second: navy_22
+  - first:
+      213: -5616080471403275642
+    second: navy_23
+  - first:
+      213: -8592294853764189908
+    second: navy_24
+  - first:
+      213: -3687710703373473448
+    second: navy_25
+  - first:
+      213: -1157671726219396008
+    second: navy_26
+  - first:
+      213: -8910437257093007286
+    second: navy_27
+  - first:
+      213: 4581086952736644048
+    second: navy_28
+  - first:
+      213: -1285095961536535036
+    second: navy_29
+  - first:
+      213: -7717641348606850053
+    second: navy_30
+  - first:
+      213: 9165985694827990351
+    second: navy_31
+  - first:
+      213: -4476081940287149329
+    second: navy_32
+  - first:
+      213: 9113636434868153386
+    second: navy_33
+  - first:
+      213: -5431413037518365257
+    second: navy_34
+  - first:
+      213: -4832120324124794057
+    second: navy_35
+  - first:
+      213: 1463999844255651005
+    second: navy_36
+  - first:
+      213: -743812426344018972
+    second: navy_37
+  - first:
+      213: -650762036659498840
+    second: navy_38
+  - first:
+      213: -2940622853494498769
+    second: navy_39
+  - first:
+      213: -8326290042184891600
+    second: navy_40
+  - first:
+      213: 6974498324207674095
+    second: navy_41
+  - first:
+      213: 5505135659876240662
+    second: navy_42
+  - first:
+      213: -1349139165277276009
+    second: navy_43
+  - first:
+      213: -8733739436295037501
+    second: navy_44
+  - first:
+      213: -6899845641569456906
+    second: navy_45
+  - first:
+      213: -5227527102154635318
+    second: navy_46
+  - first:
+      213: 8596659343860803034
+    second: navy_47
+  - first:
+      213: 1137841573810496134
+    second: navy_48
+  - first:
+      213: -1748113993464643485
+    second: navy_49
+  - first:
+      213: -4935635777844533475
+    second: navy_50
+  - first:
+      213: 1044773413001131438
+    second: navy_51
+  - first:
+      213: -8468681877706817567
+    second: navy_52
+  - first:
+      213: -1955490435120036946
+    second: navy_53
+  - first:
+      213: 5065400087537967746
+    second: navy_54
+  - first:
+      213: -610233776450212079
+    second: navy_55
+  - first:
+      213: -47691597934152926
+    second: navy_56
+  - first:
+      213: -6335281512580717532
+    second: navy_57
+  - first:
+      213: -5817572382130557588
+    second: navy_58
+  - first:
+      213: -3247075227975495862
+    second: navy_59
+  - first:
+      213: -1675214049417361966
+    second: navy_60
+  - first:
+      213: 7837586138949949746
+    second: navy_61
+  - first:
+      213: 879828056275181977
+    second: navy_62
+  - first:
+      213: -6283902158754506509
+    second: navy_63
+  - first:
+      213: -8665381304271293673
+    second: navy_64
+  - first:
+      213: -8931415960438244866
+    second: navy_65
+  - first:
+      213: -3624131481904010752
+    second: navy_66
+  - first:
+      213: -1567831601448645355
+    second: navy_67
+  - first:
+      213: 132248292867619646
+    second: navy_68
+  - first:
+      213: 8325896027107067907
+    second: navy_69
+  - first:
+      213: 7198808484384303850
+    second: navy_70
+  - first:
+      213: 3246596942914763443
+    second: navy_71
+  - first:
+      213: -2866398149201821997
+    second: navy_72
+  - first:
+      213: -6164809654034376471
+    second: navy_73
+  - first:
+      213: -5644581773952769644
+    second: navy_74
+  - first:
+      213: -7830684238032879653
+    second: navy_75
+  - first:
+      213: 7433451374593770162
+    second: navy_76
+  - first:
+      213: 4271867113018702586
+    second: navy_77
+  - first:
+      213: 5841869098313264725
+    second: navy_78
+  - first:
+      213: 1338568588667443856
+    second: navy_79
+  - first:
+      213: -5573485271026324949
+    second: navy_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: navy_0
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 213
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72e16f8c5d9b5110800000000000000
+      internalID: 1250766342393553535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_1
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 215
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d3fde2a943b9960800000000000000
+      internalID: 7609733832188575128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_2
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 215
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af26394fbde410e0800000000000000
+      internalID: -2299952103856656478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_3
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 213
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd07fd1a3df30580800000000000000
+      internalID: -8861961215682343504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_4
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 213
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b309488bdd47910800000000000000
+      internalID: 1834334732814400390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_5
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 201
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f88c17614da54c60800000000000000
+      internalID: 7801832425903655160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_6
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 201
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b04384766029af80800000000000000
+      internalID: -8094903230808244039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_7
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 199
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc05dba440fb7940800000000000000
+      internalID: 5295089964635458754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_8
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 139
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e3817235598fd80800000000000000
+      internalID: -8216653335766745585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_9
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 139
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575f3b896bb5ad940800000000000000
+      internalID: 5321666749495768437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_10
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 139
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44098079e090a7f00800000000000000
+      internalID: 1115213815995732036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_11
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 139
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a509f080d78fedee0800000000000000
+      internalID: -1234276031963099046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_12
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 140
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d342a8799a338580800000000000000
+      internalID: -8826146413887732784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_13
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 141
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b0510703d01b500800000000000000
+      internalID: 410123542757444460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_14
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 142
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed760cedc8def9fc0800000000000000
+      internalID: -3485806397273118754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_15
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 145
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a5afba8ff3301c0800000000000000
+      internalID: -4538713662189577724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_16
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 142
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db226fdfb89392a10800000000000000
+      internalID: 1885101192455267005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_17
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 147
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158a4620646c2bc60800000000000000
+      internalID: 7832540705940875345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_18
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 148
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09def296af1dcc80800000000000000
+      internalID: -8300943737882748658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_19
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 149
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c17836209d3acb0800000000000000
+      internalID: -4853797369092301696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_20
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 150
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c898d2f0fd05216b0800000000000000
+      internalID: -5327106490263303796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_21
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 148
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261a988e0df383950800000000000000
+      internalID: 6428958634558464354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_22
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 150
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f45f769906e0d980800000000000000
+      internalID: -8516053966503586576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_23
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 146
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68adff7019caf02b0800000000000000
+      internalID: -5616080471403275642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_24
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 147
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21f7fbba5902c880800000000000000
+      internalID: -8592294853764189908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_25
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 145
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859a40357ae92dcc0800000000000000
+      internalID: -3687710703373473448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_26
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 142
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cfd28d2bf1fefe0800000000000000
+      internalID: -1157671726219396008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_27
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 145
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48b0913684c75480800000000000000
+      internalID: -8910437257093007286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_28
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 142
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db5b07df4a439f30800000000000000
+      internalID: 4581086952736644048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_29
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 145
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406635e180c6a2ee0800000000000000
+      internalID: -1285095961536535036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_30
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb0c60551e65e490800000000000000
+      internalID: -7717641348606850053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_31
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 145
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dc88c0d6f143f70800000000000000
+      internalID: 9165985694827990351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_32
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 142
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feaa4abc033c1e1c0800000000000000
+      internalID: -4476081940287149329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_33
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 76
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2caf582d042a7e70800000000000000
+      internalID: 9113636434868153386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_34
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 75
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdda468e9ebf94b0800000000000000
+      internalID: -5431413037518365257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_35
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 80
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733a898ba2cd0fcb0800000000000000
+      internalID: -4832120324124794057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_36
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 75
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4d51c0a1c215410800000000000000
+      internalID: 1463999844255651005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_37
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 83
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb4e340a827da5f0800000000000000
+      internalID: -743812426344018972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_38
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 75
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0d993206708f6f0800000000000000
+      internalID: -650762036659498840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_39
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 85
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a9017481fc037d0800000000000000
+      internalID: -2940622853494498769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_40
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 76
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03382ba3253137c80800000000000000
+      internalID: -8326290042184891600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_41
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 78
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2a4fcf5456ac060800000000000000
+      internalID: 6974498324207674095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_42
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 78
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d424717bb266c40800000000000000
+      internalID: 5505135659876240662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_43
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 86
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798b415c315e64de0800000000000000
+      internalID: -1349139165277276009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_44
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 79
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd50da81468bc680800000000000000
+      internalID: -8733739436295037501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_45
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 86
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fca93922f2de30a0800000000000000
+      internalID: -6899845641569456906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_46
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 76
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac788561cc71477b0800000000000000
+      internalID: -5227527102154635318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_47
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 85
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5addd40287d4770800000000000000
+      internalID: 8596659343860803034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_48
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 76
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68265a102ec6acf00800000000000000
+      internalID: 1137841573810496134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_49
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 83
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36086a8b5937db7e0800000000000000
+      internalID: -1748113993464643485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_50
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 76
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d172ed00969118bb0800000000000000
+      internalID: -4935635777844533475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_51
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 76
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea574b832e7cf7e00800000000000000
+      internalID: 1044773413001131438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_52
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 83
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef3f7383b2397a80800000000000000
+      internalID: -8468681877706817567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_53
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 76
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea30ff45fc3bcd4e0800000000000000
+      internalID: -1955490435120036946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_54
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 73
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282eeeeba8aeb4640800000000000000
+      internalID: 5065400087537967746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_55
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 73
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f6dbc0d930887f0800000000000000
+      internalID: -610233776450212079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_56
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 11
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2233d5e8eb0965ff0800000000000000
+      internalID: -47691597934152926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_57
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 11
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424e682b70f8418a0800000000000000
+      internalID: -6335281512580717532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_58
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 11
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d2cf3cdb4d34fa0800000000000000
+      internalID: -5817572382130557588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_59
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 12
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fcc8da84210f2d0800000000000000
+      internalID: -3247075227975495862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_60
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 11
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d50cbd92b170c8e0800000000000000
+      internalID: -1675214049417361966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_61
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 14
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23913ac6113b4cc60800000000000000
+      internalID: 7837586138949949746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_62
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 13
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99164b5a4f6c53c00800000000000000
+      internalID: 879828056275181977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_63
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 14
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f89028b7481bc8a0800000000000000
+      internalID: -6283902158754506509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_64
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 17
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713399b6d916eb780800000000000000
+      internalID: -8665381304271293673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_65
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 20
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9f2d0318c3d0480800000000000000
+      internalID: -8931415960438244866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_66
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 19
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a2dc16e9f74bdc0800000000000000
+      internalID: -3624131481904010752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_67
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 22
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d85081771fd3ae0800000000000000
+      internalID: -1567831601448645355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_68
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 21
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bb6862f17d5d100800000000000000
+      internalID: 132248292867619646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_69
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 22
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3088d8cf2568b8370800000000000000
+      internalID: 8325896027107067907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_70
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 20
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea6bc5fc2e47e360800000000000000
+      internalID: 7198808484384303850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_71
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 19
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3babd47e7ba3e0d20800000000000000
+      internalID: 3246596942914763443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_72
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 18
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3defcf3f1128838d0800000000000000
+      internalID: -2866398149201821997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_73
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 14
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8d16f3842327aa0800000000000000
+      internalID: -6164809654034376471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_74
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 17
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491a6e968ca6aa1b0800000000000000
+      internalID: -5644581773952769644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_75
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 14
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfbccb9c22d35390800000000000000
+      internalID: -7830684238032879653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_76
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 17
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b20dcd14ace82760800000000000000
+      internalID: 7433451374593770162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_77
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 8
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa37278188b84b30800000000000000
+      internalID: 4271867113018702586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_78
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 17
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e2b4d4efc721150800000000000000
+      internalID: 5841869098313264725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_79
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 14
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ad4031a0d839210800000000000000
+      internalID: 1338568588667443856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: navy_80
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 17
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2aaa93fca007a2b0800000000000000
+      internalID: -5573485271026324949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      navy_0: 1250766342393553535
+      navy_1: 7609733832188575128
+      navy_10: 1115213815995732036
+      navy_11: -1234276031963099046
+      navy_12: -8826146413887732784
+      navy_13: 410123542757444460
+      navy_14: -3485806397273118754
+      navy_15: -4538713662189577724
+      navy_16: 1885101192455267005
+      navy_17: 7832540705940875345
+      navy_18: -8300943737882748658
+      navy_19: -4853797369092301696
+      navy_2: -2299952103856656478
+      navy_20: -5327106490263303796
+      navy_21: 6428958634558464354
+      navy_22: -8516053966503586576
+      navy_23: -5616080471403275642
+      navy_24: -8592294853764189908
+      navy_25: -3687710703373473448
+      navy_26: -1157671726219396008
+      navy_27: -8910437257093007286
+      navy_28: 4581086952736644048
+      navy_29: -1285095961536535036
+      navy_3: -8861961215682343504
+      navy_30: -7717641348606850053
+      navy_31: 9165985694827990351
+      navy_32: -4476081940287149329
+      navy_33: 9113636434868153386
+      navy_34: -5431413037518365257
+      navy_35: -4832120324124794057
+      navy_36: 1463999844255651005
+      navy_37: -743812426344018972
+      navy_38: -650762036659498840
+      navy_39: -2940622853494498769
+      navy_4: 1834334732814400390
+      navy_40: -8326290042184891600
+      navy_41: 6974498324207674095
+      navy_42: 5505135659876240662
+      navy_43: -1349139165277276009
+      navy_44: -8733739436295037501
+      navy_45: -6899845641569456906
+      navy_46: -5227527102154635318
+      navy_47: 8596659343860803034
+      navy_48: 1137841573810496134
+      navy_49: -1748113993464643485
+      navy_5: 7801832425903655160
+      navy_50: -4935635777844533475
+      navy_51: 1044773413001131438
+      navy_52: -8468681877706817567
+      navy_53: -1955490435120036946
+      navy_54: 5065400087537967746
+      navy_55: -610233776450212079
+      navy_56: -47691597934152926
+      navy_57: -6335281512580717532
+      navy_58: -5817572382130557588
+      navy_59: -3247075227975495862
+      navy_6: -8094903230808244039
+      navy_60: -1675214049417361966
+      navy_61: 7837586138949949746
+      navy_62: 879828056275181977
+      navy_63: -6283902158754506509
+      navy_64: -8665381304271293673
+      navy_65: -8931415960438244866
+      navy_66: -3624131481904010752
+      navy_67: -1567831601448645355
+      navy_68: 132248292867619646
+      navy_69: 8325896027107067907
+      navy_7: 5295089964635458754
+      navy_70: 7198808484384303850
+      navy_71: 3246596942914763443
+      navy_72: -2866398149201821997
+      navy_73: -6164809654034376471
+      navy_74: -5644581773952769644
+      navy_75: -7830684238032879653
+      navy_76: 7433451374593770162
+      navy_77: 4271867113018702586
+      navy_78: 5841869098313264725
+      navy_79: 1338568588667443856
+      navy_8: -8216653335766745585
+      navy_80: -5573485271026324949
+      navy_9: 5321666749495768437
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

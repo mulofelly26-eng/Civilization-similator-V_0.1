@@ -1,7 +1,6 @@
 using Unity.AI.Navigation;
 using UnityEngine;
 using UnityEngine.Rendering;
-
 /// <summary>
 /// 3D view of the world. It reuses WorldGenerator (the same data as the 2D prototype),
 /// builds a chunked terrain mesh, a water plane and a NavMesh, then asks WorldPopulator
@@ -41,6 +40,9 @@ public class World3D : MonoBehaviour
 
     public WorldData Data { get; private set; }
     public int LastSeed { get; private set; }
+
+    /// <summary>Raised at the end of every Generate(): terrain, NavMesh and houses are ready.</summary>
+    public event System.Action<World3D> WorldBuilt;
 
     Transform worldRoot;
     bool cameraPlaced;
@@ -141,6 +143,8 @@ public class World3D : MonoBehaviour
         BuildNavMesh(terrainRoot.gameObject);
         GetComponent<WorldPopulator>().Populate(this, worldRoot);
         SetupLightAndCamera();
+
+        if (WorldBuilt != null) WorldBuilt(this); // the SimulationManager spawns the animals now
     }
 
     Transform BuildTerrain(WorldData d)

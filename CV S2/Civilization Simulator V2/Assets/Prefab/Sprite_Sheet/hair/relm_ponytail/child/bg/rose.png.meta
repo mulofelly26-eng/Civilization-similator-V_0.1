@@ -1,0 +1,6773 @@
+fileFormatVersion: 2
+guid: 932eaae69b932af4a83666222e42bdc1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 857312311372029537
+    second: rose_0
+  - first:
+      213: -5225234954479053693
+    second: rose_1
+  - first:
+      213: -8910283456319743358
+    second: rose_2
+  - first:
+      213: 7561890377538261336
+    second: rose_3
+  - first:
+      213: 1612843133916318358
+    second: rose_4
+  - first:
+      213: 8916594134379957349
+    second: rose_5
+  - first:
+      213: -4795104788751551999
+    second: rose_6
+  - first:
+      213: -8944078716993690371
+    second: rose_7
+  - first:
+      213: -116528397804828099
+    second: rose_8
+  - first:
+      213: 742220389114569933
+    second: rose_9
+  - first:
+      213: 2248308456409749148
+    second: rose_10
+  - first:
+      213: -6338103899578184167
+    second: rose_11
+  - first:
+      213: -3226890130890332197
+    second: rose_12
+  - first:
+      213: -4806905547463021772
+    second: rose_13
+  - first:
+      213: -5776053830566937736
+    second: rose_14
+  - first:
+      213: -9088212646601033355
+    second: rose_15
+  - first:
+      213: 4485480808620662285
+    second: rose_16
+  - first:
+      213: -3358680315231468225
+    second: rose_17
+  - first:
+      213: 7398454965019085114
+    second: rose_18
+  - first:
+      213: -1412100605678164953
+    second: rose_19
+  - first:
+      213: 3744932709512608703
+    second: rose_20
+  - first:
+      213: -2446829930346383353
+    second: rose_21
+  - first:
+      213: -1890012759362207848
+    second: rose_22
+  - first:
+      213: 7613636188773819407
+    second: rose_23
+  - first:
+      213: -2985083302761325561
+    second: rose_24
+  - first:
+      213: -4891561549277540405
+    second: rose_25
+  - first:
+      213: 5349474309975740061
+    second: rose_26
+  - first:
+      213: -889903169594204839
+    second: rose_27
+  - first:
+      213: -7811872330669693855
+    second: rose_28
+  - first:
+      213: -3308610841546634379
+    second: rose_29
+  - first:
+      213: 8344723680332634611
+    second: rose_30
+  - first:
+      213: 1347466248195559488
+    second: rose_31
+  - first:
+      213: -9136055275625944566
+    second: rose_32
+  - first:
+      213: -2098501710245111990
+    second: rose_33
+  - first:
+      213: -6105007362965434688
+    second: rose_34
+  - first:
+      213: -4850433121399270877
+    second: rose_35
+  - first:
+      213: -2912946778642711814
+    second: rose_36
+  - first:
+      213: 1341536994613145141
+    second: rose_37
+  - first:
+      213: -2782098697538683181
+    second: rose_38
+  - first:
+      213: 6936081848768872946
+    second: rose_39
+  - first:
+      213: -3275379140151066755
+    second: rose_40
+  - first:
+      213: -7063838329851531005
+    second: rose_41
+  - first:
+      213: -8677725811606202996
+    second: rose_42
+  - first:
+      213: -1496109367630248462
+    second: rose_43
+  - first:
+      213: 2432896989736172746
+    second: rose_44
+  - first:
+      213: 2835783821078848735
+    second: rose_45
+  - first:
+      213: 8830082047854451675
+    second: rose_46
+  - first:
+      213: 980430587694461009
+    second: rose_47
+  - first:
+      213: -2030074221837438153
+    second: rose_48
+  - first:
+      213: 8941162437848928930
+    second: rose_49
+  - first:
+      213: -5733176247107752985
+    second: rose_50
+  - first:
+      213: -7140160585048548015
+    second: rose_51
+  - first:
+      213: 4688864304743295734
+    second: rose_52
+  - first:
+      213: 2738499475660508271
+    second: rose_53
+  - first:
+      213: -6360415753395210667
+    second: rose_54
+  - first:
+      213: -6409737205873711421
+    second: rose_55
+  - first:
+      213: 3637555684862011883
+    second: rose_56
+  - first:
+      213: -4248368479277279142
+    second: rose_57
+  - first:
+      213: -3914836430763259721
+    second: rose_58
+  - first:
+      213: 5867829908407654835
+    second: rose_59
+  - first:
+      213: -3461170906417383731
+    second: rose_60
+  - first:
+      213: 9143082924086251373
+    second: rose_61
+  - first:
+      213: -5281796754307518648
+    second: rose_62
+  - first:
+      213: -7891588237548903762
+    second: rose_63
+  - first:
+      213: 4090042165832185353
+    second: rose_64
+  - first:
+      213: 8212921508372405054
+    second: rose_65
+  - first:
+      213: 7864307039386538648
+    second: rose_66
+  - first:
+      213: -3742407749983420264
+    second: rose_67
+  - first:
+      213: 9031082953621243577
+    second: rose_68
+  - first:
+      213: -6829082533953257995
+    second: rose_69
+  - first:
+      213: -2857091563356034370
+    second: rose_70
+  - first:
+      213: -5577060497821858267
+    second: rose_71
+  - first:
+      213: 5310242960338584764
+    second: rose_72
+  - first:
+      213: -2238022820095041055
+    second: rose_73
+  - first:
+      213: -6910738215639802101
+    second: rose_74
+  - first:
+      213: -7764843172597759464
+    second: rose_75
+  - first:
+      213: 6675283749918794529
+    second: rose_76
+  - first:
+      213: -7182729056499218307
+    second: rose_77
+  - first:
+      213: -3546101404596935003
+    second: rose_78
+  - first:
+      213: -5946140874038669740
+    second: rose_79
+  - first:
+      213: 7807854541220331802
+    second: rose_80
+  - first:
+      213: -6303463023072353788
+    second: rose_81
+  - first:
+      213: 4233202551986854572
+    second: rose_82
+  - first:
+      213: -124855424607923938
+    second: rose_83
+  - first:
+      213: 2723664155320814487
+    second: rose_84
+  - first:
+      213: -3608826393199648572
+    second: rose_85
+  - first:
+      213: -3011675996997411827
+    second: rose_86
+  - first:
+      213: -6947851813012544147
+    second: rose_87
+  - first:
+      213: 3976957000962221832
+    second: rose_88
+  - first:
+      213: 2702281495648683856
+    second: rose_89
+  - first:
+      213: 3744537246576125861
+    second: rose_90
+  - first:
+      213: 5855773760287929010
+    second: rose_91
+  - first:
+      213: 4465539411918378829
+    second: rose_92
+  - first:
+      213: -5276707680276776971
+    second: rose_93
+  - first:
+      213: 6584135601764032726
+    second: rose_94
+  - first:
+      213: 5158818650997996848
+    second: rose_95
+  - first:
+      213: 9111163011121699271
+    second: rose_96
+  - first:
+      213: 313791919049957077
+    second: rose_97
+  - first:
+      213: -6772475477120939415
+    second: rose_98
+  - first:
+      213: 3024426595485158266
+    second: rose_99
+  - first:
+      213: -5291553787400787956
+    second: rose_100
+  - first:
+      213: 2366151712303097076
+    second: rose_101
+  - first:
+      213: 2302378354617027607
+    second: rose_102
+  - first:
+      213: 6830569644367680159
+    second: rose_103
+  - first:
+      213: 5670516590043463694
+    second: rose_104
+  - first:
+      213: 8910704551852515442
+    second: rose_105
+  - first:
+      213: -2391129081704936984
+    second: rose_106
+  - first:
+      213: -4470196281062884916
+    second: rose_107
+  - first:
+      213: 2101269698869271228
+    second: rose_108
+  - first:
+      213: 3062605536676094678
+    second: rose_109
+  - first:
+      213: 5743642322032648800
+    second: rose_110
+  - first:
+      213: 8569960823613893751
+    second: rose_111
+  - first:
+      213: -2438146854528000631
+    second: rose_112
+  - first:
+      213: 1896460505753561175
+    second: rose_113
+  - first:
+      213: -4773544292197005955
+    second: rose_114
+  - first:
+      213: -7310202952832236851
+    second: rose_115
+  - first:
+      213: 5428066296782887548
+    second: rose_116
+  - first:
+      213: -7738239448972706811
+    second: rose_117
+  - first:
+      213: -9120848588378143586
+    second: rose_118
+  - first:
+      213: 2420603997507534427
+    second: rose_119
+  - first:
+      213: -3653023150700543816
+    second: rose_120
+  - first:
+      213: -5129428025888656542
+    second: rose_121
+  - first:
+      213: -5799921743659433715
+    second: rose_122
+  - first:
+      213: 7792012663981918660
+    second: rose_123
+  - first:
+      213: 7613913248296395174
+    second: rose_124
+  - first:
+      213: -986288879412647695
+    second: rose_125
+  - first:
+      213: -1803592154135748549
+    second: rose_126
+  - first:
+      213: 3113167337430201273
+    second: rose_127
+  - first:
+      213: 4916865950655123685
+    second: rose_128
+  - first:
+      213: -6241794148560235682
+    second: rose_129
+  - first:
+      213: 4985683860078281961
+    second: rose_130
+  - first:
+      213: 1590484770280778362
+    second: rose_131
+  - first:
+      213: 4666347272287724618
+    second: rose_132
+  - first:
+      213: 6227710456063457840
+    second: rose_133
+  - first:
+      213: -7294860936643089974
+    second: rose_134
+  - first:
+      213: -2611784432388897417
+    second: rose_135
+  - first:
+      213: -635772159820947465
+    second: rose_136
+  - first:
+      213: 7036438078781015736
+    second: rose_137
+  - first:
+      213: -76085798048818357
+    second: rose_138
+  - first:
+      213: 6123758591289589588
+    second: rose_139
+  - first:
+      213: -8360573722482801885
+    second: rose_140
+  - first:
+      213: -2397468497455244803
+    second: rose_141
+  - first:
+      213: 2709534680701729861
+    second: rose_142
+  - first:
+      213: -2631825953919079889
+    second: rose_143
+  - first:
+      213: -6968281546385421883
+    second: rose_144
+  - first:
+      213: 553082167389299728
+    second: rose_145
+  - first:
+      213: 3886376091030064057
+    second: rose_146
+  - first:
+      213: 7868505172794323168
+    second: rose_147
+  - first:
+      213: 4186232307574570351
+    second: rose_148
+  - first:
+      213: -6353851849041524627
+    second: rose_149
+  - first:
+      213: -5255620264949012739
+    second: rose_150
+  - first:
+      213: 863651437348401066
+    second: rose_151
+  - first:
+      213: 51328066268399568
+    second: rose_152
+  - first:
+      213: 5939907062177197647
+    second: rose_153
+  - first:
+      213: -5971699094390037979
+    second: rose_154
+  - first:
+      213: 2921989437337153074
+    second: rose_155
+  - first:
+      213: 8338215981451947999
+    second: rose_156
+  - first:
+      213: -682062933170649566
+    second: rose_157
+  - first:
+      213: 5839437651203524357
+    second: rose_158
+  - first:
+      213: -1844867131790940081
+    second: rose_159
+  - first:
+      213: -6928603422948812217
+    second: rose_160
+  - first:
+      213: 1764616560178673599
+    second: rose_161
+  - first:
+      213: -5543622394315770399
+    second: rose_162
+  - first:
+      213: 836535110463890412
+    second: rose_163
+  - first:
+      213: -9137821120777530399
+    second: rose_164
+  - first:
+      213: 5621202304992512410
+    second: rose_165
+  - first:
+      213: -8323262467012380086
+    second: rose_166
+  - first:
+      213: -9148254055399318166
+    second: rose_167
+  - first:
+      213: -4632725850892636481
+    second: rose_168
+  - first:
+      213: -6974322291726149244
+    second: rose_169
+  - first:
+      213: 2879540817487445744
+    second: rose_170
+  - first:
+      213: -3746151237051817451
+    second: rose_171
+  - first:
+      213: -4099843635760111232
+    second: rose_172
+  - first:
+      213: -3660769580101575446
+    second: rose_173
+  - first:
+      213: -1815986717979026009
+    second: rose_174
+  - first:
+      213: 160971336431661252
+    second: rose_175
+  - first:
+      213: 3744119511520369535
+    second: rose_176
+  - first:
+      213: 6551950793812536492
+    second: rose_177
+  - first:
+      213: 3026023917722868854
+    second: rose_178
+  - first:
+      213: 4765399941401183733
+    second: rose_179
+  - first:
+      213: -652348446211830220
+    second: rose_180
+  - first:
+      213: 320428896581117687
+    second: rose_181
+  - first:
+      213: 8218379436302518311
+    second: rose_182
+  - first:
+      213: 5024889450923411677
+    second: rose_183
+  - first:
+      213: -3087989938143716165
+    second: rose_184
+  - first:
+      213: -5968192960991256653
+    second: rose_185
+  - first:
+      213: 8655271232628970763
+    second: rose_186
+  - first:
+      213: 4503088839754454185
+    second: rose_187
+  - first:
+      213: -8743167257983018725
+    second: rose_188
+  - first:
+      213: -9021188603063472370
+    second: rose_189
+  - first:
+      213: -4684291943656959231
+    second: rose_190
+  - first:
+      213: -8109620957560320031
+    second: rose_191
+  - first:
+      213: -8091061198664112542
+    second: rose_192
+  - first:
+      213: 4804062581983372991
+    second: rose_193
+  - first:
+      213: -9106435295478221800
+    second: rose_194
+  - first:
+      213: 3736744415908595886
+    second: rose_195
+  - first:
+      213: -2655722715090585431
+    second: rose_196
+  - first:
+      213: 625261088277332946
+    second: rose_197
+  - first:
+      213: -5113748920846884807
+    second: rose_198
+  - first:
+      213: 2367065756943065500
+    second: rose_199
+  - first:
+      213: -4863047806716696547
+    second: rose_200
+  - first:
+      213: -2549851975123285516
+    second: rose_201
+  - first:
+      213: 3474286680648951686
+    second: rose_202
+  - first:
+      213: -9095865663615307621
+    second: rose_203
+  - first:
+      213: -2785274139114061590
+    second: rose_204
+  - first:
+      213: 1621792385529323580
+    second: rose_205
+  - first:
+      213: -6930581652963843762
+    second: rose_206
+  - first:
+      213: -1022638469579432934
+    second: rose_207
+  - first:
+      213: 7380800557207613710
+    second: rose_208
+  - first:
+      213: -4081050906175080262
+    second: rose_209
+  - first:
+      213: 1631828356144172416
+    second: rose_210
+  - first:
+      213: -3279724897472843402
+    second: rose_211
+  - first:
+      213: 3749077916426510375
+    second: rose_212
+  - first:
+      213: 3750196475168576506
+    second: rose_213
+  - first:
+      213: -8320740611505903722
+    second: rose_214
+  - first:
+      213: -4471585293639835020
+    second: rose_215
+  - first:
+      213: 4072067079314498881
+    second: rose_216
+  - first:
+      213: -9058321843525793061
+    second: rose_217
+  - first:
+      213: 8790076947878674674
+    second: rose_218
+  - first:
+      213: -8514508193099936752
+    second: rose_219
+  - first:
+      213: -5153733755879442488
+    second: rose_220
+  - first:
+      213: 7218915050147296501
+    second: rose_221
+  - first:
+      213: 6798264761306175357
+    second: rose_222
+  - first:
+      213: -4015893198946050569
+    second: rose_223
+  - first:
+      213: -4411973614430604562
+    second: rose_224
+  - first:
+      213: 2464346525834596663
+    second: rose_225
+  - first:
+      213: 3775966256512228545
+    second: rose_226
+  - first:
+      213: -7071767626975885270
+    second: rose_227
+  - first:
+      213: -4657283230325870498
+    second: rose_228
+  - first:
+      213: -7629901403971670998
+    second: rose_229
+  - first:
+      213: 8446503507885596662
+    second: rose_230
+  - first:
+      213: -4995525802937293306
+    second: rose_231
+  - first:
+      213: 6408601982648562899
+    second: rose_232
+  - first:
+      213: 8110836156264509065
+    second: rose_233
+  - first:
+      213: 5771904619231155120
+    second: rose_234
+  - first:
+      213: 8111031375298297277
+    second: rose_235
+  - first:
+      213: -932378710599168355
+    second: rose_236
+  - first:
+      213: -4385435265056410818
+    second: rose_237
+  - first:
+      213: -3622903298105013748
+    second: rose_238
+  - first:
+      213: 8987125023188229344
+    second: rose_239
+  - first:
+      213: -6104132648430760213
+    second: rose_240
+  - first:
+      213: -5002763950281804578
+    second: rose_241
+  - first:
+      213: 1684393574911696250
+    second: rose_242
+  - first:
+      213: -1867049479509448363
+    second: rose_243
+  - first:
+      213: 4011397153317228100
+    second: rose_244
+  - first:
+      213: 6890237520420625945
+    second: rose_245
+  - first:
+      213: -7774170991774380289
+    second: rose_246
+  - first:
+      213: -6274939094781915164
+    second: rose_247
+  - first:
+      213: -3537547314654429505
+    second: rose_248
+  - first:
+      213: -4706883567686954168
+    second: rose_249
+  - first:
+      213: -8003104763227540022
+    second: rose_250
+  - first:
+      213: 7212546459376388973
+    second: rose_251
+  - first:
+      213: 1573529411233189503
+    second: rose_252
+  - first:
+      213: -9118881499472590629
+    second: rose_253
+  - first:
+      213: -8949644514317532793
+    second: rose_254
+  - first:
+      213: -7541527291722694005
+    second: rose_255
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rose_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e16e44109c5eb00800000000000000
+      internalID: 857312311372029537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384525e4e7c3c77b0800000000000000
+      internalID: -5225234954479053693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_2
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a950ab760585480800000000000000
+      internalID: -8910283456319743358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_3
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851dc97db3b31f860800000000000000
+      internalID: 7561890377538261336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_4
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a828bf848f16610800000000000000
+      internalID: 1612843133916318358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_5
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c8c028f1b1ebb70800000000000000
+      internalID: 8916594134379957349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_6
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10270b5a99d547db0800000000000000
+      internalID: -4795104788751551999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_7
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4a57e6bcf30e380800000000000000
+      internalID: -8944078716993690371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a09922a02026ef0800000000000000
+      internalID: -116528397804828099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_9
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4e93ee285ec4a00800000000000000
+      internalID: 742220389114569933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_10
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c965fc901a8933f10800000000000000
+      internalID: 2248308456409749148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_11
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ecf1485188a08a0800000000000000
+      internalID: -6338103899578184167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_12
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd76113d588c733d0800000000000000
+      internalID: -3226890130890332197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_13
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43bac966fd07a4db0800000000000000
+      internalID: -4806905547463021772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bf589d4a557dfa0800000000000000
+      internalID: -5776053830566937736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_15
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579f124dfbe20e180800000000000000
+      internalID: -9088212646601033355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_16
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e9aa4c701af3e30800000000000000
+      internalID: 4485480808620662285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_17
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3508806c029361d0800000000000000
+      internalID: -3358680315231468225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_18
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3900bc87979ca660800000000000000
+      internalID: 7398454965019085114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_19
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72460731bf5376ce0800000000000000
+      internalID: -1412100605678164953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_20
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb7d32357ca8f330800000000000000
+      internalID: 3744932709512608703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_21
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708f8e7642d1b0ed0800000000000000
+      internalID: -2446829930346383353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_22
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f7249b86355c5e0800000000000000
+      internalID: -1890012759362207848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_23
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f042ce066c119a960800000000000000
+      internalID: 7613636188773819407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_24
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c16f14d8ad296d0800000000000000
+      internalID: -2985083302761325561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_25
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf4a5200bead1cb0800000000000000
+      internalID: -4891561549277540405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_26
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e8e2dca862d3a40800000000000000
+      internalID: 5349474309975740061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_27
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95dd7db38cd66a3f0800000000000000
+      internalID: -889903169594204839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_28
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164eabb1187a69390800000000000000
+      internalID: -7811872330669693855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_29
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b4b9928f37512d0800000000000000
+      internalID: -3308610841546634379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_30
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9540b99f96ec370800000000000000
+      internalID: 8344723680332634611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_31
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040568ed96923b210800000000000000
+      internalID: 1347466248195559488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_32
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a6bf7b126363180800000000000000
+      internalID: -9136055275625944566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_33
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a475a4810df90e2e0800000000000000
+      internalID: -2098501710245111990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_34
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce0d4b2628a64ba0800000000000000
+      internalID: -6105007362965434688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_35
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322153856cccfacb0800000000000000
+      internalID: -4850433121399270877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_36
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaf16996522397d0800000000000000
+      internalID: -2912946778642711814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_37
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e26f0f9c81e9210800000000000000
+      internalID: 1341536994613145141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_38
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de312b89fff369d0800000000000000
+      internalID: -2782098697538683181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_39
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f147e841b9e14060800000000000000
+      internalID: 6936081848768872946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_40
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f329696048b82d0800000000000000
+      internalID: -3275379140151066755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_41
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301396ef67438fd90800000000000000
+      internalID: -7063838329851531005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_42
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8559f4d956829780800000000000000
+      internalID: -8677725811606202996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_43
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5c345f470cc3be0800000000000000
+      internalID: -1496109367630248462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc77501ce263c120800000000000000
+      internalID: 2432896989736172746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_45
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd464335c5aba5720800000000000000
+      internalID: 2835783821078848735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_46
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2317
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb1be7b6d0ca8a70800000000000000
+      internalID: 8830082047854451675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_47
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150b47acc603b9d00800000000000000
+      internalID: 980430587694461009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_48
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733b3b3404ab3d3e0800000000000000
+      internalID: -2030074221837438153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_49
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a21d0b6dd3651c70800000000000000
+      internalID: 8941162437848928930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_50
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2317
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb6f64349aaf60b0800000000000000
+      internalID: -5733176247107752985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_51
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d9fe037cd09ec90800000000000000
+      internalID: -7140160585048548015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_52
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faab341e31321140800000000000000
+      internalID: 4688864304743295734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_53
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c865093ca110620800000000000000
+      internalID: 2738499475660508271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_54
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556741b32934bb7a0800000000000000
+      internalID: -6360415753395210667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_55
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6ea44b8f90c07a0800000000000000
+      internalID: -6409737205873711421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_56
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be927ee6f913b7230800000000000000
+      internalID: 3637555684862011883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_57
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2252
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5816bd7063ca05c0800000000000000
+      internalID: -4248368479277279142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_58
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b809960205bba9c0800000000000000
+      internalID: -3914836430763259721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_59
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b91d0d6638be6150800000000000000
+      internalID: 5867829908407654835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_60
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc63310166377ffc0800000000000000
+      internalID: -3461170906417383731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_61
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2252
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fc9123a71c2ee70800000000000000
+      internalID: 9143082924086251373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_62
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f60bb06d943b6b0800000000000000
+      internalID: -5281796754307518648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_63
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea22f333f427b7290800000000000000
+      internalID: -7891588237548903762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_64
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2189
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906fbca0eafb2c830800000000000000
+      internalID: 4090042165832185353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_65
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bd3b219982af170800000000000000
+      internalID: 8212921508372405054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_66
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8921d3fd591a32d60800000000000000
+      internalID: 7864307039386538648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_67
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890c191cafb401cc0800000000000000
+      internalID: -3742407749983420264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_68
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2189
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b60eabf81ad45d70800000000000000
+      internalID: 9031082953621243577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_69
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd34ed0e993a31a0800000000000000
+      internalID: -6829082533953257995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_70
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebae5635c529958d0800000000000000
+      internalID: -2857091563356034370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_71
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5260778960d4a92b0800000000000000
+      internalID: -5577060497821858267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_72
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4000a66d5c1b940800000000000000
+      internalID: 5310242960338584764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_73
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 2061
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e164094a12f0f0e0800000000000000
+      internalID: -2238022820095041055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_74
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f921125302810a0800000000000000
+      internalID: -6910738215639802101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_75
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81281b0464cbd3490800000000000000
+      internalID: -7764843172597759464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_76
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123e8d0143f53ac50800000000000000
+      internalID: 6675283749918794529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_77
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78cc759af1d15c90800000000000000
+      internalID: -7182729056499218307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_78
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1997
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a66c718f87b9cec0800000000000000
+      internalID: -3546101404596935003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_79
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1997
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e8e7a01601b7da0800000000000000
+      internalID: -5946140874038669740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_80
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11cb5366521b5c60800000000000000
+      internalID: 7807854541220331802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_81
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40266f617c99588a0800000000000000
+      internalID: -6303463023072353788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_82
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa1475ea4b5fba30800000000000000
+      internalID: 4233202551986854572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_83
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11d6ff17ac644ef0800000000000000
+      internalID: -124855424607923938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_84
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b8c516e166cc520800000000000000
+      internalID: 2723664155320814487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_85
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0e749048fdaedc0800000000000000
+      internalID: -3608826393199648572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_86
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c166423a06436d0800000000000000
+      internalID: -3011675996997411827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_87
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65655d5695449f90800000000000000
+      internalID: -6947851813012544147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_88
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8072b51525df03730800000000000000
+      internalID: 3976957000962221832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_89
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0574047f3be608520800000000000000
+      internalID: 2702281495648683856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_90
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7a36e49c447f330800000000000000
+      internalID: 3744537246576125861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_91
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2f303b533e34150800000000000000
+      internalID: 5855773760287929010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_92
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47d6e98f68c8fd30800000000000000
+      internalID: 4465539411918378829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_93
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7f68d625e55c6b0800000000000000
+      internalID: -5276707680276776971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_94
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0e520127c8f5b50800000000000000
+      internalID: 6584135601764032726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_95
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d35610b3ec79740800000000000000
+      internalID: 5158818650997996848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_96
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c956905c7a517e70800000000000000
+      internalID: 9111163011121699271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_97
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de5c5c7610da5400800000000000000
+      internalID: 313791919049957077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_98
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a89288f655302a0800000000000000
+      internalID: -6772475477120939415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_99
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b0329e6fbe8f920800000000000000
+      internalID: 3024426595485158266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_100
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c086a10cddf9096b0800000000000000
+      internalID: -5291553787400787956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_101
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f42288227246d020800000000000000
+      internalID: 2366151712303097076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_102
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c0f7d3ae0b3ff10800000000000000
+      internalID: 2302378354617027607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_103
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f921a12d6ee0bce50800000000000000
+      internalID: 6830569644367680159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_104
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0000828bc8b1be40800000000000000
+      internalID: 5670516590043463694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_105
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27020a7349e29ab70800000000000000
+      internalID: 8910704551852515442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_106
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e90fd8d4c001ded0800000000000000
+      internalID: -2391129081704936984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_107
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc979fe9a2ca6f1c0800000000000000
+      internalID: -4470196281062884916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_108
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba156a78a5392d10800000000000000
+      internalID: 2101269698869271228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_109
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d229bc528f808a20800000000000000
+      internalID: 3062605536676094678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_110
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062e7a1c24485bf40800000000000000
+      internalID: 5743642322032648800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_111
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c2586a6fd9ee670800000000000000
+      internalID: 8569960823613893751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_112
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d5f998a56f92ed0800000000000000
+      internalID: -2438146854528000631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_113
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758aff738c4915a10800000000000000
+      internalID: 1896460505753561175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_114
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d750100f1c6f0cdb0800000000000000
+      internalID: -4773544292197005955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_115
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc24c604521fc8a90800000000000000
+      internalID: -7310202952832236851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_116
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a930da98d545b40800000000000000
+      internalID: 5428066296782887548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_117
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c311958304c9490800000000000000
+      internalID: -7738239448972706811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_118
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94099f788c3c6180800000000000000
+      internalID: -9120848588378143586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_119
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5eb355c286b79120800000000000000
+      internalID: 2420603997507534427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_120
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0473a8ccadd4dc0800000000000000
+      internalID: -3653023150700543816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_121
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26339f7236c90d8b0800000000000000
+      internalID: -5129428025888656542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_122
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d018d1847e9828fa0800000000000000
+      internalID: -5799921743659433715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_123
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9ccf9eb3ac22c60800000000000000
+      internalID: 7792012663981918660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_124
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1e85352cd0aa960800000000000000
+      internalID: 7613913248296395174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_125
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8e0b06d7fff42f0800000000000000
+      internalID: -986288879412647695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_126
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30ae0ddd7a58f6e0800000000000000
+      internalID: -1803592154135748549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_127
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b330e9f231343b20800000000000000
+      internalID: 3113167337430201273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_128
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0130d08873c3440800000000000000
+      internalID: 4916865950655123685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_129
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1613
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5394f5da41b069a0800000000000000
+      internalID: -6241794148560235682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_130
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e44d523e05b03540800000000000000
+      internalID: 4985683860078281961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_131
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1423
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a2149c879821610800000000000000
+      internalID: 1590484770280778362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_132
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44a25bee1232c040800000000000000
+      internalID: 4666347272287724618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_133
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03af5a9f9a54d6650800000000000000
+      internalID: 6227710456063457840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_134
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9e381c0a273ca90800000000000000
+      internalID: -7294860936643089974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_135
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1358
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775809585e311cbd0800000000000000
+      internalID: -2611784432388897417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_136
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff1acfc6984d27f0800000000000000
+      internalID: -635772159820947465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_137
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b646c9e62376a160800000000000000
+      internalID: 7036438078781015736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_138
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b19daae50b1fef0800000000000000
+      internalID: -76085798048818357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_139
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1295
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fff046ef5fbf450800000000000000
+      internalID: 6123758591289589588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_140
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32382f0ee7649fb80800000000000000
+      internalID: -8360573722482801885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_141
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df99df89a1b7abed0800000000000000
+      internalID: -2397468497455244803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_142
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1165
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cf3d5bf633a9520800000000000000
+      internalID: 2709534680701729861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_143
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1163
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2aeff92d30e97bd0800000000000000
+      internalID: -2631825953919079889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_144
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1166
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c989c46ad0bb4f90800000000000000
+      internalID: -6968281546385421883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_145
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1168
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014a7d60d41fca700800000000000000
+      internalID: 553082167389299728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_146
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1169
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb0b61c67e2fe530800000000000000
+      internalID: 3886376091030064057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_147
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1100
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0bab9f3cb823d60800000000000000
+      internalID: 7868505172794323168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_148
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1095
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6dfe38aa1c781a30800000000000000
+      internalID: 4186232307574570351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_149
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1101
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68cb6e486592d7a0800000000000000
+      internalID: -6353851849041524627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_150
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1104
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6ae59e6394017b0800000000000000
+      internalID: -5255620264949012739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_151
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1100
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf28ec086e4cfb00800000000000000
+      internalID: 863651437348401066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_152
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1037
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d78fe4ba9a56b000800000000000000
+      internalID: 51328066268399568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_153
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1035
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ee7e7800ace6250800000000000000
+      internalID: 5939907062177197647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_154
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1038
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5222c552053402da0800000000000000
+      internalID: -5971699094390037979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_155
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1040
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23eace179edfc8820800000000000000
+      internalID: 2921989437337153074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_156
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1041
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfade2e14b47b370800000000000000
+      internalID: 8338215981451947999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_157
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 904
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22607e14063d886f0800000000000000
+      internalID: -682062933170649566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_158
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 904
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5070708ea99d90150800000000000000
+      internalID: 5839437651203524357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_159
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 913
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48aecf3e17b566e0800000000000000
+      internalID: -1844867131790940081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_160
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a949965e7a8df90800000000000000
+      internalID: -6928603422948812217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_161
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7b832896d2d7810800000000000000
+      internalID: 1764616560178673599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_162
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e578e1cdc81113b0800000000000000
+      internalID: -5543622394315770399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_163
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 844
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3a7553048fb9b00800000000000000
+      internalID: 836535110463890412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_164
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 839
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e35efada10ff2180800000000000000
+      internalID: -9137821120777530399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_165
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 846
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a998fa7c6b5820e40800000000000000
+      internalID: 5621202304992512410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_166
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ab26182e4dd7c80800000000000000
+      internalID: -8323262467012380086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_167
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d95e8f76fda0180800000000000000
+      internalID: -9148254055399318166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_168
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe66c3426045bfb0800000000000000
+      internalID: -4632725850892636481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_169
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 777
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4891394c3da363f90800000000000000
+      internalID: -6974322291726149244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_170
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 777
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0feb396fd1f26f720800000000000000
+      internalID: 2879540817487445744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_171
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 785
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512e2a04c4ff20cc0800000000000000
+      internalID: -3746151237051817451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_172
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0816fd76fed6a17c0800000000000000
+      internalID: -4099843635760111232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_173
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec5d756675523dc0800000000000000
+      internalID: -3660769580101575446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_174
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad580693b15cc6e0800000000000000
+      internalID: -1815986717979026009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_175
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0770fd392eb3200800000000000000
+      internalID: 160971336431661252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_176
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bd7c8cbd8c5f330800000000000000
+      internalID: 3744119511520369535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_177
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cace80388843dea50800000000000000
+      internalID: 6551950793812536492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_178
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c15b978b89ef920800000000000000
+      internalID: 3026023917722868854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_179
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f582ef9ff9122240800000000000000
+      internalID: 4765399941401183733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_180
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e04c16b8462f6f0800000000000000
+      internalID: -652348446211830220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_181
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6ec7c3264627400800000000000000
+      internalID: 320428896581117687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_182
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728cf22fd8c8d0270800000000000000
+      internalID: 8218379436302518311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_183
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8c5e5255efbb540800000000000000
+      internalID: 5024889450923411677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_184
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc96fa13814525d0800000000000000
+      internalID: -3087989938143716165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_185
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf11217f18bc2da0800000000000000
+      internalID: -5968192960991256653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_186
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05d1871453bd1870800000000000000
+      internalID: 8655271232628970763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_187
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4179df07f2e7e30800000000000000
+      internalID: 4503088839754454185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_188
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b199810c3b70aa680800000000000000
+      internalID: -8743167257983018725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_189
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f699603cc4ec280800000000000000
+      internalID: -9021188603063472370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_190
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1035a12bb4d0efeb0800000000000000
+      internalID: -4684291943656959231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_191
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efcd89a4b6d47f80800000000000000
+      internalID: -8109620957560320031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_192
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266eda545b6c6bf80800000000000000
+      internalID: -8091061198664112542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_193
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb66ddd17757ba240800000000000000
+      internalID: 4804062581983372991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_194
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814f0f2c8517f9180800000000000000
+      internalID: -9106435295478221800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_195
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea808a68f359bd330800000000000000
+      internalID: 3736744415908595886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_196
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8f611e24af42bd0800000000000000
+      internalID: -2655722715090585431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_197
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d305a2a5af5da800800000000000000
+      internalID: 625261088277332946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_198
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930626643705809b0800000000000000
+      internalID: -5113748920846884807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_199
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c912592c3c189d020800000000000000
+      internalID: 2367065756943065500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_200
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18a8ea09cbf28cb0800000000000000
+      internalID: -4863047806716696547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_201
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9c2f8632b1d9cd0800000000000000
+      internalID: -2549851975123285516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_202
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687a3f71455273030800000000000000
+      internalID: 3474286680648951686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_203
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b907983fe5ef4c180800000000000000
+      internalID: -9095865663615307621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_204
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae046007de7b859d0800000000000000
+      internalID: -2785274139114061590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_205
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30a8eef493c18610800000000000000
+      internalID: 1621792385529323580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_206
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e412048d4b0a1df90800000000000000
+      internalID: -6930581652963843762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_207
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c9117eabbdec1f0800000000000000
+      internalID: -1022638469579432934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_208
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e017d5a600fdd6660800000000000000
+      internalID: 7380800557207613710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_209
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8f52bb2d13d57c0800000000000000
+      internalID: -4081050906175080262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_210
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d026e7e3b65a610800000000000000
+      internalID: 1631828356144172416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_211
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671702d15931c72d0800000000000000
+      internalID: -3279724897472843402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_212
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7202dd36086670430800000000000000
+      internalID: 3749077916426510375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_213
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3585423df5b0430800000000000000
+      internalID: 3750196475168576506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_214
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697260fbf7ac68c80800000000000000
+      internalID: -8320740611505903722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_215
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472acbdeddcb1f1c0800000000000000
+      internalID: -4471585293639835020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_216
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1456a141f63e28830800000000000000
+      internalID: 4072067079314498881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_217
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdacb7fb6406a4280800000000000000
+      internalID: -9058321843525793061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_218
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f088aa8960acf970800000000000000
+      internalID: 8790076947878674674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_219
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c002109e366d980800000000000000
+      internalID: -8514508193099936752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_220
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7bdd564724a78b0800000000000000
+      internalID: -5153733755879442488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_221
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f430cb9dfcbe2460800000000000000
+      internalID: 7218915050147296501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_222
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77d5ba18c9485e50800000000000000
+      internalID: 6798264761306175357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_223
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdd9e4a96ea448c0800000000000000
+      internalID: -4015893198946050569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_224
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2b7719f5585c2c0800000000000000
+      internalID: -4411973614430604562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_225
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731d6dbcb1e133220800000000000000
+      internalID: 2464346525834596663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_226
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccd54bed4de66430800000000000000
+      internalID: 3775966256512228545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_227
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28cef3afc80cdd90800000000000000
+      internalID: -7071767626975885270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_228
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50fa0ec3910e5fb0800000000000000
+      internalID: -4657283230325870498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_229
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ca30919152d1690800000000000000
+      internalID: -7629901403971670998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_230
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff9c9d5032083570800000000000000
+      internalID: 8446503507885596662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_231
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606ef99efb35caab0800000000000000
+      internalID: -4995525802937293306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_232
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4b1aa8c8defe850800000000000000
+      internalID: 6408601982648562899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_233
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e6a85d28a7f8070800000000000000
+      internalID: 8110836156264509065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_234
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b395ba9bace91050800000000000000
+      internalID: 5771904619231155120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_235
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdf3becf0c209070800000000000000
+      internalID: 8111031375298297277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_236
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e899ea0868f03f0800000000000000
+      internalID: -932378710599168355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_237
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3377d88cddc323c0800000000000000
+      internalID: -4385435265056410818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_238
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a0cd435acd8bdc0800000000000000
+      internalID: -3622903298105013748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_239
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec982fb79ea8bc70800000000000000
+      internalID: 8987125023188229344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_240
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee8b6482b3c94ba0800000000000000
+      internalID: -6104132648430760213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_241
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4b25861bc929ab0800000000000000
+      internalID: -5002763950281804578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_242
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ddf86380b206710800000000000000
+      internalID: 1684393574911696250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_243
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559e2c3f368e616e0800000000000000
+      internalID: -1867049479509448363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_244
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e8c7825785ba730800000000000000
+      internalID: 4011397153317228100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_245
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e5dbec48a0f9f50800000000000000
+      internalID: 6890237520420625945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_246
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe442c1ca89c1490800000000000000
+      internalID: -7774170991774380289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_247
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef005ca320fae8a0800000000000000
+      internalID: -6274939094781915164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_248
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbeb2e5c57b18eec0800000000000000
+      internalID: -3537547314654429505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_249
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84355e4555acdaeb0800000000000000
+      internalID: -4706883567686954168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_250
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5f59fbe924fe090800000000000000
+      internalID: -8003104763227540022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_251
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b81258acc181460800000000000000
+      internalID: 7212546459376388973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_252
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e0f20a9ac46d510800000000000000
+      internalID: 1573529411233189503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_253
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd80e031799337180800000000000000
+      internalID: -9118881499472590629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_254
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78184124bb97cc380800000000000000
+      internalID: -8949644514317532793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose_255
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8284f882ec175790800000000000000
+      internalID: -7541527291722694005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rose_0: 857312311372029537
+      rose_1: -5225234954479053693
+      rose_10: 2248308456409749148
+      rose_100: -5291553787400787956
+      rose_101: 2366151712303097076
+      rose_102: 2302378354617027607
+      rose_103: 6830569644367680159
+      rose_104: 5670516590043463694
+      rose_105: 8910704551852515442
+      rose_106: -2391129081704936984
+      rose_107: -4470196281062884916
+      rose_108: 2101269698869271228
+      rose_109: 3062605536676094678
+      rose_11: -6338103899578184167
+      rose_110: 5743642322032648800
+      rose_111: 8569960823613893751
+      rose_112: -2438146854528000631
+      rose_113: 1896460505753561175
+      rose_114: -4773544292197005955
+      rose_115: -7310202952832236851
+      rose_116: 5428066296782887548
+      rose_117: -7738239448972706811
+      rose_118: -9120848588378143586
+      rose_119: 2420603997507534427
+      rose_12: -3226890130890332197
+      rose_120: -3653023150700543816
+      rose_121: -5129428025888656542
+      rose_122: -5799921743659433715
+      rose_123: 7792012663981918660
+      rose_124: 7613913248296395174
+      rose_125: -986288879412647695
+      rose_126: -1803592154135748549
+      rose_127: 3113167337430201273
+      rose_128: 4916865950655123685
+      rose_129: -6241794148560235682
+      rose_13: -4806905547463021772
+      rose_130: 4985683860078281961
+      rose_131: 1590484770280778362
+      rose_132: 4666347272287724618
+      rose_133: 6227710456063457840
+      rose_134: -7294860936643089974
+      rose_135: -2611784432388897417
+      rose_136: -635772159820947465
+      rose_137: 7036438078781015736
+      rose_138: -76085798048818357
+      rose_139: 6123758591289589588
+      rose_14: -5776053830566937736
+      rose_140: -8360573722482801885
+      rose_141: -2397468497455244803
+      rose_142: 2709534680701729861
+      rose_143: -2631825953919079889
+      rose_144: -6968281546385421883
+      rose_145: 553082167389299728
+      rose_146: 3886376091030064057
+      rose_147: 7868505172794323168
+      rose_148: 4186232307574570351
+      rose_149: -6353851849041524627
+      rose_15: -9088212646601033355
+      rose_150: -5255620264949012739
+      rose_151: 863651437348401066
+      rose_152: 51328066268399568
+      rose_153: 5939907062177197647
+      rose_154: -5971699094390037979
+      rose_155: 2921989437337153074
+      rose_156: 8338215981451947999
+      rose_157: -682062933170649566
+      rose_158: 5839437651203524357
+      rose_159: -1844867131790940081
+      rose_16: 4485480808620662285
+      rose_160: -6928603422948812217
+      rose_161: 1764616560178673599
+      rose_162: -5543622394315770399
+      rose_163: 836535110463890412
+      rose_164: -9137821120777530399
+      rose_165: 5621202304992512410
+      rose_166: -8323262467012380086
+      rose_167: -9148254055399318166
+      rose_168: -4632725850892636481
+      rose_169: -6974322291726149244
+      rose_17: -3358680315231468225
+      rose_170: 2879540817487445744
+      rose_171: -3746151237051817451
+      rose_172: -4099843635760111232
+      rose_173: -3660769580101575446
+      rose_174: -1815986717979026009
+      rose_175: 160971336431661252
+      rose_176: 3744119511520369535
+      rose_177: 6551950793812536492
+      rose_178: 3026023917722868854
+      rose_179: 4765399941401183733
+      rose_18: 7398454965019085114
+      rose_180: -652348446211830220
+      rose_181: 320428896581117687
+      rose_182: 8218379436302518311
+      rose_183: 5024889450923411677
+      rose_184: -3087989938143716165
+      rose_185: -5968192960991256653
+      rose_186: 8655271232628970763
+      rose_187: 4503088839754454185
+      rose_188: -8743167257983018725
+      rose_189: -9021188603063472370
+      rose_19: -1412100605678164953
+      rose_190: -4684291943656959231
+      rose_191: -8109620957560320031
+      rose_192: -8091061198664112542
+      rose_193: 4804062581983372991
+      rose_194: -9106435295478221800
+      rose_195: 3736744415908595886
+      rose_196: -2655722715090585431
+      rose_197: 625261088277332946
+      rose_198: -5113748920846884807
+      rose_199: 2367065756943065500
+      rose_2: -8910283456319743358
+      rose_20: 3744932709512608703
+      rose_200: -4863047806716696547
+      rose_201: -2549851975123285516
+      rose_202: 3474286680648951686
+      rose_203: -9095865663615307621
+      rose_204: -2785274139114061590
+      rose_205: 1621792385529323580
+      rose_206: -6930581652963843762
+      rose_207: -1022638469579432934
+      rose_208: 7380800557207613710
+      rose_209: -4081050906175080262
+      rose_21: -2446829930346383353
+      rose_210: 1631828356144172416
+      rose_211: -3279724897472843402
+      rose_212: 3749077916426510375
+      rose_213: 3750196475168576506
+      rose_214: -8320740611505903722
+      rose_215: -4471585293639835020
+      rose_216: 4072067079314498881
+      rose_217: -9058321843525793061
+      rose_218: 8790076947878674674
+      rose_219: -8514508193099936752
+      rose_22: -1890012759362207848
+      rose_220: -5153733755879442488
+      rose_221: 7218915050147296501
+      rose_222: 6798264761306175357
+      rose_223: -4015893198946050569
+      rose_224: -4411973614430604562
+      rose_225: 2464346525834596663
+      rose_226: 3775966256512228545
+      rose_227: -7071767626975885270
+      rose_228: -4657283230325870498
+      rose_229: -7629901403971670998
+      rose_23: 7613636188773819407
+      rose_230: 8446503507885596662
+      rose_231: -4995525802937293306
+      rose_232: 6408601982648562899
+      rose_233: 8110836156264509065
+      rose_234: 5771904619231155120
+      rose_235: 8111031375298297277
+      rose_236: -932378710599168355
+      rose_237: -4385435265056410818
+      rose_238: -3622903298105013748
+      rose_239: 8987125023188229344
+      rose_24: -2985083302761325561
+      rose_240: -6104132648430760213
+      rose_241: -5002763950281804578
+      rose_242: 1684393574911696250
+      rose_243: -1867049479509448363
+      rose_244: 4011397153317228100
+      rose_245: 6890237520420625945
+      rose_246: -7774170991774380289
+      rose_247: -6274939094781915164
+      rose_248: -3537547314654429505
+      rose_249: -4706883567686954168
+      rose_25: -4891561549277540405
+      rose_250: -8003104763227540022
+      rose_251: 7212546459376388973
+      rose_252: 1573529411233189503
+      rose_253: -9118881499472590629
+      rose_254: -8949644514317532793
+      rose_255: -7541527291722694005
+      rose_26: 5349474309975740061
+      rose_27: -889903169594204839
+      rose_28: -7811872330669693855
+      rose_29: -3308610841546634379
+      rose_3: 7561890377538261336
+      rose_30: 8344723680332634611
+      rose_31: 1347466248195559488
+      rose_32: -9136055275625944566
+      rose_33: -2098501710245111990
+      rose_34: -6105007362965434688
+      rose_35: -4850433121399270877
+      rose_36: -2912946778642711814
+      rose_37: 1341536994613145141
+      rose_38: -2782098697538683181
+      rose_39: 6936081848768872946
+      rose_4: 1612843133916318358
+      rose_40: -3275379140151066755
+      rose_41: -7063838329851531005
+      rose_42: -8677725811606202996
+      rose_43: -1496109367630248462
+      rose_44: 2432896989736172746
+      rose_45: 2835783821078848735
+      rose_46: 8830082047854451675
+      rose_47: 980430587694461009
+      rose_48: -2030074221837438153
+      rose_49: 8941162437848928930
+      rose_5: 8916594134379957349
+      rose_50: -5733176247107752985
+      rose_51: -7140160585048548015
+      rose_52: 4688864304743295734
+      rose_53: 2738499475660508271
+      rose_54: -6360415753395210667
+      rose_55: -6409737205873711421
+      rose_56: 3637555684862011883
+      rose_57: -4248368479277279142
+      rose_58: -3914836430763259721
+      rose_59: 5867829908407654835
+      rose_6: -4795104788751551999
+      rose_60: -3461170906417383731
+      rose_61: 9143082924086251373
+      rose_62: -5281796754307518648
+      rose_63: -7891588237548903762
+      rose_64: 4090042165832185353
+      rose_65: 8212921508372405054
+      rose_66: 7864307039386538648
+      rose_67: -3742407749983420264
+      rose_68: 9031082953621243577
+      rose_69: -6829082533953257995
+      rose_7: -8944078716993690371
+      rose_70: -2857091563356034370
+      rose_71: -5577060497821858267
+      rose_72: 5310242960338584764
+      rose_73: -2238022820095041055
+      rose_74: -6910738215639802101
+      rose_75: -7764843172597759464
+      rose_76: 6675283749918794529
+      rose_77: -7182729056499218307
+      rose_78: -3546101404596935003
+      rose_79: -5946140874038669740
+      rose_8: -116528397804828099
+      rose_80: 7807854541220331802
+      rose_81: -6303463023072353788
+      rose_82: 4233202551986854572
+      rose_83: -124855424607923938
+      rose_84: 2723664155320814487
+      rose_85: -3608826393199648572
+      rose_86: -3011675996997411827
+      rose_87: -6947851813012544147
+      rose_88: 3976957000962221832
+      rose_89: 2702281495648683856
+      rose_9: 742220389114569933
+      rose_90: 3744537246576125861
+      rose_91: 5855773760287929010
+      rose_92: 4465539411918378829
+      rose_93: -5276707680276776971
+      rose_94: 6584135601764032726
+      rose_95: 5158818650997996848
+      rose_96: 9111163011121699271
+      rose_97: 313791919049957077
+      rose_98: -6772475477120939415
+      rose_99: 3024426595485158266
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

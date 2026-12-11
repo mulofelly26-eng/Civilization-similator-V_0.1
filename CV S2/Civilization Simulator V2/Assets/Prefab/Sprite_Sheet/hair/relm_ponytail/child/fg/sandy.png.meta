@@ -1,0 +1,2483 @@
+fileFormatVersion: 2
+guid: 3f482cf1b2ff7904b8b0ebad3f1a6608
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 375849117227562598
+    second: sandy_0
+  - first:
+      213: 8839935567487674729
+    second: sandy_1
+  - first:
+      213: 5968875054657929927
+    second: sandy_2
+  - first:
+      213: -1381831316383719903
+    second: sandy_3
+  - first:
+      213: 4495967927007057926
+    second: sandy_4
+  - first:
+      213: -7609330149227445567
+    second: sandy_5
+  - first:
+      213: -8379735579371703910
+    second: sandy_6
+  - first:
+      213: -6144185626071497023
+    second: sandy_7
+  - first:
+      213: -6034234772898607258
+    second: sandy_8
+  - first:
+      213: 8792839899734103489
+    second: sandy_9
+  - first:
+      213: -3307023048178714695
+    second: sandy_10
+  - first:
+      213: 659899094121946935
+    second: sandy_11
+  - first:
+      213: 4228698816515059153
+    second: sandy_12
+  - first:
+      213: 1035523241672027628
+    second: sandy_13
+  - first:
+      213: 8069974269813187288
+    second: sandy_14
+  - first:
+      213: 3552018863999451665
+    second: sandy_15
+  - first:
+      213: 1542477583697901162
+    second: sandy_16
+  - first:
+      213: 6732298382918762472
+    second: sandy_17
+  - first:
+      213: -941706298003615974
+    second: sandy_18
+  - first:
+      213: 4614634929557429078
+    second: sandy_19
+  - first:
+      213: 6711847634783311821
+    second: sandy_20
+  - first:
+      213: -5072350676882028727
+    second: sandy_21
+  - first:
+      213: -4340033058535427390
+    second: sandy_22
+  - first:
+      213: -2633144270908280159
+    second: sandy_23
+  - first:
+      213: 5484765270219244682
+    second: sandy_24
+  - first:
+      213: 7566151435306185183
+    second: sandy_25
+  - first:
+      213: 3025569855683090597
+    second: sandy_26
+  - first:
+      213: 4171054061135263910
+    second: sandy_27
+  - first:
+      213: 3798639909223891197
+    second: sandy_28
+  - first:
+      213: -4026948306566124076
+    second: sandy_29
+  - first:
+      213: -4036132064694935189
+    second: sandy_30
+  - first:
+      213: -7327835209784778614
+    second: sandy_31
+  - first:
+      213: 8452943801825642295
+    second: sandy_32
+  - first:
+      213: -1718295021820046294
+    second: sandy_33
+  - first:
+      213: 7684419598380901372
+    second: sandy_34
+  - first:
+      213: 1055654462319714500
+    second: sandy_35
+  - first:
+      213: 2347368717226129014
+    second: sandy_36
+  - first:
+      213: -4515222434407764321
+    second: sandy_37
+  - first:
+      213: 2925634686428800456
+    second: sandy_38
+  - first:
+      213: -1205109840431681677
+    second: sandy_39
+  - first:
+      213: 7732430569624097248
+    second: sandy_40
+  - first:
+      213: 8884398074290242382
+    second: sandy_41
+  - first:
+      213: 5043808292823725494
+    second: sandy_42
+  - first:
+      213: -6042418472709542265
+    second: sandy_43
+  - first:
+      213: -7023204461707952151
+    second: sandy_44
+  - first:
+      213: 8993490650735580402
+    second: sandy_45
+  - first:
+      213: 5811593200403694328
+    second: sandy_46
+  - first:
+      213: 8869115954891611835
+    second: sandy_47
+  - first:
+      213: -2062532904036789640
+    second: sandy_48
+  - first:
+      213: -4152556160005501116
+    second: sandy_49
+  - first:
+      213: 3357952869598208700
+    second: sandy_50
+  - first:
+      213: -2271444368269440696
+    second: sandy_51
+  - first:
+      213: -8189983214901990386
+    second: sandy_52
+  - first:
+      213: -3934185293078928506
+    second: sandy_53
+  - first:
+      213: -7006915080600327085
+    second: sandy_54
+  - first:
+      213: -5373119363094207770
+    second: sandy_55
+  - first:
+      213: -7787562620586156454
+    second: sandy_56
+  - first:
+      213: -2007791235890912567
+    second: sandy_57
+  - first:
+      213: 1589154974335617965
+    second: sandy_58
+  - first:
+      213: -8110275609297806841
+    second: sandy_59
+  - first:
+      213: 9061794383279816300
+    second: sandy_60
+  - first:
+      213: -723439726747592404
+    second: sandy_61
+  - first:
+      213: 6518597873207237047
+    second: sandy_62
+  - first:
+      213: 572607445240607571
+    second: sandy_63
+  - first:
+      213: 2336695815041506071
+    second: sandy_64
+  - first:
+      213: -4709387542188566596
+    second: sandy_65
+  - first:
+      213: 6241284270210947752
+    second: sandy_66
+  - first:
+      213: -7199391272748220310
+    second: sandy_67
+  - first:
+      213: 6077418206537309910
+    second: sandy_68
+  - first:
+      213: -8947984881386694681
+    second: sandy_69
+  - first:
+      213: -5229450051887543574
+    second: sandy_70
+  - first:
+      213: -5117015487300856045
+    second: sandy_71
+  - first:
+      213: -839919773380573346
+    second: sandy_72
+  - first:
+      213: 8945324746117995245
+    second: sandy_73
+  - first:
+      213: -3945607711611390845
+    second: sandy_74
+  - first:
+      213: -1985556859262169200
+    second: sandy_75
+  - first:
+      213: -2915997420588580599
+    second: sandy_76
+  - first:
+      213: -4524510247845389383
+    second: sandy_77
+  - first:
+      213: 8502536716947737592
+    second: sandy_78
+  - first:
+      213: 8166853406891224960
+    second: sandy_79
+  - first:
+      213: -1530303809372479030
+    second: sandy_80
+  - first:
+      213: 3823428022745129400
+    second: sandy_81
+  - first:
+      213: -4301397032116612659
+    second: sandy_82
+  - first:
+      213: 1884002850450318314
+    second: sandy_83
+  - first:
+      213: 8147915464392316513
+    second: sandy_84
+  - first:
+      213: 8342765618823680030
+    second: sandy_85
+  - first:
+      213: -7297407200245192749
+    second: sandy_86
+  - first:
+      213: 888379644523449882
+    second: sandy_87
+  - first:
+      213: 5627450354190726006
+    second: sandy_88
+  - first:
+      213: -4006796781807868160
+    second: sandy_89
+  - first:
+      213: 3532993732637385946
+    second: sandy_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sandy_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6663e71e7c8473500800000000000000
+      internalID: 375849117227562598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2895
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969a1790092cdaa70800000000000000
+      internalID: 8839935567487674729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_2
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2839ddc34b5d250800000000000000
+      internalID: 5968875054657929927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e107f2dbfb2dce0800000000000000
+      internalID: -1381831316383719903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_4
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6081eca4203e46e30800000000000000
+      internalID: 4495967927007057926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2c0a49b8a366690800000000000000
+      internalID: -7609330149227445567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_6
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2894
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91f8d763e235bb80800000000000000
+      internalID: -8379735579371703910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_7
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c682f3f9b77bbaa0800000000000000
+      internalID: -6144185626071497023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2639
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f811ed177124ca0800000000000000
+      internalID: -6034234772898607258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_9
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c558866d41760a70800000000000000
+      internalID: 8792839899734103489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_10
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7374d1f081b12d0800000000000000
+      internalID: -3307023048178714695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_11
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f9db4dabe682900800000000000000
+      internalID: 659899094121946935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_12
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddae744b2b5faa30800000000000000
+      internalID: 4228698816515059153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_13
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceda580e6eaee5e00800000000000000
+      internalID: 1035523241672027628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_14
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2638
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2e1c287de4eff60800000000000000
+      internalID: 8069974269813187288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_15
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1128c20665e4b4130800000000000000
+      internalID: 3552018863999451665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_16
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66f052a03bf76510800000000000000
+      internalID: 1542477583697901162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_17
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef3fc3c5bded6d50800000000000000
+      internalID: 6732298382918762472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_18
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2381
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f0fb08c136ee2f0800000000000000
+      internalID: -941706298003615974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_19
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b5160e40a7a0040800000000000000
+      internalID: 4614634929557429078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_20
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc71ec9ecd5452d50800000000000000
+      internalID: 6711847634783311821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_21
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9470c301fe36b99b0800000000000000
+      internalID: -5072350676882028727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_22
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2381
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c23b808dea15c3c0800000000000000
+      internalID: -4340033058535427390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_23
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 2382
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a238229c31357bd0800000000000000
+      internalID: -2633144270908280159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_24
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 2126
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8441d724fccd1c40800000000000000
+      internalID: 5484765270219244682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_25
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2125
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1bc3aa4ae500960800000000000000
+      internalID: 7566151435306185183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_26
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2125
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8de1be0cbfcf920800000000000000
+      internalID: 3025569855683090597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_27
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2126
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8fae4c19f82e930800000000000000
+      internalID: 4171054061135263910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_28
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 2126
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df089e21fda77b430800000000000000
+      internalID: 3798639909223891197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_29
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 2126
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dde342d9d76d18c0800000000000000
+      internalID: -4026948306566124076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_30
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b616b418547ccf7c0800000000000000
+      internalID: -4036132064694935189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_31
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80ad2483bc4e4a90800000000000000
+      internalID: -7327835209784778614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_32
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73748262a93ee4570800000000000000
+      internalID: 8452943801825642295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_33
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24181518c36728e0800000000000000
+      internalID: -1718295021820046294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf32b8239ea84aa60800000000000000
+      internalID: 7684419598380901372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_35
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c06f10f32076ae00800000000000000
+      internalID: 1055654462319714500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_36
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676b0235967839020800000000000000
+      internalID: 2347368717226129014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_37
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e204b5e15b651c0800000000000000
+      internalID: -4515222434407764321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_38
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c566232f31f99820800000000000000
+      internalID: 2925634686428800456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_39
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fedbd2cf6964fe0800000000000000
+      internalID: -1205109840431681677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_40
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1d0d882ac1f4b60800000000000000
+      internalID: 7732430569624097248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_41
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e430c3d1af8bb4b70800000000000000
+      internalID: 8884398074290242382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_42
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1870
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b57de84be43ff540800000000000000
+      internalID: 5043808292823725494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_43
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ea3e5c964052ca0800000000000000
+      internalID: -6042418472709542265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_44
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef75faa0c0988e90800000000000000
+      internalID: -7023204461707952151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_45
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f414e7e81c4fcc70800000000000000
+      internalID: 8993490650735580402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_46
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f24321893de6a050800000000000000
+      internalID: 5811593200403694328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_47
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe501b68fd651b70800000000000000
+      internalID: 8869115954891611835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_48
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1550
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872155560496063e0800000000000000
+      internalID: -2062532904036789640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_49
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1486
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f03057c282f56c0800000000000000
+      internalID: -4152556160005501116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_50
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1487
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2a7ecf758d99e20800000000000000
+      internalID: 3357952869598208700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_51
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1486
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8490d36b1653a70e0800000000000000
+      internalID: -2271444368269440696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_52
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1486
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cea5f88a5575e80800000000000000
+      internalID: -8189983214901990386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_53
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1230
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683e675f157f669c0800000000000000
+      internalID: -3934185293078928506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_54
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1227
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c6d71cbdf62ce90800000000000000
+      internalID: -7006915080600327085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_55
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1231
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e22ff24868de65b0800000000000000
+      internalID: -5373119363094207770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_56
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1240
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e1add8e050de390800000000000000
+      internalID: -7787562620586156454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_57
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1236
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c264993284e224e0800000000000000
+      internalID: -2007791235890912567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_58
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 964
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabc15a8700dd0610800000000000000
+      internalID: 1589154974335617965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_59
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 965
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a1a4dad43827f80800000000000000
+      internalID: -8110275609297806841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_60
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ef50beaf5f1cd70800000000000000
+      internalID: 9061794383279816300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_61
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29ddc6c663d5f5f0800000000000000
+      internalID: -723439726747592404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_62
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9522a8a36b67a50800000000000000
+      internalID: 6518597873207237047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_63
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 974
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3537f49007f42f700800000000000000
+      internalID: 572607445240607571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_64
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bd0b3a67c9d6020800000000000000
+      internalID: 2336695815041506071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_65
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb753365bf4e4aeb0800000000000000
+      internalID: -4709387542188566596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_66
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa182cd9fe7d9650800000000000000
+      internalID: 6241284270210947752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_67
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a608bcc08cf961c90800000000000000
+      internalID: -7199391272748220310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_68
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ded528c8a3575450800000000000000
+      internalID: 6077418206537309910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_69
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e75169a82f52d380800000000000000
+      internalID: -8947984881386694681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_70
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea489672e24d67b0800000000000000
+      internalID: -5229450051887543574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_71
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 718
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31792418685bcf8b0800000000000000
+      internalID: -5117015487300856045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_72
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5703db8a610854f0800000000000000
+      internalID: -839919773380573346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_73
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deadfd4567d242c70800000000000000
+      internalID: 8945324746117995245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_74
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3847c56e0b26e39c0800000000000000
+      internalID: -3945607711611390845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_75
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f86527e82e174e0800000000000000
+      internalID: -1985556859262169200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_76
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901ccdbabcb4887d0800000000000000
+      internalID: -2915997420588580599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_77
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb9f86c6e5b531c0800000000000000
+      internalID: -4524510247845389383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_78
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbc26f78141ff570800000000000000
+      internalID: 8502536716947737592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_79
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fa07a57ed765170800000000000000
+      internalID: 8166853406891224960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_80
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac12de31bc443cae0800000000000000
+      internalID: -1530303809372479030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_81
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b16fff778b8f0530800000000000000
+      internalID: 3823428022745129400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_82
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc115c6603e5e44c0800000000000000
+      internalID: -4301397032116612659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_83
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae32ae05c92552a10800000000000000
+      internalID: 1884002850450318314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_84
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 462
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166140302f5331170800000000000000
+      internalID: 8147915464392316513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_85
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10d352e02577c370800000000000000
+      internalID: 8342765618823680030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_86
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7e10090d66aba90800000000000000
+      internalID: -7297407200245192749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_87
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e02817498245c00800000000000000
+      internalID: 888379644523449882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_88
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6733fa81848b81e40800000000000000
+      internalID: 5627450354190726006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_89
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007e92d4e8ff468c0800000000000000
+      internalID: -4006796781807868160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sandy_90
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 206
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4688bc417b70130800000000000000
+      internalID: 3532993732637385946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sandy_0: 375849117227562598
+      sandy_1: 8839935567487674729
+      sandy_10: -3307023048178714695
+      sandy_11: 659899094121946935
+      sandy_12: 4228698816515059153
+      sandy_13: 1035523241672027628
+      sandy_14: 8069974269813187288
+      sandy_15: 3552018863999451665
+      sandy_16: 1542477583697901162
+      sandy_17: 6732298382918762472
+      sandy_18: -941706298003615974
+      sandy_19: 4614634929557429078
+      sandy_2: 5968875054657929927
+      sandy_20: 6711847634783311821
+      sandy_21: -5072350676882028727
+      sandy_22: -4340033058535427390
+      sandy_23: -2633144270908280159
+      sandy_24: 5484765270219244682
+      sandy_25: 7566151435306185183
+      sandy_26: 3025569855683090597
+      sandy_27: 4171054061135263910
+      sandy_28: 3798639909223891197
+      sandy_29: -4026948306566124076
+      sandy_3: -1381831316383719903
+      sandy_30: -4036132064694935189
+      sandy_31: -7327835209784778614
+      sandy_32: 8452943801825642295
+      sandy_33: -1718295021820046294
+      sandy_34: 7684419598380901372
+      sandy_35: 1055654462319714500
+      sandy_36: 2347368717226129014
+      sandy_37: -4515222434407764321
+      sandy_38: 2925634686428800456
+      sandy_39: -1205109840431681677
+      sandy_4: 4495967927007057926
+      sandy_40: 7732430569624097248
+      sandy_41: 8884398074290242382
+      sandy_42: 5043808292823725494
+      sandy_43: -6042418472709542265
+      sandy_44: -7023204461707952151
+      sandy_45: 8993490650735580402
+      sandy_46: 5811593200403694328
+      sandy_47: 8869115954891611835
+      sandy_48: -2062532904036789640
+      sandy_49: -4152556160005501116
+      sandy_5: -7609330149227445567
+      sandy_50: 3357952869598208700
+      sandy_51: -2271444368269440696
+      sandy_52: -8189983214901990386
+      sandy_53: -3934185293078928506
+      sandy_54: -7006915080600327085
+      sandy_55: -5373119363094207770
+      sandy_56: -7787562620586156454
+      sandy_57: -2007791235890912567
+      sandy_58: 1589154974335617965
+      sandy_59: -8110275609297806841
+      sandy_6: -8379735579371703910
+      sandy_60: 9061794383279816300
+      sandy_61: -723439726747592404
+      sandy_62: 6518597873207237047
+      sandy_63: 572607445240607571
+      sandy_64: 2336695815041506071
+      sandy_65: -4709387542188566596
+      sandy_66: 6241284270210947752
+      sandy_67: -7199391272748220310
+      sandy_68: 6077418206537309910
+      sandy_69: -8947984881386694681
+      sandy_7: -6144185626071497023
+      sandy_70: -5229450051887543574
+      sandy_71: -5117015487300856045
+      sandy_72: -839919773380573346
+      sandy_73: 8945324746117995245
+      sandy_74: -3945607711611390845
+      sandy_75: -1985556859262169200
+      sandy_76: -2915997420588580599
+      sandy_77: -4524510247845389383
+      sandy_78: 8502536716947737592
+      sandy_79: 8166853406891224960
+      sandy_8: -6034234772898607258
+      sandy_80: -1530303809372479030
+      sandy_81: 3823428022745129400
+      sandy_82: -4301397032116612659
+      sandy_83: 1884002850450318314
+      sandy_84: 8147915464392316513
+      sandy_85: 8342765618823680030
+      sandy_86: -7297407200245192749
+      sandy_87: 888379644523449882
+      sandy_88: 5627450354190726006
+      sandy_89: -4006796781807868160
+      sandy_9: 8792839899734103489
+      sandy_90: 3532993732637385946
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

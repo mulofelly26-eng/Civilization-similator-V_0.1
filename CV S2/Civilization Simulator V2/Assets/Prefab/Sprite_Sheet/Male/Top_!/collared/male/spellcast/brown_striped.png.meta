@@ -1,0 +1,1391 @@
+fileFormatVersion: 2
+guid: 7d353114fd53e3a418f112a2818b59bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 320788239992071575
+    second: brown_striped_0
+  - first:
+      213: -7328943475433986918
+    second: brown_striped_1
+  - first:
+      213: 1705523539764951688
+    second: brown_striped_2
+  - first:
+      213: -6394003713427145821
+    second: brown_striped_3
+  - first:
+      213: 616857004485592704
+    second: brown_striped_4
+  - first:
+      213: 2869172289397644107
+    second: brown_striped_5
+  - first:
+      213: 3630998319304672815
+    second: brown_striped_6
+  - first:
+      213: 3198133888510434240
+    second: brown_striped_7
+  - first:
+      213: 6027514726465388253
+    second: brown_striped_8
+  - first:
+      213: 4203204802802437441
+    second: brown_striped_9
+  - first:
+      213: -9179792747018702036
+    second: brown_striped_10
+  - first:
+      213: 8766283114476251440
+    second: brown_striped_11
+  - first:
+      213: -4105557963019639831
+    second: brown_striped_12
+  - first:
+      213: -2807642537446275448
+    second: brown_striped_13
+  - first:
+      213: -1651965792169028653
+    second: brown_striped_14
+  - first:
+      213: -4492429716819829310
+    second: brown_striped_15
+  - first:
+      213: -5725497542507013120
+    second: brown_striped_16
+  - first:
+      213: 6515723491933609974
+    second: brown_striped_17
+  - first:
+      213: 7948668939481212871
+    second: brown_striped_18
+  - first:
+      213: 271432823402742573
+    second: brown_striped_19
+  - first:
+      213: 8474921180710678886
+    second: brown_striped_20
+  - first:
+      213: 5024057181388335198
+    second: brown_striped_21
+  - first:
+      213: -5010639830283803473
+    second: brown_striped_22
+  - first:
+      213: -5820665910045450669
+    second: brown_striped_23
+  - first:
+      213: -2449027441107832802
+    second: brown_striped_24
+  - first:
+      213: 989245431868544677
+    second: brown_striped_25
+  - first:
+      213: -1637396497808884959
+    second: brown_striped_26
+  - first:
+      213: -1849124074845589351
+    second: brown_striped_27
+  - first:
+      213: -3956280870620327957
+    second: brown_striped_28
+  - first:
+      213: 8324818824904763361
+    second: brown_striped_29
+  - first:
+      213: 6931299256522828874
+    second: brown_striped_30
+  - first:
+      213: 1200391895254207448
+    second: brown_striped_31
+  - first:
+      213: 4991734634011735122
+    second: brown_striped_32
+  - first:
+      213: 6427742835810186465
+    second: brown_striped_33
+  - first:
+      213: 1502661850005162896
+    second: brown_striped_34
+  - first:
+      213: 7030816854033084325
+    second: brown_striped_35
+  - first:
+      213: 6602646173138313707
+    second: brown_striped_36
+  - first:
+      213: -6703951904103642084
+    second: brown_striped_37
+  - first:
+      213: -8602156479160891728
+    second: brown_striped_38
+  - first:
+      213: -8706199932137721667
+    second: brown_striped_39
+  - first:
+      213: -6547863956821992872
+    second: brown_striped_40
+  - first:
+      213: 2396224313998270234
+    second: brown_striped_41
+  - first:
+      213: -8721959819727680143
+    second: brown_striped_42
+  - first:
+      213: 5205950962508942368
+    second: brown_striped_43
+  - first:
+      213: 7546365527118014893
+    second: brown_striped_44
+  - first:
+      213: -4014998022680561484
+    second: brown_striped_45
+  - first:
+      213: -1149263864635874836
+    second: brown_striped_46
+  - first:
+      213: -8084984531536267972
+    second: brown_striped_47
+  - first:
+      213: -7235810979178444130
+    second: brown_striped_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: brown_striped_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 201
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795a9d4643ba37400800000000000000
+      internalID: 320788239992071575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 201
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9427df4dbc5a4a90800000000000000
+      internalID: -7328943475433986918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 201
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ab1c78f9c3ba710800000000000000
+      internalID: 1705523539764951688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_3
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 201
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab75a0ef7fe347a0800000000000000
+      internalID: -6394003713427145821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 201
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08643956d248f8800800000000000000
+      internalID: 616857004485592704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 201
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bd0f4eef851d720800000000000000
+      internalID: 2869172289397644107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_6
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 201
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26023acbb5e36230800000000000000
+      internalID: 3630998319304672815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_7
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 139
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb9dc0c3dd026c20800000000000000
+      internalID: 3198133888510434240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_8
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 138
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddeb76565b806a350800000000000000
+      internalID: 6027514726465388253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 139
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d4145af78c45a30800000000000000
+      internalID: 4203204802802437441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_10
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 138
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c233e3a1223da9080800000000000000
+      internalID: -9179792747018702036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_11
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 139
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039acdefb0818a970800000000000000
+      internalID: 8766283114476251440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_12
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 138
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e32079e8c02607c0800000000000000
+      internalID: -4105557963019639831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_13
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 139
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8860d3bdcff3909d0800000000000000
+      internalID: -2807642537446275448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_14
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 138
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d31ba05dd90319e0800000000000000
+      internalID: -1651965792169028653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_15
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 139
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd9b8679fea7a1c0800000000000000
+      internalID: -4492429716819829310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_16
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 138
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c5f70f152fa80b0800000000000000
+      internalID: -5725497542507013120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_17
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 139
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffde5f7eff7c6a50800000000000000
+      internalID: 6515723491933609974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_18
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 138
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c765fe59485f4e60800000000000000
+      internalID: 7948668939481212871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_19
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 139
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d234d4bf6b254c300800000000000000
+      internalID: 271432823402742573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_20
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 138
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661b1bb69e7fc9570800000000000000
+      internalID: 8474921180710678886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_21
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 74
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58e6eb436909b540800000000000000
+      internalID: 5024057181388335198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_22
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 74
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4a2823f91a67ab0800000000000000
+      internalID: -5010639830283803473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_23
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 74
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ed38ba137d83fa0800000000000000
+      internalID: -5820665910045450669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 74
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10759f848e430ed0800000000000000
+      internalID: -2449027441107832802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_25
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 74
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6d332aa718abd00800000000000000
+      internalID: 989245431868544677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_26
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 74
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bf1af7f8cc649e0800000000000000
+      internalID: -1637396497808884959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_27
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 74
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990b43573779656e0800000000000000
+      internalID: -1849124074845589351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_28
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 74
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef800b62877819c0800000000000000
+      internalID: -3956280870620327957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_29
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 74
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7eeed4d92b78370800000000000000
+      internalID: 8324818824904763361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_30
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 74
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ce8f043fbe03060800000000000000
+      internalID: 6931299256522828874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_31
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 74
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db82eb9116a8a010800000000000000
+      internalID: 1200391895254207448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_32
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 74
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254b849c334364540800000000000000
+      internalID: 4991734634011735122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_33
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 74
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e43704bd0ee33950800000000000000
+      internalID: 6427742835810186465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_34
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 74
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bc61bbdf68ad410800000000000000
+      internalID: 1502661850005162896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_35
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 10
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afa8798daa729160800000000000000
+      internalID: 7030816854033084325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_36
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 11
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1608f46bf41ab50800000000000000
+      internalID: 6602646173138313707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_37
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 10
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c49942347c6f2a0800000000000000
+      internalID: -6703951904103642084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_38
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 11
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b64a4522400f9880800000000000000
+      internalID: -8602156479160891728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_39
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 10
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0b6650a4d5d2780800000000000000
+      internalID: -8706199932137721667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_40
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 11
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a9a006c605125a0800000000000000
+      internalID: -6547863956821992872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_41
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 10
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f550e5159114120800000000000000
+      internalID: 2396224313998270234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_42
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 11
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dc6ef31cf55f680800000000000000
+      internalID: -8721959819727680143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_43
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 10
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cc27e61d04f3840800000000000000
+      internalID: 5205950962508942368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_44
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 11
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da96f1de6731ab860800000000000000
+      internalID: 7546365527118014893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_45
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 10
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8ba3c129cd748c0800000000000000
+      internalID: -4014998022680561484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_46
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 11
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1af2baa9efc00f0800000000000000
+      internalID: -1149263864635874836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_47
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 10
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35b047976d5ccf80800000000000000
+      internalID: -8084984531536267972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brown_striped_48
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 11
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a823c504c359b90800000000000000
+      internalID: -7235810979178444130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      brown_striped_0: 320788239992071575
+      brown_striped_1: -7328943475433986918
+      brown_striped_10: -9179792747018702036
+      brown_striped_11: 8766283114476251440
+      brown_striped_12: -4105557963019639831
+      brown_striped_13: -2807642537446275448
+      brown_striped_14: -1651965792169028653
+      brown_striped_15: -4492429716819829310
+      brown_striped_16: -5725497542507013120
+      brown_striped_17: 6515723491933609974
+      brown_striped_18: 7948668939481212871
+      brown_striped_19: 271432823402742573
+      brown_striped_2: 1705523539764951688
+      brown_striped_20: 8474921180710678886
+      brown_striped_21: 5024057181388335198
+      brown_striped_22: -5010639830283803473
+      brown_striped_23: -5820665910045450669
+      brown_striped_24: -2449027441107832802
+      brown_striped_25: 989245431868544677
+      brown_striped_26: -1637396497808884959
+      brown_striped_27: -1849124074845589351
+      brown_striped_28: -3956280870620327957
+      brown_striped_29: 8324818824904763361
+      brown_striped_3: -6394003713427145821
+      brown_striped_30: 6931299256522828874
+      brown_striped_31: 1200391895254207448
+      brown_striped_32: 4991734634011735122
+      brown_striped_33: 6427742835810186465
+      brown_striped_34: 1502661850005162896
+      brown_striped_35: 7030816854033084325
+      brown_striped_36: 6602646173138313707
+      brown_striped_37: -6703951904103642084
+      brown_striped_38: -8602156479160891728
+      brown_striped_39: -8706199932137721667
+      brown_striped_4: 616857004485592704
+      brown_striped_40: -6547863956821992872
+      brown_striped_41: 2396224313998270234
+      brown_striped_42: -8721959819727680143
+      brown_striped_43: 5205950962508942368
+      brown_striped_44: 7546365527118014893
+      brown_striped_45: -4014998022680561484
+      brown_striped_46: -1149263864635874836
+      brown_striped_47: -8084984531536267972
+      brown_striped_48: -7235810979178444130
+      brown_striped_5: 2869172289397644107
+      brown_striped_6: 3630998319304672815
+      brown_striped_7: 3198133888510434240
+      brown_striped_8: 6027514726465388253
+      brown_striped_9: 4203204802802437441
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,6773 @@
+fileFormatVersion: 2
+guid: ec87066eeaae3f44eab17406d806daab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6773144559215782111
+    second: raven_0
+  - first:
+      213: -2999681771627130890
+    second: raven_1
+  - first:
+      213: -4995045385278724904
+    second: raven_2
+  - first:
+      213: -2640651528780521003
+    second: raven_3
+  - first:
+      213: 1431976362780109117
+    second: raven_4
+  - first:
+      213: -4154799959196514261
+    second: raven_5
+  - first:
+      213: -1191001507216762532
+    second: raven_6
+  - first:
+      213: 7980127886578503334
+    second: raven_7
+  - first:
+      213: 7027762559949008136
+    second: raven_8
+  - first:
+      213: -7266453119786900203
+    second: raven_9
+  - first:
+      213: 6548490669746509646
+    second: raven_10
+  - first:
+      213: -8747911656042036720
+    second: raven_11
+  - first:
+      213: 7626505404833647979
+    second: raven_12
+  - first:
+      213: -6531350522211234523
+    second: raven_13
+  - first:
+      213: 2513081007375207154
+    second: raven_14
+  - first:
+      213: -1826083316396214893
+    second: raven_15
+  - first:
+      213: 2287570511912441500
+    second: raven_16
+  - first:
+      213: 541211147797728287
+    second: raven_17
+  - first:
+      213: -2626848085024052632
+    second: raven_18
+  - first:
+      213: 3663857479950995104
+    second: raven_19
+  - first:
+      213: -2374022177275920844
+    second: raven_20
+  - first:
+      213: 3744181259198310672
+    second: raven_21
+  - first:
+      213: -7861040837018729677
+    second: raven_22
+  - first:
+      213: 3932318013174419474
+    second: raven_23
+  - first:
+      213: 5892998644524509376
+    second: raven_24
+  - first:
+      213: 8932280694454063622
+    second: raven_25
+  - first:
+      213: -5724101538990440822
+    second: raven_26
+  - first:
+      213: 5220948111865960101
+    second: raven_27
+  - first:
+      213: 257595449886483262
+    second: raven_28
+  - first:
+      213: -6373159006494754899
+    second: raven_29
+  - first:
+      213: 5718400469510317543
+    second: raven_30
+  - first:
+      213: 8312713547992548989
+    second: raven_31
+  - first:
+      213: -2444508501918405527
+    second: raven_32
+  - first:
+      213: 7014325350929757725
+    second: raven_33
+  - first:
+      213: 2929966644086493233
+    second: raven_34
+  - first:
+      213: -7111827392053868391
+    second: raven_35
+  - first:
+      213: 2288815216336524106
+    second: raven_36
+  - first:
+      213: 1703772058282023289
+    second: raven_37
+  - first:
+      213: -434531613549453794
+    second: raven_38
+  - first:
+      213: -433485168313321565
+    second: raven_39
+  - first:
+      213: 2059249015967837978
+    second: raven_40
+  - first:
+      213: -5618980542025779233
+    second: raven_41
+  - first:
+      213: -5533449077612313409
+    second: raven_42
+  - first:
+      213: -8112489257992411781
+    second: raven_43
+  - first:
+      213: 6225982751911369826
+    second: raven_44
+  - first:
+      213: 193035268951727512
+    second: raven_45
+  - first:
+      213: -759088800909545973
+    second: raven_46
+  - first:
+      213: -8028258010718126670
+    second: raven_47
+  - first:
+      213: 3511498278193600055
+    second: raven_48
+  - first:
+      213: 1716679697858424736
+    second: raven_49
+  - first:
+      213: -5364718384874294593
+    second: raven_50
+  - first:
+      213: 7767734668468047475
+    second: raven_51
+  - first:
+      213: -8161216891764759067
+    second: raven_52
+  - first:
+      213: 6784344530193340408
+    second: raven_53
+  - first:
+      213: 3258255519685906644
+    second: raven_54
+  - first:
+      213: -4596688886758994633
+    second: raven_55
+  - first:
+      213: -3214193770125527863
+    second: raven_56
+  - first:
+      213: 552036975928915437
+    second: raven_57
+  - first:
+      213: -4115503901354971927
+    second: raven_58
+  - first:
+      213: -7914384391958944410
+    second: raven_59
+  - first:
+      213: 7381709848088140706
+    second: raven_60
+  - first:
+      213: 4529093294589713750
+    second: raven_61
+  - first:
+      213: 2149232994506411558
+    second: raven_62
+  - first:
+      213: 6221218312717796055
+    second: raven_63
+  - first:
+      213: 2023794243681981357
+    second: raven_64
+  - first:
+      213: 1440132862491777078
+    second: raven_65
+  - first:
+      213: 688094995291242320
+    second: raven_66
+  - first:
+      213: -9161190354591727798
+    second: raven_67
+  - first:
+      213: 7028087716175018484
+    second: raven_68
+  - first:
+      213: -8867345808187623468
+    second: raven_69
+  - first:
+      213: -1728658749451759391
+    second: raven_70
+  - first:
+      213: -3160830292477732418
+    second: raven_71
+  - first:
+      213: -4105754458266169328
+    second: raven_72
+  - first:
+      213: 2770169563043197629
+    second: raven_73
+  - first:
+      213: -7243619193867656813
+    second: raven_74
+  - first:
+      213: -8384064217769921130
+    second: raven_75
+  - first:
+      213: 844709723611708430
+    second: raven_76
+  - first:
+      213: 1951823267934979254
+    second: raven_77
+  - first:
+      213: 2131116219925832622
+    second: raven_78
+  - first:
+      213: 858627284817359907
+    second: raven_79
+  - first:
+      213: -6765167311375131158
+    second: raven_80
+  - first:
+      213: 2071627553268142103
+    second: raven_81
+  - first:
+      213: 1903229551708296392
+    second: raven_82
+  - first:
+      213: -6285473910382173592
+    second: raven_83
+  - first:
+      213: 7384935827557460090
+    second: raven_84
+  - first:
+      213: 1428486052661367147
+    second: raven_85
+  - first:
+      213: -6087530141045037407
+    second: raven_86
+  - first:
+      213: -3776478859930518179
+    second: raven_87
+  - first:
+      213: -8759655940825738037
+    second: raven_88
+  - first:
+      213: 777034622607774343
+    second: raven_89
+  - first:
+      213: 7611851134861933598
+    second: raven_90
+  - first:
+      213: -4076758162922916326
+    second: raven_91
+  - first:
+      213: -6326009907588464649
+    second: raven_92
+  - first:
+      213: 2608280496584203169
+    second: raven_93
+  - first:
+      213: -9006493615567543981
+    second: raven_94
+  - first:
+      213: -2200583030420547373
+    second: raven_95
+  - first:
+      213: 5968450766906778392
+    second: raven_96
+  - first:
+      213: 304830087190875814
+    second: raven_97
+  - first:
+      213: 5168965962904738677
+    second: raven_98
+  - first:
+      213: 3989810553104632583
+    second: raven_99
+  - first:
+      213: 2599814149665657900
+    second: raven_100
+  - first:
+      213: 5040322222806646749
+    second: raven_101
+  - first:
+      213: -3052830400154870390
+    second: raven_102
+  - first:
+      213: -1983993054114794972
+    second: raven_103
+  - first:
+      213: 9149965295945009301
+    second: raven_104
+  - first:
+      213: -7662535652881838502
+    second: raven_105
+  - first:
+      213: 8182565194717684871
+    second: raven_106
+  - first:
+      213: -1535353879474915061
+    second: raven_107
+  - first:
+      213: 304539570314904399
+    second: raven_108
+  - first:
+      213: -8237434520199227280
+    second: raven_109
+  - first:
+      213: 8529532153439526610
+    second: raven_110
+  - first:
+      213: 8406400667955859381
+    second: raven_111
+  - first:
+      213: 3391611074241456764
+    second: raven_112
+  - first:
+      213: -2496169696194822508
+    second: raven_113
+  - first:
+      213: 1897025842243444515
+    second: raven_114
+  - first:
+      213: -3430911412612871330
+    second: raven_115
+  - first:
+      213: -1361845688409372663
+    second: raven_116
+  - first:
+      213: 481763592360789726
+    second: raven_117
+  - first:
+      213: -2041012450239726239
+    second: raven_118
+  - first:
+      213: 5749176456232757103
+    second: raven_119
+  - first:
+      213: 631555028940261055
+    second: raven_120
+  - first:
+      213: 8299193011805637052
+    second: raven_121
+  - first:
+      213: 1084950336383360060
+    second: raven_122
+  - first:
+      213: -1753711000682581556
+    second: raven_123
+  - first:
+      213: -5945987967124251961
+    second: raven_124
+  - first:
+      213: 2862424797380530513
+    second: raven_125
+  - first:
+      213: 4244786927642938260
+    second: raven_126
+  - first:
+      213: -1031659813200035968
+    second: raven_127
+  - first:
+      213: 2035137011122305000
+    second: raven_128
+  - first:
+      213: -7695085181608093845
+    second: raven_129
+  - first:
+      213: -366380006925377404
+    second: raven_130
+  - first:
+      213: 2736026916867253664
+    second: raven_131
+  - first:
+      213: 6252803820608317956
+    second: raven_132
+  - first:
+      213: -4241177306607733920
+    second: raven_133
+  - first:
+      213: 4244775283333700968
+    second: raven_134
+  - first:
+      213: -946182939410717207
+    second: raven_135
+  - first:
+      213: -8800660169245941990
+    second: raven_136
+  - first:
+      213: -2828861814447132578
+    second: raven_137
+  - first:
+      213: -8925484323906349380
+    second: raven_138
+  - first:
+      213: 2090311532313233723
+    second: raven_139
+  - first:
+      213: -6948460865553931764
+    second: raven_140
+  - first:
+      213: 2822816151270240986
+    second: raven_141
+  - first:
+      213: 1462142381086498871
+    second: raven_142
+  - first:
+      213: -3352946933160471880
+    second: raven_143
+  - first:
+      213: 8179497344791155316
+    second: raven_144
+  - first:
+      213: -229756425746649172
+    second: raven_145
+  - first:
+      213: 7258116595902123838
+    second: raven_146
+  - first:
+      213: 4293807967379802072
+    second: raven_147
+  - first:
+      213: -4748548531241004188
+    second: raven_148
+  - first:
+      213: -8586363703065358331
+    second: raven_149
+  - first:
+      213: -2515809603342686861
+    second: raven_150
+  - first:
+      213: -7595432921417191214
+    second: raven_151
+  - first:
+      213: -444246034761636124
+    second: raven_152
+  - first:
+      213: -8992857820784295190
+    second: raven_153
+  - first:
+      213: -1963049289502288740
+    second: raven_154
+  - first:
+      213: -707033842870610618
+    second: raven_155
+  - first:
+      213: -5161429733342842526
+    second: raven_156
+  - first:
+      213: -4378572178372620183
+    second: raven_157
+  - first:
+      213: -2251833664105189829
+    second: raven_158
+  - first:
+      213: 7583649763189990524
+    second: raven_159
+  - first:
+      213: 8266290214688781892
+    second: raven_160
+  - first:
+      213: -4626742506571747733
+    second: raven_161
+  - first:
+      213: -7198483311421845383
+    second: raven_162
+  - first:
+      213: -5494658835912454889
+    second: raven_163
+  - first:
+      213: -5277008183283198020
+    second: raven_164
+  - first:
+      213: 7010184678441414251
+    second: raven_165
+  - first:
+      213: 2213909970497964343
+    second: raven_166
+  - first:
+      213: 372942029091739140
+    second: raven_167
+  - first:
+      213: 4609689711786684794
+    second: raven_168
+  - first:
+      213: 3754352552354588909
+    second: raven_169
+  - first:
+      213: 5488547448837987532
+    second: raven_170
+  - first:
+      213: 5896377458938493705
+    second: raven_171
+  - first:
+      213: 6621456282705707839
+    second: raven_172
+  - first:
+      213: 4905905891579429282
+    second: raven_173
+  - first:
+      213: -3945050465423094195
+    second: raven_174
+  - first:
+      213: 5232046949333237358
+    second: raven_175
+  - first:
+      213: -8735256635129669115
+    second: raven_176
+  - first:
+      213: 1510208220191353996
+    second: raven_177
+  - first:
+      213: 857347824410360160
+    second: raven_178
+  - first:
+      213: 2356388770461665628
+    second: raven_179
+  - first:
+      213: -1775273256467188494
+    second: raven_180
+  - first:
+      213: 5206824292991567909
+    second: raven_181
+  - first:
+      213: 4066793120910488915
+    second: raven_182
+  - first:
+      213: -1929769696414768349
+    second: raven_183
+  - first:
+      213: -7200044073905040331
+    second: raven_184
+  - first:
+      213: 6680618255892616607
+    second: raven_185
+  - first:
+      213: -6647990105902670586
+    second: raven_186
+  - first:
+      213: 3601191700991978569
+    second: raven_187
+  - first:
+      213: 7680213907956555078
+    second: raven_188
+  - first:
+      213: 4201928926378627449
+    second: raven_189
+  - first:
+      213: 6720351338091585797
+    second: raven_190
+  - first:
+      213: 4781660054603230464
+    second: raven_191
+  - first:
+      213: 277820781621962637
+    second: raven_192
+  - first:
+      213: 8243534865508586333
+    second: raven_193
+  - first:
+      213: -454778237466484442
+    second: raven_194
+  - first:
+      213: 2145882010129126750
+    second: raven_195
+  - first:
+      213: -5330345402048552441
+    second: raven_196
+  - first:
+      213: -1235333018590810784
+    second: raven_197
+  - first:
+      213: 3661404183722257100
+    second: raven_198
+  - first:
+      213: 8998767012029568582
+    second: raven_199
+  - first:
+      213: 3453119095635683022
+    second: raven_200
+  - first:
+      213: 5888565099169836678
+    second: raven_201
+  - first:
+      213: -8984624785141779992
+    second: raven_202
+  - first:
+      213: -6081490048853342090
+    second: raven_203
+  - first:
+      213: 6280476505934848881
+    second: raven_204
+  - first:
+      213: -1011385682875437984
+    second: raven_205
+  - first:
+      213: 7618493920643746155
+    second: raven_206
+  - first:
+      213: 1557622418566335266
+    second: raven_207
+  - first:
+      213: -1650793403021946785
+    second: raven_208
+  - first:
+      213: -2422723978536107990
+    second: raven_209
+  - first:
+      213: 9068448554164303442
+    second: raven_210
+  - first:
+      213: -8724561420797557335
+    second: raven_211
+  - first:
+      213: 1925702465874653482
+    second: raven_212
+  - first:
+      213: -1470753186743076888
+    second: raven_213
+  - first:
+      213: 5623586902472606532
+    second: raven_214
+  - first:
+      213: -674405912707989894
+    second: raven_215
+  - first:
+      213: -102118070835243201
+    second: raven_216
+  - first:
+      213: -7222896868598133956
+    second: raven_217
+  - first:
+      213: 4819854315549904833
+    second: raven_218
+  - first:
+      213: -6806879335997666717
+    second: raven_219
+  - first:
+      213: -7676974474942966171
+    second: raven_220
+  - first:
+      213: -7412201391938296146
+    second: raven_221
+  - first:
+      213: -3406511317113227848
+    second: raven_222
+  - first:
+      213: 1473911646876254183
+    second: raven_223
+  - first:
+      213: -3375033346757706431
+    second: raven_224
+  - first:
+      213: 6241526887774618869
+    second: raven_225
+  - first:
+      213: -5163261696037723180
+    second: raven_226
+  - first:
+      213: -7506473052538613986
+    second: raven_227
+  - first:
+      213: -7357588987043275809
+    second: raven_228
+  - first:
+      213: 109142141376475976
+    second: raven_229
+  - first:
+      213: -8784075927554942231
+    second: raven_230
+  - first:
+      213: -6642292886878455907
+    second: raven_231
+  - first:
+      213: 4245556940679647855
+    second: raven_232
+  - first:
+      213: 8615489158735652534
+    second: raven_233
+  - first:
+      213: -5774312950464350283
+    second: raven_234
+  - first:
+      213: -3885215546336707680
+    second: raven_235
+  - first:
+      213: 4581154942516109996
+    second: raven_236
+  - first:
+      213: -6283827435739591625
+    second: raven_237
+  - first:
+      213: -6059887769048605612
+    second: raven_238
+  - first:
+      213: -3797565069473837380
+    second: raven_239
+  - first:
+      213: 5622734593585367215
+    second: raven_240
+  - first:
+      213: -3910386529449816634
+    second: raven_241
+  - first:
+      213: -8749582874756311503
+    second: raven_242
+  - first:
+      213: 2632357611261291958
+    second: raven_243
+  - first:
+      213: -619904743392315460
+    second: raven_244
+  - first:
+      213: 2757790715783653489
+    second: raven_245
+  - first:
+      213: 1741965399354520696
+    second: raven_246
+  - first:
+      213: -3791324516310864068
+    second: raven_247
+  - first:
+      213: -2337437151536262162
+    second: raven_248
+  - first:
+      213: -7156265623159023484
+    second: raven_249
+  - first:
+      213: -2454537864788869661
+    second: raven_250
+  - first:
+      213: 4194871561340154425
+    second: raven_251
+  - first:
+      213: 3218345510831489810
+    second: raven_252
+  - first:
+      213: -6406240749058046526
+    second: raven_253
+  - first:
+      213: -7094712536016706796
+    second: raven_254
+  - first:
+      213: -7962229842316674594
+    second: raven_255
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: raven_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127d297b8e4f002a0800000000000000
+      internalID: -6773144559215782111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff43fa525dfe56d0800000000000000
+      internalID: -2999681771627130890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_2
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4e18ddfa80eaab0800000000000000
+      internalID: -4995045385278724904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_3
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1e173ec658a5bd0800000000000000
+      internalID: -2640651528780521003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_4
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39a34e3ae66fd310800000000000000
+      internalID: 1431976362780109117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_5
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28c84f337f2756c0800000000000000
+      internalID: -4154799959196514261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_6
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2830
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59d36b7076b87fe0800000000000000
+      internalID: -1191001507216762532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_7
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae43b5480c1fbe60800000000000000
+      internalID: 7980127886578503334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dec8740d0a78160800000000000000
+      internalID: 7027762559949008136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_9
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515a21a036f582b90800000000000000
+      internalID: -7266453119786900203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_10
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4753399199e0ea50800000000000000
+      internalID: 6548490669746509646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_11
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0128d1f72bc299680800000000000000
+      internalID: -8747911656042036720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_12
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6dc4bc324ac6d960800000000000000
+      internalID: 7626505404833647979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_13
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2765
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d890cfd4bfb55a0800000000000000
+      internalID: -6531350522211234523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa41608cd140e220800000000000000
+      internalID: 2513081007375207154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_15
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395bfe316e278a6e0800000000000000
+      internalID: -1826083316396214893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_16
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c961331b2451fbf10800000000000000
+      internalID: 2287570511912441500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_17
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c07f4eba4c28700800000000000000
+      internalID: 541211147797728287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_18
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ae935959f8b8bd0800000000000000
+      internalID: -2626848085024052632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_19
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae032057f2a8d230800000000000000
+      internalID: 3663857479950995104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_20
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2702
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43eb19a6867cd0fd0800000000000000
+      internalID: -2374022177275920844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_21
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019a039840106f330800000000000000
+      internalID: 3744181259198310672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_22
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333c8a02209f7e290800000000000000
+      internalID: -7861040837018729677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_23
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210912f0666629630800000000000000
+      internalID: 3932318013174419474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_24
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8edb47b0328c150800000000000000
+      internalID: 5892998644524509376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_25
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602930367f5d5fb70800000000000000
+      internalID: 8932280694454063622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_26
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e35365af7ef80b0800000000000000
+      internalID: -5724101538990440822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_27
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6548e55a8847840800000000000000
+      internalID: 5220948111865960101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_28
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2574
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33ad3662b9239300800000000000000
+      internalID: 257595449886483262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_29
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da77cc866adfd87a0800000000000000
+      internalID: -6373159006494754899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_30
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5e69cfde6db5f40800000000000000
+      internalID: 5718400469510317543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_31
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d764ca3ede0bc5370800000000000000
+      internalID: 8312713547992548989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_32
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c2bb4187c531ed0800000000000000
+      internalID: -2444508501918405527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_33
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d167f214eb3e75160800000000000000
+      internalID: 7014325350929757725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_34
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130d480a32559a820800000000000000
+      internalID: 2929966644086493233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_35
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9988cb0caa6bd4d90800000000000000
+      internalID: -7111827392053868391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_36
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2509
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a435f36005183cf10800000000000000
+      internalID: 2288815216336524106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_37
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979d228f8a305a710800000000000000
+      internalID: 1703772058282023289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_38
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e15babccb38f9f0800000000000000
+      internalID: -434531613549453794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_39
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7b84f3983fbf9f0800000000000000
+      internalID: -433485168313321565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_40
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fe5d4d11ce39c10800000000000000
+      internalID: 2059249015967837978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_41
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7b8b8b7fe5502b0800000000000000
+      internalID: -5618980542025779233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_42
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb48432a16d3533b0800000000000000
+      internalID: -5533449077612313409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_43
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75a03d6006aa6f80800000000000000
+      internalID: -8112489257992411781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2446
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26cd2618352276650800000000000000
+      internalID: 6225982751911369826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_45
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d5dfaed8ccda200800000000000000
+      internalID: 193035268951727512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_46
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2317
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e2fc4e1cc2775f0800000000000000
+      internalID: -759088800909545973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_47
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd36f1ffd5e59090800000000000000
+      internalID: -8028258010718126670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_48
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736102d44195bb030800000000000000
+      internalID: 3511498278193600055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_49
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afe9fff61fd2d710800000000000000
+      internalID: 1716679697858424736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_50
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2317
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb27f8d6d01bc85b0800000000000000
+      internalID: -5364718384874294593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_51
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e468796898ccb60800000000000000
+      internalID: 7767734668468047475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_52
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5a1771a788dbe80800000000000000
+      internalID: -8161216891764759067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_53
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2318
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7d90cb765d62e50800000000000000
+      internalID: 6784344530193340408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_54
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d09556d126a73d20800000000000000
+      internalID: 3258255519685906644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_55
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d8eb1dfc74530c0800000000000000
+      internalID: -4596688886758994633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_56
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4f46cabc3e463d0800000000000000
+      internalID: -3214193770125527863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_57
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2252
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5bf1d64ba39a700800000000000000
+      internalID: 552036975928915437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_58
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eca000b10bc2e6c0800000000000000
+      internalID: -4115503901354971927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_59
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6652465e3557a2290800000000000000
+      internalID: -7914384391958944410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_60
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abdb423ff9117660800000000000000
+      internalID: 7381709848088140706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_61
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 2252
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d9f92fa529ade30800000000000000
+      internalID: 4529093294589713750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_62
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 2253
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e8a19750c93dd10800000000000000
+      internalID: 2149232994506411558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_63
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d203bf0815365650800000000000000
+      internalID: 6221218312717796055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_64
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2189
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da315216426f51c10800000000000000
+      internalID: 2023794243681981357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_65
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638503255316cf310800000000000000
+      internalID: 1440132862491777078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_66
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ffe06a0ca9c8900800000000000000
+      internalID: 688094995291242320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_67
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f33da19e9ecd080800000000000000
+      internalID: -9161190354591727798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_68
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2189
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9f5ec9a88c88160800000000000000
+      internalID: 7028087716175018484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_69
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d77d6af7fbd0f480800000000000000
+      internalID: -8867345808187623468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_70
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e09e05b6029208e0800000000000000
+      internalID: -1728658749451759391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_71
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 2190
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9129588997224d0800000000000000
+      internalID: -3160830292477732418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_72
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010911cc21e6507c0800000000000000
+      internalID: -4105754458266169328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_73
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 2061
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2f9c46a8e917620800000000000000
+      internalID: 2770169563043197629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_74
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3912155b8be797b90800000000000000
+      internalID: -7243619193867656813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_75
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695b2cdb302d5ab80800000000000000
+      internalID: -8384064217769921130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_76
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cb136a40309bb00800000000000000
+      internalID: 844709723611708430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_77
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 2062
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b44b95cbe4461b10800000000000000
+      internalID: 1951823267934979254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_78
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1997
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3a0cf29ee339d10800000000000000
+      internalID: 2131116219925832622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_79
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1997
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3243ff167f47aeb00800000000000000
+      internalID: 858627284817359907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_80
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed96677c2c4d12a0800000000000000
+      internalID: -6765167311375131158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_81
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7109573a846efbc10800000000000000
+      internalID: 2071627553268142103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_82
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4599b8131a96a10800000000000000
+      internalID: 1903229551708296392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_83
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1995
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8626fa6c7c285c8a0800000000000000
+      internalID: -6285473910382173592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_84
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a782e9212009c7660800000000000000
+      internalID: 7384935827557460090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_85
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b611b771f7003d310800000000000000
+      internalID: 1428486052661367147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_86
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6e68ff69fb48ba0800000000000000
+      internalID: -6087530141045037407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_87
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5db11c4c70479bc0800000000000000
+      internalID: -3776478859930518179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_88
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4117c15537f6680800000000000000
+      internalID: -8759655940825738037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_89
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1934
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78257b25fd498ca00800000000000000
+      internalID: 777034622607774343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_90
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c7990274ab2a960800000000000000
+      internalID: 7611851134861933598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_91
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a163ec7ec027c67c0800000000000000
+      internalID: -4076758162922916326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_92
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff7694718f7538a0800000000000000
+      internalID: -6326009907588464649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_93
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab1b79da49723420800000000000000
+      internalID: 2608280496584203169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_94
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351e54c66c1820380800000000000000
+      internalID: -9006493615567543981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_95
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8d70d9465f571e0800000000000000
+      internalID: -2200583030420547373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_96
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813e2eca95234d250800000000000000
+      internalID: 5968450766906778392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_97
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae0dd76959fa3400800000000000000
+      internalID: 304830087190875814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_98
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b950b282bdbb740800000000000000
+      internalID: 5168965962904738677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_99
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b08e22f87ae5730800000000000000
+      internalID: 3989810553104632583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_100
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c241bd8d135641420800000000000000
+      internalID: 2599814149665657900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_101
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfb5eb5b52d2f540800000000000000
+      internalID: 5040322222806646749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_102
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1806
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d5147fcea22a5d0800000000000000
+      internalID: -3052830400154870390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_103
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42235a434d07774e0800000000000000
+      internalID: -1983993054114794972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_104
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59844f345f43bfe70800000000000000
+      internalID: 9149965295945009301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_105
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e463beb6439a590800000000000000
+      internalID: -7662535652881838502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_106
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7846f9601bf4e8170800000000000000
+      internalID: 8182565194717684871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_107
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09316108c351bae0800000000000000
+      internalID: -1535353879474915061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_108
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f438bac2021f93400800000000000000
+      internalID: 304539570314904399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_109
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0781cfa92f0cead80800000000000000
+      internalID: -8237434520199227280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_110
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de190a5d4cfe5670800000000000000
+      internalID: 8529532153439526610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_111
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf8d155ed889a470800000000000000
+      internalID: 8406400667955859381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_112
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a61707d4c611f20800000000000000
+      internalID: 3391611074241456764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_113
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e7637f2e2db5dd0800000000000000
+      internalID: -2496169696194822508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_114
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f18a0e3f6935a10800000000000000
+      internalID: 1897025842243444515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_115
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 1741
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b406b7f34f260d0800000000000000
+      internalID: -3430911412612871330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_116
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908467fcf80c91de0800000000000000
+      internalID: -1361845688409372663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_117
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6816c4f619fa600800000000000000
+      internalID: 481763592360789726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_118
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dbf418dfddca3e0800000000000000
+      internalID: -2041012450239726239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_119
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67eac8c68d29cf40800000000000000
+      internalID: 5749176456232757103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_120
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb68814e3fbb3c800800000000000000
+      internalID: 631555028940261055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_121
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9441fb218ac2370800000000000000
+      internalID: 8299193011805637052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_122
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c121725948e0f00800000000000000
+      internalID: 1084950336383360060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_123
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1be9de22199a7e0800000000000000
+      internalID: -1753711000682581556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_124
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cadfc4727b9b7da0800000000000000
+      internalID: -5945987967124251961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_125
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151d22cff2069b720800000000000000
+      internalID: 2862424797380530513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_126
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b0169883388ea30800000000000000
+      internalID: 4244786927642938260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_127
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f7a29addecea1f0800000000000000
+      internalID: -1031659813200035968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_128
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1678
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7f13934524e3c10800000000000000
+      internalID: 2035137011122305000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_129
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1613
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6790e13cc0953590800000000000000
+      internalID: -7695085181608093845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_130
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480686a235b5aeaf0800000000000000
+      internalID: -366380006925377404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_131
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1423
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5a7cb1cf158f520800000000000000
+      internalID: 2736026916867253664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_132
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a609132fb66c650800000000000000
+      internalID: 6252803820608317956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_133
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1422
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063b23ad5bf4425c0800000000000000
+      internalID: -4241177306607733920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_134
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d967261a878ea30800000000000000
+      internalID: 4244775283333700968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_135
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1358
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5a3e331ab7ed2f0800000000000000
+      internalID: -946182939410717207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_136
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f9a273436cdd580800000000000000
+      internalID: -8800660169245941990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_137
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1357
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50363fea2dddb8d0800000000000000
+      internalID: -2828861814447132578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_138
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb69e31fb4f422480800000000000000
+      internalID: -8925484323906349380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_139
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1295
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39ce618347420d10800000000000000
+      internalID: 2090311532313233723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_140
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0264f448ab129f90800000000000000
+      internalID: -6948460865553931764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_141
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1294
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2b2ba6558ac2720800000000000000
+      internalID: 2822816151270240986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_142
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1165
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73064b3bfb29a4410800000000000000
+      internalID: 1462142381086498871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_143
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1163
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b21c3a6780f771d0800000000000000
+      internalID: -3352946933160471880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_144
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1166
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472178d8f79638170800000000000000
+      internalID: 8179497344791155316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_145
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1168
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafe1828fbdbfccf0800000000000000
+      internalID: -229756425746649172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_146
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1169
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f0d1db6920ab460800000000000000
+      internalID: 7258116595902123838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_147
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1100
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d74a65c89ba69b30800000000000000
+      internalID: 4293807967379802072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_148
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1095
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4635dac0544c91eb0800000000000000
+      internalID: -4748548531241004188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_149
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1101
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5005b7e54bb17d880800000000000000
+      internalID: -8586363703065358331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_150
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1104
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3752e3ebe7c061dd0800000000000000
+      internalID: -2515809603342686861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_151
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1100
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0fe93100a979690800000000000000
+      internalID: -7595432921417191214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_152
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1037
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e62829c598b5d9f0800000000000000
+      internalID: -444246034761636124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_153
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1035
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae20f8c4573f23380800000000000000
+      internalID: -8992857820784295190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_154
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1038
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9412a66219d1c4e0800000000000000
+      internalID: -1963049289502288740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_155
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1040
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6459487477c1036f0800000000000000
+      internalID: -707033842870610618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_156
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1041
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261f5f2010bee58b0800000000000000
+      internalID: -5161429733342842526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_157
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 904
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96011bc6dcf2c33c0800000000000000
+      internalID: -4378572178372620183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_158
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 904
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e6eb59631efb0e0800000000000000
+      internalID: -2251833664105189829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_159
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 913
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c742aeb97498e3960800000000000000
+      internalID: 7583649763189990524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_160
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446ffc05723c7b270800000000000000
+      internalID: 8266290214688781892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_161
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e279c24328acfb0800000000000000
+      internalID: -4626742506571747733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_162
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 910
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9709f154199d91c90800000000000000
+      internalID: -7198483311421845383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_163
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 844
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d0a7396ec0fb3b0800000000000000
+      internalID: -5494658835912454889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_164
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 839
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7539e140d44c6b0800000000000000
+      internalID: -5277008183283198020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_165
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 846
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ee260d2dd294160800000000000000
+      internalID: 7010184678441414251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_166
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7390a3c636369be10800000000000000
+      internalID: 2213909970497964343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_167
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40693ddacc4fc2500800000000000000
+      internalID: 372942029091739140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_168
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 845
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7171d3ae58e8ff30800000000000000
+      internalID: 4609689711786684794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_169
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 777
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de82da441c32a1430800000000000000
+      internalID: 3754352552354588909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_170
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 777
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc5ddc33dc3b2c40800000000000000
+      internalID: 5488547448837987532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_171
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 785
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b36adfe0424d150800000000000000
+      internalID: 5896377458938493705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_172
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33c37a386324eb50800000000000000
+      internalID: 6621456282705707839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_173
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a186117a67451440800000000000000
+      internalID: 4905905891579429282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_174
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 782
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e8773e08d5049c0800000000000000
+      internalID: -3945050465423094195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_175
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e7c27daf6fb9840800000000000000
+      internalID: 5232046949333237358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_176
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ad8392f5226c680800000000000000
+      internalID: -8735256635129669115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_177
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c6165ff5655f410800000000000000
+      internalID: 1510208220191353996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_178
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069feeacd49e5eb00800000000000000
+      internalID: 857347824410360160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_179
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5946102a1393b020800000000000000
+      internalID: 2356388770461665628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_180
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4b5090166fc57e0800000000000000
+      internalID: -1775273256467188494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_181
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52803a78b1b524840800000000000000
+      internalID: 5206824292991567909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_182
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 654
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3553fd2fbc6207830800000000000000
+      internalID: 4066793120910488915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_183
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32362ea7fa41835e0800000000000000
+      internalID: -1929769696414768349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_184
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534dbbfef0e441c90800000000000000
+      internalID: -7200044073905040331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_185
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95187688e256bc50800000000000000
+      internalID: 6680618255892616607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_186
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d1c53a8389db3a0800000000000000
+      internalID: -6647990105902670586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_187
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c26b9a5c00af130800000000000000
+      internalID: 3601191700991978569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_188
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64dd3c69bd9959a60800000000000000
+      internalID: 7680213907956555078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_189
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9719c348810405a30800000000000000
+      internalID: 4201928926378627449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_190
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 589
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50125c0afeb734d50800000000000000
+      internalID: 6720351338091585797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_191
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00dec4f3c7edb5240800000000000000
+      internalID: 4781660054603230464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_192
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d876cc767840bd300800000000000000
+      internalID: 277820781621962637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_193
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53df28b84be66270800000000000000
+      internalID: 8243534865508586333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_194
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6216b304a9d40b9f0800000000000000
+      internalID: -454778237466484442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_195
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55d5af9154b7cd10800000000000000
+      internalID: 2145882010129126750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_196
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70262c4291fc606b0800000000000000
+      internalID: -5330345402048552441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_197
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d65972a273bdee0800000000000000
+      internalID: -1235333018590810784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_198
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 526
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccae4e5c4bbefc230800000000000000
+      internalID: 3661404183722257100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_199
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64696808bea02ec70800000000000000
+      internalID: 8998767012029568582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_200
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6ab76a581fbef20800000000000000
+      internalID: 3453119095635683022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_201
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ee7cc32c268b150800000000000000
+      internalID: 5888565099169836678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_202
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e134794c53305380800000000000000
+      internalID: -8984624785141779992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_203
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678060d85053a9ba0800000000000000
+      internalID: -6081490048853342090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_204
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173ee645b1cb82750800000000000000
+      internalID: 6280476505934848881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_205
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c2b497416d6f1f0800000000000000
+      internalID: -1011385682875437984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_206
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6981773bd35ab960800000000000000
+      internalID: 7618493920643746155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_207
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bc4d84659cd9510800000000000000
+      internalID: 1557622418566335266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_208
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50915f65243719e0800000000000000
+      internalID: -1650793403021946785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_209
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20c88ea061c06ed0800000000000000
+      internalID: -2422723978536107990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_210
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2563edec9e999dd70800000000000000
+      internalID: 9068448554164303442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_211
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 398
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5c84ccc912ce680800000000000000
+      internalID: -8724561420797557335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_212
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a217d8d903879ba10800000000000000
+      internalID: 1925702465874653482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_213
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7b7efd4c5d69be0800000000000000
+      internalID: -1470753186743076888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_214
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4434b652e7efa0e40800000000000000
+      internalID: 5623586902472606532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_215
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7efd92456704a6f0800000000000000
+      internalID: -674405912707989894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_216
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3797b6d724359ef0800000000000000
+      internalID: -102118070835243201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_217
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b4de9019d13cb90800000000000000
+      internalID: -7222896868598133956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_218
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf4c7b96ff83e240800000000000000
+      internalID: 4819854315549904833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_219
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a89ecee4b1981a0800000000000000
+      internalID: -6806879335997666717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_220
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566984fa368e57590800000000000000
+      internalID: -7676974474942966171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_221
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6acd50b12922990800000000000000
+      internalID: -7412201391938296146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_222
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b53e1c6104a9b0d0800000000000000
+      internalID: -3406511317113227848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_223
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efbe5e65d2647410800000000000000
+      internalID: 1473911646876254183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_224
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 333
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14db8658d097921d0800000000000000
+      internalID: -3375033346757706431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_225
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f40bd9a2ab5e9650800000000000000
+      internalID: 6241526887774618869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_226
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d36a45f7d86858b0800000000000000
+      internalID: -5163261696037723180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_227
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fc46b9786a3d790800000000000000
+      internalID: -7506473052538613986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_228
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb95f76cc794e990800000000000000
+      internalID: -7357588987043275809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_229
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84335c60330c38100800000000000000
+      internalID: 109142141376475976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_230
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea1702eb71b81680800000000000000
+      internalID: -8784075927554942231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_231
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97718fcfc5d1d3a0800000000000000
+      internalID: -6642292886878455907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_232
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6297ea2b8f3bea30800000000000000
+      internalID: 4245556940679647855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_233
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6eaa83ebd509770800000000000000
+      internalID: 8615489158735652534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_234
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b772a517f48ddfa0800000000000000
+      internalID: -5774312950464350283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_235
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab76cc9b01f41ac0800000000000000
+      internalID: -3885215546336707680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_236
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2a2b1f528839f30800000000000000
+      internalID: 4581154942516109996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_237
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 270
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c43e68d3c5bc8a0800000000000000
+      internalID: -6283827435739591625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_238
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c9f134e24f6eba0800000000000000
+      internalID: -6059887769048605612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_239
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe849e80b65c4bc0800000000000000
+      internalID: -3797565069473837380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_240
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8c4f48257f70e40800000000000000
+      internalID: 5622734593585367215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_241
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdcba96b248bb9c0800000000000000
+      internalID: -3910386529449816634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_242
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1361f419bbc339680800000000000000
+      internalID: -8749582874756311503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_243
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 142
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd6605fc43088420800000000000000
+      internalID: 2632357611261291958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_244
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb775879be7a567f0800000000000000
+      internalID: -619904743392315460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_245
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178a72b6b04a54620800000000000000
+      internalID: 2757790715783653489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_246
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8743c872d44bc2810800000000000000
+      internalID: 1741965399354520696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_247
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3faf019072826bc0800000000000000
+      internalID: -3791324516310864068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_248
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee351e18b41cf8fd0800000000000000
+      internalID: -2337437151536262162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_249
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 77
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488544dc456dfac90800000000000000
+      internalID: -7156265623159023484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_250
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed738111dabfedd0800000000000000
+      internalID: -2454537864788869661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_251
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932711ca57d273a30800000000000000
+      internalID: 4194871561340154425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_252
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2138599c03cd9ac20800000000000000
+      internalID: 3218345510831489810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_253
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c543cefaf57817a0800000000000000
+      internalID: -6406240749058046526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_254
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413a633b9848a8d90800000000000000
+      internalID: -7094712536016706796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: raven_255
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 14
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed933b4e42a708190800000000000000
+      internalID: -7962229842316674594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      raven_0: -6773144559215782111
+      raven_1: -2999681771627130890
+      raven_10: 6548490669746509646
+      raven_100: 2599814149665657900
+      raven_101: 5040322222806646749
+      raven_102: -3052830400154870390
+      raven_103: -1983993054114794972
+      raven_104: 9149965295945009301
+      raven_105: -7662535652881838502
+      raven_106: 8182565194717684871
+      raven_107: -1535353879474915061
+      raven_108: 304539570314904399
+      raven_109: -8237434520199227280
+      raven_11: -8747911656042036720
+      raven_110: 8529532153439526610
+      raven_111: 8406400667955859381
+      raven_112: 3391611074241456764
+      raven_113: -2496169696194822508
+      raven_114: 1897025842243444515
+      raven_115: -3430911412612871330
+      raven_116: -1361845688409372663
+      raven_117: 481763592360789726
+      raven_118: -2041012450239726239
+      raven_119: 5749176456232757103
+      raven_12: 7626505404833647979
+      raven_120: 631555028940261055
+      raven_121: 8299193011805637052
+      raven_122: 1084950336383360060
+      raven_123: -1753711000682581556
+      raven_124: -5945987967124251961
+      raven_125: 2862424797380530513
+      raven_126: 4244786927642938260
+      raven_127: -1031659813200035968
+      raven_128: 2035137011122305000
+      raven_129: -7695085181608093845
+      raven_13: -6531350522211234523
+      raven_130: -366380006925377404
+      raven_131: 2736026916867253664
+      raven_132: 6252803820608317956
+      raven_133: -4241177306607733920
+      raven_134: 4244775283333700968
+      raven_135: -946182939410717207
+      raven_136: -8800660169245941990
+      raven_137: -2828861814447132578
+      raven_138: -8925484323906349380
+      raven_139: 2090311532313233723
+      raven_14: 2513081007375207154
+      raven_140: -6948460865553931764
+      raven_141: 2822816151270240986
+      raven_142: 1462142381086498871
+      raven_143: -3352946933160471880
+      raven_144: 8179497344791155316
+      raven_145: -229756425746649172
+      raven_146: 7258116595902123838
+      raven_147: 4293807967379802072
+      raven_148: -4748548531241004188
+      raven_149: -8586363703065358331
+      raven_15: -1826083316396214893
+      raven_150: -2515809603342686861
+      raven_151: -7595432921417191214
+      raven_152: -444246034761636124
+      raven_153: -8992857820784295190
+      raven_154: -1963049289502288740
+      raven_155: -707033842870610618
+      raven_156: -5161429733342842526
+      raven_157: -4378572178372620183
+      raven_158: -2251833664105189829
+      raven_159: 7583649763189990524
+      raven_16: 2287570511912441500
+      raven_160: 8266290214688781892
+      raven_161: -4626742506571747733
+      raven_162: -7198483311421845383
+      raven_163: -5494658835912454889
+      raven_164: -5277008183283198020
+      raven_165: 7010184678441414251
+      raven_166: 2213909970497964343
+      raven_167: 372942029091739140
+      raven_168: 4609689711786684794
+      raven_169: 3754352552354588909
+      raven_17: 541211147797728287
+      raven_170: 5488547448837987532
+      raven_171: 5896377458938493705
+      raven_172: 6621456282705707839
+      raven_173: 4905905891579429282
+      raven_174: -3945050465423094195
+      raven_175: 5232046949333237358
+      raven_176: -8735256635129669115
+      raven_177: 1510208220191353996
+      raven_178: 857347824410360160
+      raven_179: 2356388770461665628
+      raven_18: -2626848085024052632
+      raven_180: -1775273256467188494
+      raven_181: 5206824292991567909
+      raven_182: 4066793120910488915
+      raven_183: -1929769696414768349
+      raven_184: -7200044073905040331
+      raven_185: 6680618255892616607
+      raven_186: -6647990105902670586
+      raven_187: 3601191700991978569
+      raven_188: 7680213907956555078
+      raven_189: 4201928926378627449
+      raven_19: 3663857479950995104
+      raven_190: 6720351338091585797
+      raven_191: 4781660054603230464
+      raven_192: 277820781621962637
+      raven_193: 8243534865508586333
+      raven_194: -454778237466484442
+      raven_195: 2145882010129126750
+      raven_196: -5330345402048552441
+      raven_197: -1235333018590810784
+      raven_198: 3661404183722257100
+      raven_199: 8998767012029568582
+      raven_2: -4995045385278724904
+      raven_20: -2374022177275920844
+      raven_200: 3453119095635683022
+      raven_201: 5888565099169836678
+      raven_202: -8984624785141779992
+      raven_203: -6081490048853342090
+      raven_204: 6280476505934848881
+      raven_205: -1011385682875437984
+      raven_206: 7618493920643746155
+      raven_207: 1557622418566335266
+      raven_208: -1650793403021946785
+      raven_209: -2422723978536107990
+      raven_21: 3744181259198310672
+      raven_210: 9068448554164303442
+      raven_211: -8724561420797557335
+      raven_212: 1925702465874653482
+      raven_213: -1470753186743076888
+      raven_214: 5623586902472606532
+      raven_215: -674405912707989894
+      raven_216: -102118070835243201
+      raven_217: -7222896868598133956
+      raven_218: 4819854315549904833
+      raven_219: -6806879335997666717
+      raven_22: -7861040837018729677
+      raven_220: -7676974474942966171
+      raven_221: -7412201391938296146
+      raven_222: -3406511317113227848
+      raven_223: 1473911646876254183
+      raven_224: -3375033346757706431
+      raven_225: 6241526887774618869
+      raven_226: -5163261696037723180
+      raven_227: -7506473052538613986
+      raven_228: -7357588987043275809
+      raven_229: 109142141376475976
+      raven_23: 3932318013174419474
+      raven_230: -8784075927554942231
+      raven_231: -6642292886878455907
+      raven_232: 4245556940679647855
+      raven_233: 8615489158735652534
+      raven_234: -5774312950464350283
+      raven_235: -3885215546336707680
+      raven_236: 4581154942516109996
+      raven_237: -6283827435739591625
+      raven_238: -6059887769048605612
+      raven_239: -3797565069473837380
+      raven_24: 5892998644524509376
+      raven_240: 5622734593585367215
+      raven_241: -3910386529449816634
+      raven_242: -8749582874756311503
+      raven_243: 2632357611261291958
+      raven_244: -619904743392315460
+      raven_245: 2757790715783653489
+      raven_246: 1741965399354520696
+      raven_247: -3791324516310864068
+      raven_248: -2337437151536262162
+      raven_249: -7156265623159023484
+      raven_25: 8932280694454063622
+      raven_250: -2454537864788869661
+      raven_251: 4194871561340154425
+      raven_252: 3218345510831489810
+      raven_253: -6406240749058046526
+      raven_254: -7094712536016706796
+      raven_255: -7962229842316674594
+      raven_26: -5724101538990440822
+      raven_27: 5220948111865960101
+      raven_28: 257595449886483262
+      raven_29: -6373159006494754899
+      raven_3: -2640651528780521003
+      raven_30: 5718400469510317543
+      raven_31: 8312713547992548989
+      raven_32: -2444508501918405527
+      raven_33: 7014325350929757725
+      raven_34: 2929966644086493233
+      raven_35: -7111827392053868391
+      raven_36: 2288815216336524106
+      raven_37: 1703772058282023289
+      raven_38: -434531613549453794
+      raven_39: -433485168313321565
+      raven_4: 1431976362780109117
+      raven_40: 2059249015967837978
+      raven_41: -5618980542025779233
+      raven_42: -5533449077612313409
+      raven_43: -8112489257992411781
+      raven_44: 6225982751911369826
+      raven_45: 193035268951727512
+      raven_46: -759088800909545973
+      raven_47: -8028258010718126670
+      raven_48: 3511498278193600055
+      raven_49: 1716679697858424736
+      raven_5: -4154799959196514261
+      raven_50: -5364718384874294593
+      raven_51: 7767734668468047475
+      raven_52: -8161216891764759067
+      raven_53: 6784344530193340408
+      raven_54: 3258255519685906644
+      raven_55: -4596688886758994633
+      raven_56: -3214193770125527863
+      raven_57: 552036975928915437
+      raven_58: -4115503901354971927
+      raven_59: -7914384391958944410
+      raven_6: -1191001507216762532
+      raven_60: 7381709848088140706
+      raven_61: 4529093294589713750
+      raven_62: 2149232994506411558
+      raven_63: 6221218312717796055
+      raven_64: 2023794243681981357
+      raven_65: 1440132862491777078
+      raven_66: 688094995291242320
+      raven_67: -9161190354591727798
+      raven_68: 7028087716175018484
+      raven_69: -8867345808187623468
+      raven_7: 7980127886578503334
+      raven_70: -1728658749451759391
+      raven_71: -3160830292477732418
+      raven_72: -4105754458266169328
+      raven_73: 2770169563043197629
+      raven_74: -7243619193867656813
+      raven_75: -8384064217769921130
+      raven_76: 844709723611708430
+      raven_77: 1951823267934979254
+      raven_78: 2131116219925832622
+      raven_79: 858627284817359907
+      raven_8: 7027762559949008136
+      raven_80: -6765167311375131158
+      raven_81: 2071627553268142103
+      raven_82: 1903229551708296392
+      raven_83: -6285473910382173592
+      raven_84: 7384935827557460090
+      raven_85: 1428486052661367147
+      raven_86: -6087530141045037407
+      raven_87: -3776478859930518179
+      raven_88: -8759655940825738037
+      raven_89: 777034622607774343
+      raven_9: -7266453119786900203
+      raven_90: 7611851134861933598
+      raven_91: -4076758162922916326
+      raven_92: -6326009907588464649
+      raven_93: 2608280496584203169
+      raven_94: -9006493615567543981
+      raven_95: -2200583030420547373
+      raven_96: 5968450766906778392
+      raven_97: 304830087190875814
+      raven_98: 5168965962904738677
+      raven_99: 3989810553104632583
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

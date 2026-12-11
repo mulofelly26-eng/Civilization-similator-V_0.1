@@ -1,22 +1,6 @@
 using System.Collections.Generic;
+using SimulationCore;   // TerrainType (DeepWater=0 ... Mountain=5) now lives ONLY in your brain code
 using UnityEngine;
-
-// ---------------------------------------------------------------------------------------------
-// TERRAIN TYPES
-// The numbers are FIXED because the brain relies on them. Do not renumber or reorder.
-// (If your brain project already defines this same enum, delete this one so there is only one.)
-// ---------------------------------------------------------------------------------------------
-public enum TerrainType
-{
-    DeepWater = 0,
-    ShallowWater = 1,
-    Sand = 2,
-    Grass = 3,
-    Forest = 4,
-    Mountain = 5
-}
-
-
 
 /// <summary>Small helper questions about terrain types, so the rules live in ONE place.</summary>
 public static class TerrainRules

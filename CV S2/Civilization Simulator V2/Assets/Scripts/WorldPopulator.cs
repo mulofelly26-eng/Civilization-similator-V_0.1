@@ -1,6 +1,15 @@
 using System.Collections.Generic;
+using SimulationCore;
 using UnityEngine;
 using UnityEngine.AI;
+
+/// <summary>A house in the world: its object, its region and the spot in front of the door.</summary>
+public class HouseInfo
+{
+    public Transform transform;
+    public int region;
+    public Vector3 DoorPosition { get { return transform.TransformPoint(new Vector3(0f, 0f, -4f)); } }
+}
 
 /// <summary>
 /// Fills the 3D world: villages (houses + agents), animals and trees.
@@ -18,6 +27,9 @@ public class WorldPopulator : MonoBehaviour
     [Header("Trees")]
     [Range(0f, 1f)] public float forestDensity = 0.35f;
     [Range(0f, 1f)] public float grassDensity = 0.03f;
+
+    [Header("Old placeholder walkers (the SimulationManager turns them off, the brain animals replace them)")]
+    public bool spawnWalkers = true;
 
     [Header("Villages (per region)")]
     public int villagesPerRegion = 2;
@@ -44,6 +56,9 @@ public class WorldPopulator : MonoBehaviour
 
     int houseCount, agentCount, animalCount, treeCount;
 
+    /// <summary>All houses of the current world (filled in Populate).</summary>
+    public readonly List<HouseInfo> Houses = new List<HouseInfo>();
+
     // One colour per region so you can tell the four civilizations apart.
     static readonly Color[] RegionColors =
     {
@@ -66,6 +81,7 @@ public class WorldPopulator : MonoBehaviour
         rng = new System.Random(w.LastSeed + 7919);
         occupied = new bool[data.Width, data.Height];
         houseCount = agentCount = animalCount = treeCount = 0;
+        Houses.Clear();
 
         root = new GameObject("Population").transform;
         root.SetParent(parent, false);
@@ -73,7 +89,8 @@ public class WorldPopulator : MonoBehaviour
         BuildMaterials();
 
         for (int r = 1; r <= 4; r++) PlaceVillages(r);
-        for (int r = 1; r <= 4; r++) PlaceAnimals(r);
+        if (spawnWalkers)
+            for (int r = 1; r <= 4; r++) PlaceAnimals(r);
         PlaceTrees();
 
         Debug.Log("Population: " + houseCount + " houses, " + agentCount + " agents, "
@@ -138,7 +155,8 @@ public class WorldPopulator : MonoBehaviour
             p.y = ground - 0.1f;
 
             Transform house = SpawnHouse(p, rot, region);
-            for (int i = 0; i < agentsPerHouse; i++) SpawnAgent(house, region);
+            if (spawnWalkers)
+                for (int i = 0; i < agentsPerHouse; i++) SpawnAgent(house, region);
         }
     }
 
@@ -156,6 +174,7 @@ public class WorldPopulator : MonoBehaviour
         ob.center = new Vector3(0f, 1.5f, 0f);
         ob.size = new Vector3(4.6f, 3f, 4.6f);
 
+        Houses.Add(new HouseInfo { transform = house.transform, region = region });
         houseCount++;
         return house.transform;
     }

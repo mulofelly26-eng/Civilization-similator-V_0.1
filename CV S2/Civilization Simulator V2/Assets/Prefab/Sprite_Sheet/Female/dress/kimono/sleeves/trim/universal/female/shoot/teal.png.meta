@@ -1,0 +1,2301 @@
+fileFormatVersion: 2
+guid: dbc99ffcd8394914c9714ac5dd9f1c8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9139044131903012357
+    second: teal_0
+  - first:
+      213: -5517215846871222696
+    second: teal_1
+  - first:
+      213: 1164033243434878846
+    second: teal_2
+  - first:
+      213: 2496530523814781177
+    second: teal_3
+  - first:
+      213: 45838868087452969
+    second: teal_4
+  - first:
+      213: -2715169392392800411
+    second: teal_5
+  - first:
+      213: 3136885505235288396
+    second: teal_6
+  - first:
+      213: -636135564287395625
+    second: teal_7
+  - first:
+      213: 1400995621797609237
+    second: teal_8
+  - first:
+      213: 5338837723388149280
+    second: teal_9
+  - first:
+      213: -5002045122499806692
+    second: teal_10
+  - first:
+      213: 4616713994260225683
+    second: teal_11
+  - first:
+      213: 5485826547388512874
+    second: teal_12
+  - first:
+      213: 6093998730789074744
+    second: teal_13
+  - first:
+      213: -2457294900102080759
+    second: teal_14
+  - first:
+      213: 191002478897179724
+    second: teal_15
+  - first:
+      213: 7764425897110605270
+    second: teal_16
+  - first:
+      213: -8843567718340839792
+    second: teal_17
+  - first:
+      213: 2572756345589166257
+    second: teal_18
+  - first:
+      213: -7549175051693525559
+    second: teal_19
+  - first:
+      213: -943974119112231268
+    second: teal_20
+  - first:
+      213: -8225148349509017967
+    second: teal_21
+  - first:
+      213: 3004759327992008471
+    second: teal_22
+  - first:
+      213: -6491279244509447658
+    second: teal_23
+  - first:
+      213: -2684697503559285941
+    second: teal_24
+  - first:
+      213: 1573227214103868819
+    second: teal_25
+  - first:
+      213: -2346939192440626633
+    second: teal_26
+  - first:
+      213: -4134077943556728071
+    second: teal_27
+  - first:
+      213: -8748719060158295567
+    second: teal_28
+  - first:
+      213: -2507704912409039231
+    second: teal_29
+  - first:
+      213: -8445376034235862117
+    second: teal_30
+  - first:
+      213: 4868860059034705104
+    second: teal_31
+  - first:
+      213: -1566070831277727850
+    second: teal_32
+  - first:
+      213: 7308965104436615049
+    second: teal_33
+  - first:
+      213: 6175069833462634702
+    second: teal_34
+  - first:
+      213: -951040640224557901
+    second: teal_35
+  - first:
+      213: 5088816111775286750
+    second: teal_36
+  - first:
+      213: -2439391193941569663
+    second: teal_37
+  - first:
+      213: -1739975178559044043
+    second: teal_38
+  - first:
+      213: -8339115820355128281
+    second: teal_39
+  - first:
+      213: 2200535927925309522
+    second: teal_40
+  - first:
+      213: 6354702178213672838
+    second: teal_41
+  - first:
+      213: -3240973722522765636
+    second: teal_42
+  - first:
+      213: -3881534996056845556
+    second: teal_43
+  - first:
+      213: -42686037070116440
+    second: teal_44
+  - first:
+      213: 3863517426631508614
+    second: teal_45
+  - first:
+      213: 4811455215821050656
+    second: teal_46
+  - first:
+      213: 8808430235462418379
+    second: teal_47
+  - first:
+      213: -6553139924708088224
+    second: teal_48
+  - first:
+      213: -6335034110528388567
+    second: teal_49
+  - first:
+      213: -3791859717555966738
+    second: teal_50
+  - first:
+      213: 4029194967751331551
+    second: teal_51
+  - first:
+      213: -8043718617341068559
+    second: teal_52
+  - first:
+      213: -844533677281484638
+    second: teal_53
+  - first:
+      213: 4626584786520766689
+    second: teal_54
+  - first:
+      213: 6266046788441886774
+    second: teal_55
+  - first:
+      213: 2834330654517640784
+    second: teal_56
+  - first:
+      213: -2698743989897345582
+    second: teal_57
+  - first:
+      213: 125249608584029700
+    second: teal_58
+  - first:
+      213: -4875135929219781986
+    second: teal_59
+  - first:
+      213: 3812055672440690456
+    second: teal_60
+  - first:
+      213: 774492916945771413
+    second: teal_61
+  - first:
+      213: 8944429935484260903
+    second: teal_62
+  - first:
+      213: -8710214415781495873
+    second: teal_63
+  - first:
+      213: 1482345052859119523
+    second: teal_64
+  - first:
+      213: 4963479699919530041
+    second: teal_65
+  - first:
+      213: 3145368662425075414
+    second: teal_66
+  - first:
+      213: 4384151642043745274
+    second: teal_67
+  - first:
+      213: 6959210449996384171
+    second: teal_68
+  - first:
+      213: 1134286247375553896
+    second: teal_69
+  - first:
+      213: -7218677649721986668
+    second: teal_70
+  - first:
+      213: 5517459823674427724
+    second: teal_71
+  - first:
+      213: -5946675101949713755
+    second: teal_72
+  - first:
+      213: -370327033241899132
+    second: teal_73
+  - first:
+      213: 4214035344101722452
+    second: teal_74
+  - first:
+      213: -8828542877687477249
+    second: teal_75
+  - first:
+      213: -8081989033417266221
+    second: teal_76
+  - first:
+      213: 6155198833663459402
+    second: teal_77
+  - first:
+      213: 1333037166487544598
+    second: teal_78
+  - first:
+      213: -7160377680357012218
+    second: teal_79
+  - first:
+      213: 9046030322498645822
+    second: teal_80
+  - first:
+      213: -2768111345175357799
+    second: teal_81
+  - first:
+      213: -3393738240448365473
+    second: teal_82
+  - first:
+      213: 8244425719014642385
+    second: teal_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: teal_0
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 144
+        width: 28
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf18d4368c79b2180800000000000000
+      internalID: -9139044131903012357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_1
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 214
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856b5123b69ee63b0800000000000000
+      internalID: -5517215846871222696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_2
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 217
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e778ead411a772010800000000000000
+      internalID: 1164033243434878846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_3
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 216
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f066e2c84575a220800000000000000
+      internalID: 2496530523814781177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_4
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 214
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9253249253ad2a000800000000000000
+      internalID: 45838868087452969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_5
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 150
+        width: 28
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567f96db2d7c15ad0800000000000000
+      internalID: -2715169392392800411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_6
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 150
+        width: 28
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c410f904fb4788b20800000000000000
+      internalID: 3136885505235288396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_7
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 208
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d838ad131efb27f0800000000000000
+      internalID: -636135564287395625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_8
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 208
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fbf116816517310800000000000000
+      internalID: 1400995621797609237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_9
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 208
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e71008f9c571a40800000000000000
+      internalID: 5338837723388149280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_10
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 204
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a7cea867a259ab0800000000000000
+      internalID: -5002045122499806692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_11
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 150
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e9479daecd11040800000000000000
+      internalID: 4616713994260225683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_12
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 147
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6aff700e22912c40800000000000000
+      internalID: 5485826547388512874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_13
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 152
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8373d5aee8b329450800000000000000
+      internalID: 6093998730789074744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_14
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 154
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9075903ce4fe5edd0800000000000000
+      internalID: -2457294900102080759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_15
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 154
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ca2e91eb396a200800000000000000
+      internalID: 191002478897179724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_16
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 155
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd0f1a3738c0cb60800000000000000
+      internalID: 7764425897110605270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_17
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 153
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096be21f306554580800000000000000
+      internalID: -8843567718340839792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_18
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 155
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b07978e34444b320800000000000000
+      internalID: 2572756345589166257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_19
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 151
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5f098a941fb3790800000000000000
+      internalID: -7549175051693525559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_20
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 152
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9637214a8456e2f0800000000000000
+      internalID: -943974119112231268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_21
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 150
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19edf92a7276add80800000000000000
+      internalID: -8225148349509017967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_22
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 147
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f418c50bc03b920800000000000000
+      internalID: 3004759327992008471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_23
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 150
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61af52d5be75ae5a0800000000000000
+      internalID: -6491279244509447658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_24
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 143
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4388fa38d90ebad0800000000000000
+      internalID: -2684697503559285941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_25
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 142
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39573afd0d935d510800000000000000
+      internalID: 1573227214103868819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_26
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 143
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73262253d3ffd6fd0800000000000000
+      internalID: -2346939192440626633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_27
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 142
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa168c730ec0a6c0800000000000000
+      internalID: -4134077943556728071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_28
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 143
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f153931e5e469680800000000000000
+      internalID: -8748719060158295567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_29
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e6b562ba7d23dd0800000000000000
+      internalID: -2507704912409039231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_30
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9336cc0e3ffbca80800000000000000
+      internalID: -8445376034235862117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_31
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 141
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcd9d76d6aa19340800000000000000
+      internalID: 4868860059034705104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_32
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f179850e2344ae0800000000000000
+      internalID: -1566070831277727850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_33
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 80
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9879ba5b909ae6560800000000000000
+      internalID: 7308965104436615049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_34
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 83
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec855ceeb4142b550800000000000000
+      internalID: 6175069833462634702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_35
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4847893993dc2f0800000000000000
+      internalID: -951040640224557901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_36
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed586adba4b1f9640800000000000000
+      internalID: 5088816111775286750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_37
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 87
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f85e032aa852ed0800000000000000
+      internalID: -2439391193941569663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_38
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 79
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536cdfb3bcd5ad7e0800000000000000
+      internalID: -1739975178559044043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_39
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 85
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72474ea0852854c80800000000000000
+      internalID: -8339115820355128281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_40
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 81
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250097b74cfd98e10800000000000000
+      internalID: 2200535927925309522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_41
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 87
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687b3d166ff603850800000000000000
+      internalID: 6354702178213672838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_42
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 81
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6b7ae129fb503d0800000000000000
+      internalID: -3240973722522765636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_43
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 89
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03d8c08c74022ac0800000000000000
+      internalID: -3881534996056845556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_44
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 82
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a901938649586ff0800000000000000
+      internalID: -42686037070116440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_45
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 89
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68207e531a8fd9530800000000000000
+      internalID: 3863517426631508614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_46
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023d6bfc609b5c240800000000000000
+      internalID: 4811455215821050656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_47
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 87
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf3c8d41a4dd3a70800000000000000
+      internalID: 8808430235462418379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_48
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066285065f19e05a0800000000000000
+      internalID: -6553139924708088224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_49
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92209f97a007518a0800000000000000
+      internalID: -6335034110528388567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_50
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeca6f05dab906bc0800000000000000
+      internalID: -3791859717555966738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_51
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 81
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde0c9fb9739ae730800000000000000
+      internalID: 4029194967751331551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_52
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa7034f888fe5090800000000000000
+      internalID: -8043718617341068559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_53
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a068c4581d9744f0800000000000000
+      internalID: -844533677281484638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_54
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8fbc3c95ee43040800000000000000
+      internalID: 4626584786520766689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_55
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 81
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6305e0bea5875f650800000000000000
+      internalID: 6266046788441886774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_56
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 80
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e368e96b0955720800000000000000
+      internalID: 2834330654517640784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_57
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 82
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5c276c3a22c8ad0800000000000000
+      internalID: -2698743989897345582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_58
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 77
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40668ebfad9fcb100800000000000000
+      internalID: 125249608584029700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_59
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 16
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a6c13b3b9085cb0800000000000000
+      internalID: -4875135929219781986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_60
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 19
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81717dbdf6427e430800000000000000
+      internalID: 3812055672440690456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_61
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 22
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59bdb9b543d8fba00800000000000000
+      internalID: 774492916945771413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_62
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 26
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722d8eef2aff02c70800000000000000
+      internalID: 8944429935484260903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_63
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 24
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb7bd5332a1f1780800000000000000
+      internalID: -8710214415781495873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_64
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 27
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7b936c8f8529410800000000000000
+      internalID: 1482345052859119523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_65
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 26
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938e09b4d72d1e440800000000000000
+      internalID: 4963479699919530041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_66
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 27
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6defd73322896ab20800000000000000
+      internalID: 3145368662425075414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_67
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 25
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af38671b0b2a7dc30800000000000000
+      internalID: 4384151642043745274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_68
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 24
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba788356805149060800000000000000
+      internalID: 6959210449996384171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_69
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 23
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8654e60155bcdbf00800000000000000
+      internalID: 1134286247375553896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_70
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 19
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491f44c7cea12db90800000000000000
+      internalID: -7218677649721986668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_71
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c498a941a74f19c40800000000000000
+      internalID: 5517459823674427724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_72
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2a0a9608a297da0800000000000000
+      internalID: -5946675101949713755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_73
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f64ec76855cdaf0800000000000000
+      internalID: -370327033241899132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_74
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459cf1c81d24b7a30800000000000000
+      internalID: 4214035344101722452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_75
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 15
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb02234707ba7580800000000000000
+      internalID: -8828542877687477249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_76
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 15
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbaf885bc107df80800000000000000
+      internalID: -8081989033417266221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_77
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 14
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40c8624ab8ab6550800000000000000
+      internalID: 6155198833663459402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_78
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 15
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61322ec7d36ef7210800000000000000
+      internalID: 1333037166487544598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_79
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 14
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d4fa0ef6a31ac90800000000000000
+      internalID: -7160377680357012218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_80
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 16
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fa1ff76a4f98d70800000000000000
+      internalID: 9046030322498645822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_81
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 16
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996181cc561b599d0800000000000000
+      internalID: -2768111345175357799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_82
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 13
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c7a651d0507e0d0800000000000000
+      internalID: -3393738240448365473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teal_83
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 16
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d256f6b2851a6270800000000000000
+      internalID: 8244425719014642385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      teal_0: -9139044131903012357
+      teal_1: -5517215846871222696
+      teal_10: -5002045122499806692
+      teal_11: 4616713994260225683
+      teal_12: 5485826547388512874
+      teal_13: 6093998730789074744
+      teal_14: -2457294900102080759
+      teal_15: 191002478897179724
+      teal_16: 7764425897110605270
+      teal_17: -8843567718340839792
+      teal_18: 2572756345589166257
+      teal_19: -7549175051693525559
+      teal_2: 1164033243434878846
+      teal_20: -943974119112231268
+      teal_21: -8225148349509017967
+      teal_22: 3004759327992008471
+      teal_23: -6491279244509447658
+      teal_24: -2684697503559285941
+      teal_25: 1573227214103868819
+      teal_26: -2346939192440626633
+      teal_27: -4134077943556728071
+      teal_28: -8748719060158295567
+      teal_29: -2507704912409039231
+      teal_3: 2496530523814781177
+      teal_30: -8445376034235862117
+      teal_31: 4868860059034705104
+      teal_32: -1566070831277727850
+      teal_33: 7308965104436615049
+      teal_34: 6175069833462634702
+      teal_35: -951040640224557901
+      teal_36: 5088816111775286750
+      teal_37: -2439391193941569663
+      teal_38: -1739975178559044043
+      teal_39: -8339115820355128281
+      teal_4: 45838868087452969
+      teal_40: 2200535927925309522
+      teal_41: 6354702178213672838
+      teal_42: -3240973722522765636
+      teal_43: -3881534996056845556
+      teal_44: -42686037070116440
+      teal_45: 3863517426631508614
+      teal_46: 4811455215821050656
+      teal_47: 8808430235462418379
+      teal_48: -6553139924708088224
+      teal_49: -6335034110528388567
+      teal_5: -2715169392392800411
+      teal_50: -3791859717555966738
+      teal_51: 4029194967751331551
+      teal_52: -8043718617341068559
+      teal_53: -844533677281484638
+      teal_54: 4626584786520766689
+      teal_55: 6266046788441886774
+      teal_56: 2834330654517640784
+      teal_57: -2698743989897345582
+      teal_58: 125249608584029700
+      teal_59: -4875135929219781986
+      teal_6: 3136885505235288396
+      teal_60: 3812055672440690456
+      teal_61: 774492916945771413
+      teal_62: 8944429935484260903
+      teal_63: -8710214415781495873
+      teal_64: 1482345052859119523
+      teal_65: 4963479699919530041
+      teal_66: 3145368662425075414
+      teal_67: 4384151642043745274
+      teal_68: 6959210449996384171
+      teal_69: 1134286247375553896
+      teal_7: -636135564287395625
+      teal_70: -7218677649721986668
+      teal_71: 5517459823674427724
+      teal_72: -5946675101949713755
+      teal_73: -370327033241899132
+      teal_74: 4214035344101722452
+      teal_75: -8828542877687477249
+      teal_76: -8081989033417266221
+      teal_77: 6155198833663459402
+      teal_78: 1333037166487544598
+      teal_79: -7160377680357012218
+      teal_8: 1400995621797609237
+      teal_80: 9046030322498645822
+      teal_81: -2768111345175357799
+      teal_82: -3393738240448365473
+      teal_83: 8244425719014642385
+      teal_9: 5338837723388149280
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

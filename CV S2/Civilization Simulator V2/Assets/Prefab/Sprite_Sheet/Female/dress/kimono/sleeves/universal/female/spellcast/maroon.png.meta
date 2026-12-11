@@ -1,0 +1,1573 @@
+fileFormatVersion: 2
+guid: 37184da757084e445842c3414905b096
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6389375341162936437
+    second: maroon_0
+  - first:
+      213: 8567820625927567131
+    second: maroon_1
+  - first:
+      213: 4349695704083709109
+    second: maroon_2
+  - first:
+      213: -6388153716857074512
+    second: maroon_3
+  - first:
+      213: 1291910488153282385
+    second: maroon_4
+  - first:
+      213: 4347899532790610396
+    second: maroon_5
+  - first:
+      213: 4469478719000180492
+    second: maroon_6
+  - first:
+      213: 8270893587191093217
+    second: maroon_7
+  - first:
+      213: -7611570951841357727
+    second: maroon_8
+  - first:
+      213: -6918820865749820291
+    second: maroon_9
+  - first:
+      213: -1679413451035367988
+    second: maroon_10
+  - first:
+      213: -3143238124477799447
+    second: maroon_11
+  - first:
+      213: -5522743292978277490
+    second: maroon_12
+  - first:
+      213: -4970442001143993933
+    second: maroon_13
+  - first:
+      213: 12752424129125780
+    second: maroon_14
+  - first:
+      213: -4691547822429767984
+    second: maroon_15
+  - first:
+      213: -78079803377540262
+    second: maroon_16
+  - first:
+      213: 8457410781493023740
+    second: maroon_17
+  - first:
+      213: -9040664885042230461
+    second: maroon_18
+  - first:
+      213: -8321193315147022169
+    second: maroon_19
+  - first:
+      213: 3568242578516225473
+    second: maroon_20
+  - first:
+      213: 780225732747987202
+    second: maroon_21
+  - first:
+      213: 6743165929527220788
+    second: maroon_22
+  - first:
+      213: 4621865058868224818
+    second: maroon_23
+  - first:
+      213: 8203448951905831999
+    second: maroon_24
+  - first:
+      213: -2230246819651749560
+    second: maroon_25
+  - first:
+      213: 7738927211286290436
+    second: maroon_26
+  - first:
+      213: -882273281907737092
+    second: maroon_27
+  - first:
+      213: -7182595777380831338
+    second: maroon_28
+  - first:
+      213: 1326819324109501770
+    second: maroon_29
+  - first:
+      213: -4426871737678488067
+    second: maroon_30
+  - first:
+      213: -326424916827811353
+    second: maroon_31
+  - first:
+      213: 2489830514551441803
+    second: maroon_32
+  - first:
+      213: 3572149097931597117
+    second: maroon_33
+  - first:
+      213: -299858713167585347
+    second: maroon_34
+  - first:
+      213: 4690198498513193981
+    second: maroon_35
+  - first:
+      213: -5902657017964355874
+    second: maroon_36
+  - first:
+      213: -6772862614204375054
+    second: maroon_37
+  - first:
+      213: 7541041926120336179
+    second: maroon_38
+  - first:
+      213: 7460921567537402599
+    second: maroon_39
+  - first:
+      213: -3693864018039063988
+    second: maroon_40
+  - first:
+      213: 545981853890387320
+    second: maroon_41
+  - first:
+      213: -3103633974706716833
+    second: maroon_42
+  - first:
+      213: 784787323788015756
+    second: maroon_43
+  - first:
+      213: 6352808575842823275
+    second: maroon_44
+  - first:
+      213: -8411175891105691205
+    second: maroon_45
+  - first:
+      213: 5090068347358201449
+    second: maroon_46
+  - first:
+      213: -2192904360402538982
+    second: maroon_47
+  - first:
+      213: -2872513483602605566
+    second: maroon_48
+  - first:
+      213: 5007206424162063083
+    second: maroon_49
+  - first:
+      213: -2712957073919418333
+    second: maroon_50
+  - first:
+      213: -847768257265403746
+    second: maroon_51
+  - first:
+      213: 6342763580122980649
+    second: maroon_52
+  - first:
+      213: -787790353110753797
+    second: maroon_53
+  - first:
+      213: 3933632419318455347
+    second: maroon_54
+  - first:
+      213: 4486336282084505521
+    second: maroon_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: maroon_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 208
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57838aa350f9ba850800000000000000
+      internalID: 6389375341162936437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 208
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b177dab077307e670800000000000000
+      internalID: 8567820625927567131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_2
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 207
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcb3fa72393d5c30800000000000000
+      internalID: 4349695704083709109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 207
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc84285a08b857a0800000000000000
+      internalID: -6388153716857074512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_4
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 210
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1575aff7eb9cde110800000000000000
+      internalID: 1291910488153282385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 210
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd93213c697d65c30800000000000000
+      internalID: 4347899532790610396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_6
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 209
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c077c21f637c60e30800000000000000
+      internalID: 4469478719000180492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_7
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 209
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7d49f75ed18c270800000000000000
+      internalID: 8270893587191093217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 212
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16060d01c844e5690800000000000000
+      internalID: -7611570951841357727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_9
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 212
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cdb6084196bff90800000000000000
+      internalID: -6918820865749820291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_10
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 214
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5260c3d5681b8e0800000000000000
+      internalID: -1679413451035367988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_11
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 214
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e329025499f064d0800000000000000
+      internalID: -3143238124477799447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_12
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 209
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83db5c5c364b53b0800000000000000
+      internalID: -5522743292978277490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_13
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 209
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b96121a551750bb0800000000000000
+      internalID: -4970442001143993933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 143
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ddd3e134e4d2000800000000000000
+      internalID: 12752424129125780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_15
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 140
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6f055cc1644eeb0800000000000000
+      internalID: -4691547822429767984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_16
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 145
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53ac8f15da9aeef0800000000000000
+      internalID: -78079803377540262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_17
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 140
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf35376eb42ce5570800000000000000
+      internalID: 8457410781493023740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_18
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 145
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bc5b1cf2b198280800000000000000
+      internalID: -9040664885042230461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_19
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 143
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a08e4774ce258c80800000000000000
+      internalID: -8321193315147022169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_20
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 150
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd22e448b1f48130800000000000000
+      internalID: 3568242578516225473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_21
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 147
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209001d8b2be3da00800000000000000
+      internalID: 780225732747987202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_22
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 147
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a9cf2afa9849d50800000000000000
+      internalID: 6743165929527220788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_23
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 151
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23361a988c9242040800000000000000
+      internalID: 4621865058868224818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_24
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 149
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cc567ab5188d170800000000000000
+      internalID: 8203448951905831999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_25
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 145
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849763975529c01e0800000000000000
+      internalID: -2230246819651749560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_26
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 150
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400e25bcb41366b60800000000000000
+      internalID: 7738927211286290436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_27
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 143
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd3215ef1981c3f0800000000000000
+      internalID: -882273281907737092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_28
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 81
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69faefb023b425c90800000000000000
+      internalID: -7182595777380831338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_29
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 81
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45bbae352fc96210800000000000000
+      internalID: 1326819324109501770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_30
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 81
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd1571fb979092c0800000000000000
+      internalID: -4426871737678488067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_31
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 81
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e154a2844e487bf0800000000000000
+      internalID: -326424916827811353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_32
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 78
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8944ca49a7ad8220800000000000000
+      internalID: 2489830514551441803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_33
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 78
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35e1f2bda2d29130800000000000000
+      internalID: 3572149097931597117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_34
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 80
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf17dec610b6dbf0800000000000000
+      internalID: -299858713167585347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_35
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 80
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb03f54faee61140800000000000000
+      internalID: 4690198498513193981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_36
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 84
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede944d37bc851ea0800000000000000
+      internalID: -5902657017964355874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_37
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 84
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff13d72655f102a0800000000000000
+      internalID: -6772862614204375054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_38
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 86
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33beaba7da927a860800000000000000
+      internalID: 7541041926120336179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_39
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 86
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e21e12d2a48a8760800000000000000
+      internalID: 7460921567537402599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_40
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 80
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a3f2c1f32ccbcc0800000000000000
+      internalID: -3693864018039063988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_41
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 80
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d12f67a97b39700800000000000000
+      internalID: 545981853890387320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_42
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 15
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fb5c0085dade4d0800000000000000
+      internalID: -3103633974706716833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_43
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 12
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c883d9ab9ef14ea00800000000000000
+      internalID: 784787323788015756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_44
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 12
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6caa29bdb5b92850800000000000000
+      internalID: 6352808575842823275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_45
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 17
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9c0536710854b80800000000000000
+      internalID: -8411175891105691205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_46
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 15
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966cebe813e83a640800000000000000
+      internalID: 5090068347358201449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_47
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 22
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e2dcb4a1d3191e0800000000000000
+      internalID: -2192904360402538982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_48
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 17
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ac855b438c228d0800000000000000
+      internalID: -2872513483602605566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_49
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 19
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2db35a6bb2d7540800000000000000
+      internalID: 5007206424162063083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_50
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 19
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32066264ae3a95ad0800000000000000
+      internalID: -2712957073919418333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_51
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 21
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98f7ddf24f1c34f0800000000000000
+      internalID: -847768257265403746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_52
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 23
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921e387eed5060850800000000000000
+      internalID: 6342763580122980649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_53
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 15
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd9a5509d43115f0800000000000000
+      internalID: -787790353110753797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_54
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 22
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cdf6618d1179630800000000000000
+      internalID: 3933632419318455347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maroon_55
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 17
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7f794341ba24e30800000000000000
+      internalID: 4486336282084505521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      maroon_0: 6389375341162936437
+      maroon_1: 8567820625927567131
+      maroon_10: -1679413451035367988
+      maroon_11: -3143238124477799447
+      maroon_12: -5522743292978277490
+      maroon_13: -4970442001143993933
+      maroon_14: 12752424129125780
+      maroon_15: -4691547822429767984
+      maroon_16: -78079803377540262
+      maroon_17: 8457410781493023740
+      maroon_18: -9040664885042230461
+      maroon_19: -8321193315147022169
+      maroon_2: 4349695704083709109
+      maroon_20: 3568242578516225473
+      maroon_21: 780225732747987202
+      maroon_22: 6743165929527220788
+      maroon_23: 4621865058868224818
+      maroon_24: 8203448951905831999
+      maroon_25: -2230246819651749560
+      maroon_26: 7738927211286290436
+      maroon_27: -882273281907737092
+      maroon_28: -7182595777380831338
+      maroon_29: 1326819324109501770
+      maroon_3: -6388153716857074512
+      maroon_30: -4426871737678488067
+      maroon_31: -326424916827811353
+      maroon_32: 2489830514551441803
+      maroon_33: 3572149097931597117
+      maroon_34: -299858713167585347
+      maroon_35: 4690198498513193981
+      maroon_36: -5902657017964355874
+      maroon_37: -6772862614204375054
+      maroon_38: 7541041926120336179
+      maroon_39: 7460921567537402599
+      maroon_4: 1291910488153282385
+      maroon_40: -3693864018039063988
+      maroon_41: 545981853890387320
+      maroon_42: -3103633974706716833
+      maroon_43: 784787323788015756
+      maroon_44: 6352808575842823275
+      maroon_45: -8411175891105691205
+      maroon_46: 5090068347358201449
+      maroon_47: -2192904360402538982
+      maroon_48: -2872513483602605566
+      maroon_49: 5007206424162063083
+      maroon_5: 4347899532790610396
+      maroon_50: -2712957073919418333
+      maroon_51: -847768257265403746
+      maroon_52: 6342763580122980649
+      maroon_53: -787790353110753797
+      maroon_54: 3933632419318455347
+      maroon_55: 4486336282084505521
+      maroon_6: 4469478719000180492
+      maroon_7: 8270893587191093217
+      maroon_8: -7611570951841357727
+      maroon_9: -6918820865749820291
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

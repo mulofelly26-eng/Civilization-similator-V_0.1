@@ -1,7 +1,7 @@
 namespace SimulationCore
 {
     // Represents a compact, discrete POMDP state snapshot used for decision-making and Q-learning.
-    public struct AgentState
+    public struct AgentState : System.IEquatable<AgentState>
     {
         public Species Species { get; }
         public HungerLevel Hunger { get; }
@@ -33,6 +33,42 @@ namespace SimulationCore
             Threat = threat;
             Food = food;
             Social = social;
+        }
+
+        // PATCH: makes this struct a fast, allocation-free dictionary key for the Q-table.
+        public bool Equals(AgentState other)
+        {
+            return Species == other.Species
+                && Hunger == other.Hunger
+                && Energy == other.Energy
+                && Health == other.Health
+                && Maturity == other.Maturity
+                && Terrain == other.Terrain
+                && Threat == other.Threat
+                && Food == other.Food
+                && Social == other.Social;
+        }
+
+        public override bool Equals(object obj)
+        {
+            return obj is AgentState other && Equals(other);
+        }
+
+        public override int GetHashCode()
+        {
+            unchecked
+            {
+                int h = (int)Species;
+                h = h * 31 + (int)Hunger;
+                h = h * 31 + (int)Energy;
+                h = h * 31 + (int)Health;
+                h = h * 31 + (int)Maturity;
+                h = h * 31 + (int)Terrain;
+                h = h * 31 + (int)Threat;
+                h = h * 31 + (int)Food;
+                h = h * 31 + (int)Social;
+                return h;
+            }
         }
 
         public static AgentState Build(

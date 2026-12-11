@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: 876553ab28a18294c9e3741fdbe5ce53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5268909160958845652
+    second: dark_gray_0
+  - first:
+      213: 1024185267087807822
+    second: dark_gray_1
+  - first:
+      213: 2225596858532344137
+    second: dark_gray_2
+  - first:
+      213: -3709402184709393093
+    second: dark_gray_3
+  - first:
+      213: -3240950727871862778
+    second: dark_gray_4
+  - first:
+      213: 1048143737461582835
+    second: dark_gray_5
+  - first:
+      213: 6224023883937455305
+    second: dark_gray_6
+  - first:
+      213: 315645340896531327
+    second: dark_gray_7
+  - first:
+      213: -5700494508975799509
+    second: dark_gray_8
+  - first:
+      213: 8772940933675146141
+    second: dark_gray_9
+  - first:
+      213: -2464067834513093526
+    second: dark_gray_10
+  - first:
+      213: -4392236244031856171
+    second: dark_gray_11
+  - first:
+      213: -5804968645671163384
+    second: dark_gray_12
+  - first:
+      213: -8003525469351255521
+    second: dark_gray_13
+  - first:
+      213: -8311430410912472104
+    second: dark_gray_14
+  - first:
+      213: -8226820018788975349
+    second: dark_gray_15
+  - first:
+      213: -5543938792943586856
+    second: dark_gray_16
+  - first:
+      213: -6354656373556233695
+    second: dark_gray_17
+  - first:
+      213: 3246763339529480816
+    second: dark_gray_18
+  - first:
+      213: 7176589494336783441
+    second: dark_gray_19
+  - first:
+      213: 1547464618514791455
+    second: dark_gray_20
+  - first:
+      213: -2143241681833551197
+    second: dark_gray_21
+  - first:
+      213: 2676978996938815776
+    second: dark_gray_22
+  - first:
+      213: -6846428476123836285
+    second: dark_gray_23
+  - first:
+      213: 3296009826238691101
+    second: dark_gray_24
+  - first:
+      213: -440756182507294083
+    second: dark_gray_25
+  - first:
+      213: 8714003925007194408
+    second: dark_gray_26
+  - first:
+      213: -2719611448133360074
+    second: dark_gray_27
+  - first:
+      213: 5460379762696686850
+    second: dark_gray_28
+  - first:
+      213: 6429165067294102132
+    second: dark_gray_29
+  - first:
+      213: 7664385644073268356
+    second: dark_gray_30
+  - first:
+      213: -4588433981141195304
+    second: dark_gray_31
+  - first:
+      213: 4252856694143434156
+    second: dark_gray_32
+  - first:
+      213: -5675575790395863062
+    second: dark_gray_33
+  - first:
+      213: -572028107782489430
+    second: dark_gray_34
+  - first:
+      213: 5763959091998248764
+    second: dark_gray_35
+  - first:
+      213: 4917718694804854722
+    second: dark_gray_36
+  - first:
+      213: -3694001351096376098
+    second: dark_gray_37
+  - first:
+      213: -1255075279894939812
+    second: dark_gray_38
+  - first:
+      213: -7182013475209198730
+    second: dark_gray_39
+  - first:
+      213: 2744370266087571484
+    second: dark_gray_40
+  - first:
+      213: 2610206918376652342
+    second: dark_gray_41
+  - first:
+      213: 8083017659168191758
+    second: dark_gray_42
+  - first:
+      213: -6658034941636403421
+    second: dark_gray_43
+  - first:
+      213: -3366414136140653599
+    second: dark_gray_44
+  - first:
+      213: 2057075040799857340
+    second: dark_gray_45
+  - first:
+      213: -6764321708138848494
+    second: dark_gray_46
+  - first:
+      213: -894053327770452242
+    second: dark_gray_47
+  - first:
+      213: -8282704552604866761
+    second: dark_gray_48
+  - first:
+      213: -5760913643214195928
+    second: dark_gray_49
+  - first:
+      213: -2163353708427363753
+    second: dark_gray_50
+  - first:
+      213: 1950202986496173026
+    second: dark_gray_51
+  - first:
+      213: -3089840176705711369
+    second: dark_gray_52
+  - first:
+      213: 6442538354816140361
+    second: dark_gray_53
+  - first:
+      213: 8872572929989329930
+    second: dark_gray_54
+  - first:
+      213: 3686071330377880708
+    second: dark_gray_55
+  - first:
+      213: 8283549865324082592
+    second: dark_gray_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dark_gray_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 201
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2e0cc47fcee1940800000000000000
+      internalID: 5268909160958845652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 199
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4515f4f213a63e00800000000000000
+      internalID: 1024185267087807822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 199
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941bb061d88e2ee10800000000000000
+      internalID: 2225596858532344137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_3
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 199
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35b653cd5e858cc0800000000000000
+      internalID: -3709402184709393093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_4
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 199
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60867aafb74d503d0800000000000000
+      internalID: -3240950727871862778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_5
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 199
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fba2f80d21cb8e00800000000000000
+      internalID: 1048143737461582835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 199
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc93a30fbc206650800000000000000
+      internalID: 6224023883937455305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_7
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 199
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f731523e3c5616400800000000000000
+      internalID: 315645340896531327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_8
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 199
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23ce645276c3e0b0800000000000000
+      internalID: -5700494508975799509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_9
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 199
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9bd0335c4fbfb970800000000000000
+      internalID: 8772940933675146141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_10
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 199
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c81651c5fddcdd0800000000000000
+      internalID: -2464067834513093526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_11
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 199
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1a2e83864ab03c0800000000000000
+      internalID: -4392236244031856171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_12
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 199
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a6d76d5cb907fa0800000000000000
+      internalID: -5804968645671163384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 138
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12e6887df3cde090800000000000000
+      internalID: -8003525469351255521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_14
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 138
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3ee2eb31ed7ac80800000000000000
+      internalID: -8311430410912472104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_15
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 138
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0db20dc7c674dd80800000000000000
+      internalID: -8226820018788975349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_16
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 138
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1f6167a09ff03b0800000000000000
+      internalID: -5543938792943586856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_17
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 138
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a328852b9bfc7a0800000000000000
+      internalID: -6354656373556233695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_18
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 139
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a6a622e02de0d20800000000000000
+      internalID: 3246763339529480816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_19
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 138
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1548eb43f1e589360800000000000000
+      internalID: 7176589494336783441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_20
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 138
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c3f092fd2b97510800000000000000
+      internalID: 1547464618514791455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_21
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 138
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa1086bb0da142e0800000000000000
+      internalID: -2143241681833551197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_22
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 138
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02938b7e63a862520800000000000000
+      internalID: 2676978996938815776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_23
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 138
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380158c23999cf0a0800000000000000
+      internalID: -6846428476123836285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_24
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 138
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1777255977cdbd20800000000000000
+      internalID: 3296009826238691101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_25
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 138
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d727815569e12e9f0800000000000000
+      internalID: -440756182507294083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_26
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 73
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829d969a66c5ee870800000000000000
+      internalID: 8714003925007194408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_27
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 73
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636ecea0ccff14ad0800000000000000
+      internalID: -2719611448133360074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_28
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 73
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d844eb67a27cb40800000000000000
+      internalID: 5460379762696686850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_29
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 73
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4725a66c09bf83950800000000000000
+      internalID: 6429165067294102132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_30
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 90
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4843798b22e5d5a60800000000000000
+      internalID: 7664385644073268356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_31
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 73
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d56fbeca9b9250c0800000000000000
+      internalID: -4588433981141195304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_32
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 73
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadbf0771ae250b30800000000000000
+      internalID: 4252856694143434156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 90
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefc5ad93ed4c31b0800000000000000
+      internalID: -5675575790395863062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_34
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 73
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaaf51a777fbf08f0800000000000000
+      internalID: -572028107782489430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_35
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 92
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f40726142bdff40800000000000000
+      internalID: 5763959091998248764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_36
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 73
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c71425091f3f3440800000000000000
+      internalID: 4917718694804854722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_37
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 92
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed46614c7554cbcc0800000000000000
+      internalID: -3694001351096376098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_38
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 73
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57fc7fbea3159ee0800000000000000
+      internalID: -1255075279894939812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_39
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 91
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6734616dbcc545c90800000000000000
+      internalID: -7182013475209198730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_40
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 73
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c104b4a7736f51620800000000000000
+      internalID: 2744370266087571484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_41
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 73
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e7b10ec51593420800000000000000
+      internalID: 2610206918376652342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_42
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 73
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05fdef3cb5ac2070800000000000000
+      internalID: 8083017659168191758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_43
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 73
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f9f911f78e993a0800000000000000
+      internalID: -6658034941636403421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_44
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 10
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb9b70ed281841d0800000000000000
+      internalID: -3366414136140653599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_45
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 10
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba923bc9d23c8c10800000000000000
+      internalID: 2057075040799857340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_46
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 10
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f9befce3d4022a0800000000000000
+      internalID: -6764321708138848494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_47
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 10
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee7cfb3c3fa793f0800000000000000
+      internalID: -894053327770452242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_48
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 10
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737e972d71ced0d80800000000000000
+      internalID: -8282704552604866761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_49
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 11
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823348a609f1d00b0800000000000000
+      internalID: -5760913643214195928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_50
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 10
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ab9ad93493af1e0800000000000000
+      internalID: -2163353708427363753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_51
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 10
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3a20a9843801b10800000000000000
+      internalID: 1950202986496173026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_52
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 10
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2d9bedabeae15d0800000000000000
+      internalID: -3089840176705711369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_53
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 10
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94445aaef7e786950800000000000000
+      internalID: 6442538354816140361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_54
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 10
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04c2c72216b12b70800000000000000
+      internalID: 8872572929989329930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_55
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 10
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484dce7685e872330800000000000000
+      internalID: 3686071330377880708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_gray_56
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 10
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a570e1e6b415f270800000000000000
+      internalID: 8283549865324082592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dark_gray_0: 5268909160958845652
+      dark_gray_1: 1024185267087807822
+      dark_gray_10: -2464067834513093526
+      dark_gray_11: -4392236244031856171
+      dark_gray_12: -5804968645671163384
+      dark_gray_13: -8003525469351255521
+      dark_gray_14: -8311430410912472104
+      dark_gray_15: -8226820018788975349
+      dark_gray_16: -5543938792943586856
+      dark_gray_17: -6354656373556233695
+      dark_gray_18: 3246763339529480816
+      dark_gray_19: 7176589494336783441
+      dark_gray_2: 2225596858532344137
+      dark_gray_20: 1547464618514791455
+      dark_gray_21: -2143241681833551197
+      dark_gray_22: 2676978996938815776
+      dark_gray_23: -6846428476123836285
+      dark_gray_24: 3296009826238691101
+      dark_gray_25: -440756182507294083
+      dark_gray_26: 8714003925007194408
+      dark_gray_27: -2719611448133360074
+      dark_gray_28: 5460379762696686850
+      dark_gray_29: 6429165067294102132
+      dark_gray_3: -3709402184709393093
+      dark_gray_30: 7664385644073268356
+      dark_gray_31: -4588433981141195304
+      dark_gray_32: 4252856694143434156
+      dark_gray_33: -5675575790395863062
+      dark_gray_34: -572028107782489430
+      dark_gray_35: 5763959091998248764
+      dark_gray_36: 4917718694804854722
+      dark_gray_37: -3694001351096376098
+      dark_gray_38: -1255075279894939812
+      dark_gray_39: -7182013475209198730
+      dark_gray_4: -3240950727871862778
+      dark_gray_40: 2744370266087571484
+      dark_gray_41: 2610206918376652342
+      dark_gray_42: 8083017659168191758
+      dark_gray_43: -6658034941636403421
+      dark_gray_44: -3366414136140653599
+      dark_gray_45: 2057075040799857340
+      dark_gray_46: -6764321708138848494
+      dark_gray_47: -894053327770452242
+      dark_gray_48: -8282704552604866761
+      dark_gray_49: -5760913643214195928
+      dark_gray_5: 1048143737461582835
+      dark_gray_50: -2163353708427363753
+      dark_gray_51: 1950202986496173026
+      dark_gray_52: -3089840176705711369
+      dark_gray_53: 6442538354816140361
+      dark_gray_54: 8872572929989329930
+      dark_gray_55: 3686071330377880708
+      dark_gray_56: 8283549865324082592
+      dark_gray_6: 6224023883937455305
+      dark_gray_7: 315645340896531327
+      dark_gray_8: -5700494508975799509
+      dark_gray_9: 8772940933675146141
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

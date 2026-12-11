@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 2100000, guid: 33ab377b49aa14f6fae6e5bac230a5d4, type: 2}
+  m_SkyboxMaterial: {fileID: 2100000, guid: f8a60d169ab8a46b09c9b01a3e51601f, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -148,8 +148,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 205600f104fd2af4a86293c2ab346ad5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  daySkybox: {fileID: 2100000, guid: 12ccb828343c3405fb94289774b51aad, type: 2}
-  nightSkybox: {fileID: 2100000, guid: 8202c457dff32486ba5ae1f2f548d983, type: 2}
+  daySkybox: {fileID: 2100000, guid: fa95802f80bd745cfb5e9c89f7e22341, type: 2}
+  nightSkybox: {fileID: 2100000, guid: f8a60d169ab8a46b09c9b01a3e51601f, type: 2}
   sunLight: {fileID: 0}
   startYear: 1400
   startMonth: 1
@@ -191,6 +191,37 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 339.35913, y: 23.8342, z: 157.05019}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &824275304
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 824275305}
+  m_Layer: 0
+  m_Name: Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &824275305
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 824275304}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 654.0924, y: 11.478435, z: 91.61269}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -293,6 +324,155 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!1 &1764168358
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1764168360}
+  - component: {fileID: 1764168359}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1764168359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764168358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49eff8e63eb32684f942097157b541b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.NPC.NPCAutoSystem
+  spriteSheetResourcesPath: Female_&_male/Sprite_Sheet
+  autoSpawnOnStart: 1
+  factions:
+  - factionName: DefaultFaction
+    spawnPoint: {fileID: 824275305}
+    femaleChance: 0.45
+    maleChance: 0.45
+    initialCount: 2
+  walkSpeed: 3
+  runSpeed: 5.5
+  frameRate: 10
+  faceCameraYaw: 1
+  autoCycleActions: 1
+  actionCycleInterval: 2.5
+--- !u!4 &1764168360
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764168358}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 44.99557, y: -0.09961, z: 75.98511}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1970017684
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1970017686}
+  - component: {fileID: 1970017685}
+  m_Layer: 0
+  m_Name: Simulation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1970017685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1970017684}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e92824cdb69269b4a9e69a40a5edd7c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimulationUnity.SimulationManager
+  world: {fileID: 0}
+  dayNight: {fileID: 0}
+  humanPrefab: {fileID: 0}
+  rabbitPrefab: {fileID: 0}
+  wolfPrefab: {fileID: 0}
+  humansPerHouse: 2
+  rabbitsPerRegion: 24
+  wolvesPerRegion: 4
+  maxHumansPerRegion: 75
+  maxRabbitsPerRegion: 150
+  maxWolvesPerRegion: 200
+  decisionInterval: 0.4
+  maxBrainStepsPerFrame: 120
+  alpha: 0.1
+  gamma: 0.9
+  startEpsilon: 0.3
+  minEpsilon: 0.05
+  epsilonDecayPerStep: 0.00002
+  loadSavedBrains: 1
+  saveBrains: 1
+  saveEverySeconds: 120
+  threatMemorySeconds: 6
+  foodMemorySeconds: 8
+  packRadius: 15
+  closeSenseRadius: 3
+  useLineOfSight: 1
+  rabbitNightVision: 0.7
+  wolfNightVision: 1
+  humanNightVision: 0.5
+  corneredDistance: 3
+  attackRange: 2
+  mateRange: 2.5
+  mateAttemptCooldown: 5
+  shelterRadius: 12
+  restSpotRadius: 4
+  exploreRadius: 40
+  patrolRadius: 35
+  exploreRepickSeconds: 30
+  fleeReplanSeconds: 1.5
+  biteSeconds: 1.5
+  wolfPounceDistance: 14
+  humanPounceDistance: 7
+  speedMultiplier: 1
+  exploreCellTiles: 8
+  foodRegrowPerSecond: 0.01
+  coldSeasonFoodFactor: 0.5
+  showHud: 1
+--- !u!4 &1970017686
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1970017684}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 509.39206, y: -0, z: 651.3713}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2014212114
 GameObject:
   m_ObjectHideFlags: 0
@@ -302,9 +482,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2014212117}
-  - component: {fileID: 2014212116}
-  - component: {fileID: 2014212115}
   - component: {fileID: 2014212118}
+  - component: {fileID: 2014212120}
+  - component: {fileID: 2014212119}
   m_Layer: 0
   m_Name: World3d
   m_TagString: Untagged
@@ -312,71 +492,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &2014212115
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2014212114}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 00777cfbc39a9314d9468bf60b69c4b4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  treePrefab: {fileID: 0}
-  housePrefab: {fileID: 0}
-  animalPrefab: {fileID: 0}
-  agentPrefab: {fileID: 0}
-  forestDensity: 0.35
-  grassDensity: 0.03
-  villagesPerRegion: 2
-  housesPerVillage: 6
-  agentsPerHouse: 2
-  villageRadius: 8
-  maxBuildSlope: 12
-  deerPerRegion: 12
-  sheepPerRegion: 12
---- !u!114 &2014212116
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2014212114}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fb73593fcd1df1948ab06e963b0a93b8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  settings:
-    width: 256
-    height: 256
-    randomSeed: 1
-    seed: 12345
-    noiseScale: 0.02
-    octaves: 4
-    persistence: 0.5
-    lacunarity: 2
-    plateauLevel: 0.44
-    plateauBand: 0.14
-    flattenStrength: 0.75
-    channelWidth: 12
-    channelWarp: 14
-    channelWarpScale: 0.012
-    islandFalloff: 0.8
-    minLandSize: 400
-    seaLevel: 0.32
-    deepWaterDepth: 0.12
-    sandMax: 0.37
-    grassMax: 0.65
-    forestMax: 0.82
-  cellSize: 2
-  heightScale: 30
-  chunkSize: 64
-  terrainMaterial: {fileID: 0}
-  waterMaterial: {fileID: 0}
-  navVoxelSize: 0.4
 --- !u!4 &2014212117
 Transform:
   m_ObjectHideFlags: 0
@@ -401,9 +516,79 @@ MonoBehaviour:
   m_GameObject: {fileID: 2014212114}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7af45a8157794614c8cf5587abf9a775, type: 3}
+  m_Script: {fileID: 11500000, guid: d8fddc54817337742bfe632e610483b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!114 &2014212119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014212114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00777cfbc39a9314d9468bf60b69c4b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldPopulator
+  treePrefab: {fileID: 0}
+  housePrefab: {fileID: 0}
+  animalPrefab: {fileID: 0}
+  agentPrefab: {fileID: 0}
+  forestDensity: 0.2
+  grassDensity: 0.03
+  spawnWalkers: 0
+  villagesPerRegion: 2
+  housesPerVillage: 6
+  agentsPerHouse: 2
+  villageRadius: 8
+  maxBuildSlope: 12
+  deerPerRegion: 12
+  sheepPerRegion: 12
+--- !u!114 &2014212120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014212114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb73593fcd1df1948ab06e963b0a93b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  settings:
+    width: 256
+    height: 256
+    randomSeed: 0
+    seed: 1
+    noiseScale: 0.02
+    octaves: 4
+    persistence: 0.5
+    lacunarity: 2
+    channelWidth: 12
+    channelWarp: 14
+    channelWarpScale: 0.012
+    islandFalloff: 0.8
+    minLandSize: 400
+    equalizeRegions: 1
+    seaLevel: 0.32
+    deepWaterDepth: 0.12
+    beachWidth: 2
+    mountainFraction: 0.1
+    forestFraction: 0.3
+    moistureScale: 0.05
+    mountainRelief: 0.2
+    peakPopulationPerRegion: 250
+    tilesPerLivingThing: 50
+    autoGrowForPopulation: 1
+    maxMapSize: 768
+  cellSize: 2
+  heightScale: 30
+  chunkSize: 64
+  terrainMaterial: {fileID: 0}
+  waterMaterial: {fileID: 0}
+  navVoxelSize: 0.4
 --- !u!1 &2022756739
 GameObject:
   m_ObjectHideFlags: 0
@@ -520,3 +705,6 @@ SceneRoots:
   - {fileID: 1372836603}
   - {fileID: 2014212117}
   - {fileID: 2761828}
+  - {fileID: 1764168360}
+  - {fileID: 824275305}
+  - {fileID: 1970017686}
