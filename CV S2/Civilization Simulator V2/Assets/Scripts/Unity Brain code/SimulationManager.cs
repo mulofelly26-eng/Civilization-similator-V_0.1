@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.IO;
 using System.Text;
 using SimulationCore;
 using UnityEngine;
@@ -47,8 +48,8 @@ namespace SimulationUnity
         [Tooltip("Chance to try a random action. Higher = more curiosity, lower = uses what it learned.")]
         [Range(0f, 1f)] public float startEpsilon = 0.30f;
         [Range(0f, 0.5f)] public float minEpsilon = 0.05f;
-        [Tooltip("Curiosity lost after EVERY learning update of any animal of the species. Keep it tiny.")]
-        public float epsilonDecayPerStep = 0.00002f;
+        [Tooltip("Curiosity lost after EVERY learning update of any animal of the species. With 100+ animals sharing one brain this must be tiny (0.0000005 = curiosity fades over about an hour of game time).")]
+        public float epsilonDecayPerUpdate = 0.0000005f;
         public bool loadSavedBrains = true;
         public bool saveBrains = true;
         [Tooltip("Real seconds between automatic saves.")]
@@ -90,6 +91,16 @@ namespace SimulationUnity
         public float foodRegrowPerSecond = 0.01f;
         [Tooltip("Plants regrow this much slower in the cold season.")]
         public float coldSeasonFoodFactor = 0.5f;
+
+        [Header("Keep every species alive (so the food chain can never collapse)")]
+        [Tooltip("If a species drops below its minimum in a region and stays there, a few newcomers arrive.")]
+        public bool keepSpeciesAlive = true;
+        public int minRabbitsPerRegion = 8;
+        public int minWolvesPerRegion = 2;
+        [Tooltip("Game seconds a species may stay below its minimum before newcomers arrive.")]
+        public float respawnDelaySeconds = 90f;
+        [Tooltip("Wolf dens are placed at least this far (metres) from the villages.")]
+        public float denMinDistanceFromVillage = 60f;
 
         [Header("Display")]
         public bool showHud = true;
@@ -165,11 +176,11 @@ namespace SimulationUnity
                 case Species.Rabbit:
                     return terrain == TerrainType.Grass ? 20f : terrain == TerrainType.Forest ? 10f
                          : terrain == TerrainType.Sand ? -10f : -20f;
-                case Species.Wolf:
-                    return terrain == TerrainType.Forest ? 20f : terrain == TerrainType.Mountain ? 10f
-                         : terrain == TerrainType.Grass ? 5f : -10f;
-                default:
-                    return terrain == TerrainType.Grass ? 15f : terrain == TerrainType.Forest ? 10f
+                case Species.Wolf: // rabbits live on grass and in forests, so that is where wolves roam
+                    return terrain == TerrainType.Grass ? 15f : terrain == TerrainType.Forest ? 15f
+                         : terrain == TerrainType.Mountain ? 0f : -10f;
+                default: // humans find their plant food (berries, nuts) in forests
+                    return terrain == TerrainType.Forest ? 20f : terrain == TerrainType.Grass ? 10f
                          : terrain == TerrainType.Sand ? 0f : -20f;
             }
         }
@@ -281,6 +292,8 @@ namespace SimulationUnity
         private string _hudText = "";
         private int _hudLines;
         private GUIStyle _hudStyle;
+        private readonly float[,] _belowSince = new float[5, 3];  // when a species fell below its minimum (-1 = fine)
+        private float _nextBalanceCheck;
 
         // ============================================================ UNITY EVENTS
 
@@ -362,6 +375,12 @@ namespace SimulationUnity
             ProcessDeaths();
             ProcessBirths();
 
+            if (keepSpeciesAlive && Now >= _nextBalanceCheck)
+            {
+                _nextBalanceCheck = Now + 5f;
+                BalanceSpecies();
+            }
+
             if (saveBrains && Time.unscaledTime >= _nextSaveAt)
             {
                 _nextSaveAt = Time.unscaledTime + saveEverySeconds;
@@ -393,7 +412,22 @@ namespace SimulationUnity
             _ready = true;
             _nextSaveAt = Time.unscaledTime + saveEverySeconds;
             _nextHudAt = 0f;
-            Debug.Log("SimulationManager: spawned " + _agents.Count + " animals.");
+
+            var report = new StringBuilder();
+            report.AppendLine("SimulationManager: spawned " + _agents.Count + " animals.");
+            for (int r = 1; r <= 4; r++)
+            {
+                report.AppendLine("  Region " + r + ": humans " + _counts[r, (int)Species.Human]
+                                  + ", rabbits " + _counts[r, (int)Species.Rabbit]
+                                  + ", wolves " + _counts[r, (int)Species.Wolf]
+                                  + (_hasDen[r] ? "" : "   (NO DEN FOUND)"));
+            }
+            Debug.Log(report.ToString());
+            for (int r = 1; r <= 4; r++)
+            {
+                if (wolvesPerRegion > 0 && _counts[r, (int)Species.Wolf] == 0)
+                    Debug.LogWarning("SimulationManager: no wolves could be placed in region " + r + ".");
+            }
         }
 
         private void ClearAgents()
@@ -409,6 +443,10 @@ namespace SimulationUnity
             _tracker = new PopulationTracker();
             _pregnancies = 0;
             _cursor = 0;
+            _nextBalanceCheck = 0f;
+            for (int r = 0; r < 5; r++)
+                for (int s = 0; s < 3; s++)
+                    _belowSince[r, s] = -1f;
         }
 
         private void BuildTileLists()
@@ -430,29 +468,50 @@ namespace SimulationUnity
         }
 
         // One wolf den per region: in the mountains or forest, away from the villages.
+        // If that is impossible the search relaxes step by step, so every region always gets a den.
         private void FindDens()
         {
             for (int r = 1; r <= 4; r++)
             {
                 _hasDen[r] = false;
 
-                for (int attempt = 0; attempt < 120 && !_hasDen[r]; attempt++)
+                for (int attempt = 0; attempt < 240 && !_hasDen[r]; attempt++)
                 {
-                    TerrainType t = Random.value < 0.6f ? TerrainType.Mountain : TerrainType.Forest;
+                    bool strict = attempt < 140;   // first: mountains/forest far from villages, later: anything walkable
+                    float roll = Random.value;
+                    TerrainType t = strict
+                        ? (roll < 0.6f ? TerrainType.Mountain : TerrainType.Forest)
+                        : (roll < 0.5f ? TerrainType.Forest : TerrainType.Grass);
+
                     List<Vector2Int> list = _tilesByRegion[r, (int)t];
                     if (list.Count == 0) continue;
 
                     Vector2Int tile = list[Random.Range(0, list.Count)];
                     Vector3 p = TileCenter(tile.x, tile.y);
-                    if (attempt < 100 && DistanceToNearestHouse(p, r) < 45f) continue;
+                    if (strict && DistanceToNearestHouse(p, r) < denMinDistanceFromVillage) continue;
 
                     NavMeshHit hit;
-                    if (!NavMesh.SamplePosition(p, out hit, 4f, NavMesh.AllAreas)) continue;
+                    if (!NavMesh.SamplePosition(p, out hit, 8f, NavMesh.AllAreas)) continue;
 
                     _dens[r] = hit.position;
                     _hasDen[r] = true;
                 }
+
+                if (_hasDen[r]) CreateDenMarker(r);
+                else Debug.LogWarning("SimulationManager: no wolf den could be placed in region " + r + ".");
             }
+        }
+
+        // A dark stone pillar so you can SEE where each wolf pack lives.
+        private void CreateDenMarker(int regionId)
+        {
+            GameObject marker = GameObject.CreatePrimitive(PrimitiveType.Cylinder);
+            marker.name = "WolfDen_R" + regionId;
+            marker.transform.SetParent(_agentsRoot, false);
+            marker.transform.position = _dens[regionId] + new Vector3(0f, 1.2f, 0f);
+            marker.transform.localScale = new Vector3(1.2f, 1.2f, 1.2f);
+            marker.GetComponent<MeshRenderer>().sharedMaterial = World3D.MakeMaterial(new Color(0.25f, 0.20f, 0.20f), 0.05f);
+            Destroy(marker.GetComponent<Collider>());
         }
 
         private float DistanceToNearestHouse(Vector3 p, int regionId)
@@ -662,6 +721,91 @@ namespace SimulationUnity
             _birthQueue.Clear();
         }
 
+        // ============================================================ KEEPING THE FOOD CHAIN ALIVE
+
+        private void BalanceSpecies()
+        {
+            for (int r = 1; r <= 4; r++)
+            {
+                CheckMinimum(r, Species.Rabbit, minRabbitsPerRegion);
+                CheckMinimum(r, Species.Wolf, minWolvesPerRegion);
+            }
+        }
+
+        // If a species stays below its minimum for 'respawnDelaySeconds', a few newcomers arrive
+        // (they "migrate in"), so wolves and rabbits can never disappear for good.
+        private void CheckMinimum(int regionId, Species species, int minimum)
+        {
+            int s = (int)species;
+            if (minimum <= 0 || _counts[regionId, s] >= minimum)
+            {
+                _belowSince[regionId, s] = -1f;
+                return;
+            }
+
+            if (_belowSince[regionId, s] < 0f)
+            {
+                _belowSince[regionId, s] = Now;
+                return;
+            }
+            if (Now - _belowSince[regionId, s] < respawnDelaySeconds) return;
+
+            int missing = minimum - _counts[regionId, s];
+            int arrived = 0;
+            for (int i = 0; i < missing; i++)
+            {
+                if (SpawnNewcomer(regionId, species, i)) arrived++;
+            }
+
+            _belowSince[regionId, s] = -1f;
+            if (arrived > 0)
+                Debug.Log("SimulationManager: " + arrived + " " + species + "(s) migrated into region " + regionId + ".");
+        }
+
+        private bool SpawnNewcomer(int regionId, Species species, int index)
+        {
+            Vector3 pos;
+            if (species == Species.Wolf && _hasDen[regionId])
+            {
+                Vector3 near = _dens[regionId] + new Vector3(Random.Range(-6f, 6f), 0f, Random.Range(-6f, 6f));
+                NavMeshHit hit;
+                if (!NavMesh.SamplePosition(near, out hit, 6f, NavMesh.AllAreas)) return false;
+                pos = hit.position;
+            }
+            else if (!TryRandomSpawnPoint(regionId, TerrainType.Grass, TerrainType.Forest, out pos))
+            {
+                return false;
+            }
+
+            Vector3 home = species == Species.Wolf ? DenOf(regionId) : pos;
+            Gender gender = (index % 2 == 0) ? Gender.Female : Gender.Male;
+            SpawnAgent(species, pos, regionId, gender, -1f, RandomAdultAge(species), home, home);
+            return true;
+        }
+
+        // Puts the camera next to a random living animal of the species.
+        public void FocusOn(Species species)
+        {
+            var candidates = new List<AgentBody>();
+            for (int i = 0; i < _agents.Count; i++)
+            {
+                if (_agents[i] != null && _agents[i].IsAlive && _agents[i].species == species) candidates.Add(_agents[i]);
+            }
+
+            if (candidates.Count == 0)
+            {
+                Debug.Log("SimulationManager: no living " + species + " right now.");
+                return;
+            }
+
+            Camera cam = Camera.main;
+            if (cam == null) return;
+
+            Vector3 p = candidates[Random.Range(0, candidates.Count)].transform.position;
+            cam.transform.position = p + new Vector3(0f, 18f, -22f);
+            cam.transform.LookAt(p);
+        }
+
         // ============================================================ SAVING
 
         private void SaveAll()
@@ -671,6 +815,14 @@ namespace SimulationUnity
             {
                 if (_hubs[i] != null) _hubs[i].Save();
             }
+        }
+
+        [ContextMenu("Open folder with saved brains")]
+        public void OpenSavedBrainsFolder()
+        {
+            string dir = Path.Combine(Application.persistentDataPath, "SimBrain");
+            Directory.CreateDirectory(dir);
+            Application.OpenURL("file://" + dir);
         }
 
         [ContextMenu("Save learned brains now")]
@@ -754,6 +906,12 @@ namespace SimulationUnity
             float height = 18f * _hudLines + 8f;
             GUI.Box(new Rect(10f, 78f, 470f, height), GUIContent.none);
             GUI.Label(new Rect(16f, 82f, 460f, height), _hudText, _hudStyle);
+
+            // Jump the camera to a living animal of that species (handy to check that a species exists).
+            float buttonY = 78f + height + 6f;
+            if (GUI.Button(new Rect(10f, buttonY, 150f, 26f), "Find a human")) FocusOn(Species.Human);
+            if (GUI.Button(new Rect(165f, buttonY, 150f, 26f), "Find a rabbit")) FocusOn(Species.Rabbit);
+            if (GUI.Button(new Rect(320f, buttonY, 150f, 26f), "Find a wolf")) FocusOn(Species.Wolf);
         }
 
         // ============================================================ SMALL HELPERS

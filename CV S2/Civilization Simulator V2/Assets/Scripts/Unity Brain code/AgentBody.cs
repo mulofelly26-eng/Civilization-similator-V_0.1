@@ -99,7 +99,7 @@ namespace SimulationUnity
             _rng = new System.Random(rngSeed);
 
             // The brain itself is plain C#. All animals of a species share ONE Q-table (hub.QTable).
-            Brain = new AgentBrainController(species, vitals, skills, Belief, hub.QTable, sim.epsilonDecayPerStep);
+            Brain = new AgentBrainController(species, vitals, skills, Belief, hub.QTable, sim.epsilonDecayPerUpdate);
 
             _model = transform.Find("Model");
             IsAlive = true;

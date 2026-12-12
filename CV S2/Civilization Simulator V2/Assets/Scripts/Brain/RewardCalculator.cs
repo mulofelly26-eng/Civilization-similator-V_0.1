@@ -52,9 +52,43 @@ namespace SimulationCore
                 action == AgentAction.SleepAtCamp ||
                 action == AgentAction.HideInForest;
 
-            if (isRestingAction && currentState.Energy == EnergyLevel.Rested && IsPreferredRestTerrain(currentState.Species, currentState.Terrain))
+            // PATCH: the +10 is now paid ONCE, when resting actually brings the animal back to "Rested".
+            // Before, it was paid on every tick spent resting while already rested, which was worth far more
+            // than eating or hunting, so every animal learned to do nothing but rest.
+            if (isRestingAction &&
+                previousState.Energy != EnergyLevel.Rested &&
+                currentState.Energy == EnergyLevel.Rested &&
+                IsPreferredRestTerrain(currentState.Species, currentState.Terrain))
             {
                 reward += 10f;
+            }
+
+            // PATCH: a bite that moves the animal to a better hunger level is rewarded,
+            // even when it is not full yet (before, only reaching "Satisfied" paid).
+            if (ateFood && (int)currentState.Hunger < (int)previousState.Hunger)
+            {
+                reward += 6f;
+            }
+
+            // PATCH: gentle guidance while not full, so useful behaviour is noticed long before the first meal.
+            if (previousState.Hunger != HungerLevel.Satisfied)
+            {
+                bool plantAction = action == AgentAction.Graze || action == AgentAction.ForagePlants;
+                bool preyAction = action == AgentAction.HuntRabbit || action == AgentAction.StalkAndHuntRabbit;
+                bool searchAction = action == AgentAction.Explore || action == AgentAction.Patrol;
+
+                // going for food that is in sight
+                if ((previousState.Food == FoodStatus.PlantFoodVisible && plantAction) ||
+                    (previousState.Food == FoodStatus.PreyVisible && preyAction))
+                {
+                    reward += 1.5f * deltaSeconds;
+                }
+
+                // looking around when no food is known
+                if (previousState.Food == FoodStatus.None && searchAction)
+                {
+                    reward += 0.75f * deltaSeconds;
+                }
             }
 
             if (reproduced)

@@ -1,13 +1,11 @@
 namespace SimulationCore
 {
-    // Hard survival rules that always override learned behaviour (spec section 12).
-    // Order matters: threat first, then hunger, then rest. First match wins.
     public static class TacticalRules
     {
         public static bool TryGetAction(AgentState state, Vitals vitals, out AgentAction action)
         {
             if (TryThreatRule(state, out action)) return true;
-            if (TryHungerRule(state, out action)) return true;
+            if (TryHungerRule(state, vitals, out action)) return true;
             if (TryRestRule(state, vitals, out action)) return true;
 
             action = default;
@@ -76,24 +74,40 @@ namespace SimulationCore
             return false;
         }
 
-        private static bool TryHungerRule(AgentState state, out AgentAction action)
+        private static bool TryHungerRule(AgentState state, Vitals vitals, out AgentAction action)
         {
             if (state.Hunger == HungerLevel.Starving)
             {
+                // PATCH: a starving animal that still has strength must go and LOOK for food.
+                // Before, it only acted when food was already in sight, otherwise it fell back to the
+                // learned habit (which was resting) and starved without trying anything.
+                bool hasStrengthToSearch = vitals.Energy >= SpeciesTuning.GetTuning(state.Species).RestBelowEnergy;
+                bool foodKnown = state.Food == FoodStatus.FoodBelievedNearby;
+
                 switch (state.Species)
                 {
                     case Species.Rabbit:
-                        if (state.Food == FoodStatus.PlantFoodVisible)
+                        if (state.Food == FoodStatus.PlantFoodVisible || foodKnown)
                         {
                             action = AgentAction.Graze;
+                            return true;
+                        }
+                        if (hasStrengthToSearch)
+                        {
+                            action = AgentAction.Explore;
                             return true;
                         }
                         break;
 
                     case Species.Wolf:
-                        if (state.Food == FoodStatus.PreyVisible)
+                        if (state.Food == FoodStatus.PreyVisible || foodKnown)
                         {
                             action = AgentAction.StalkAndHuntRabbit;
+                            return true;
+                        }
+                        if (hasStrengthToSearch)
+                        {
+                            action = AgentAction.Explore;
                             return true;
                         }
                         break;
@@ -107,6 +121,16 @@ namespace SimulationCore
                         if (state.Food == FoodStatus.PreyVisible)
                         {
                             action = AgentAction.HuntRabbit;
+                            return true;
+                        }
+                        if (foodKnown)
+                        {
+                            action = AgentAction.ForagePlants;
+                            return true;
+                        }
+                        if (hasStrengthToSearch)
+                        {
+                            action = AgentAction.Explore;
                             return true;
                         }
                         break;

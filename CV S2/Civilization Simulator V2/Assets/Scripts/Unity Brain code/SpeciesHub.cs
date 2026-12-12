@@ -30,7 +30,7 @@ namespace SimulationUnity
 
         public string SavePath
         {
-            get { return Path.Combine(Application.persistentDataPath, "SimBrain", Species + ".qtable"); }
+            get { return Path.Combine(Application.persistentDataPath, "SimBrain", Species + ".v2.qtable"); }
         }
 
         public bool TryLoad()
