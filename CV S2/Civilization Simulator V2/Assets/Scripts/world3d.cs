@@ -33,6 +33,7 @@ public class World3D : MonoBehaviour
     [Header("Optional materials (simple ones are created if empty)")]
     public Material terrainMaterial;
     public Material waterMaterial;
+    public GameObject waterPrefab;
 
     [Header("Navigation")]
     [Tooltip("Smaller = more precise NavMesh but slower to bake.")]
@@ -260,6 +261,7 @@ public class World3D : MonoBehaviour
         water.transform.localScale = new Vector3(size / 10f, 1f, size / 10f);
         water.GetComponent<MeshRenderer>().sharedMaterial =
             waterMaterial != null ? waterMaterial : MakeMaterial(new Color(0.12f, 0.38f, 0.62f), 0.8f);
+        
     }
 
     void BuildNavMesh(GameObject terrainRoot)

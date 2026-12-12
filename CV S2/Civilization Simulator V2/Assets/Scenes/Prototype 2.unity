@@ -428,7 +428,7 @@ MonoBehaviour:
   gamma: 0.9
   startEpsilon: 0.3
   minEpsilon: 0.05
-  epsilonDecayPerStep: 0.00002
+  epsilonDecayPerUpdate: 0.0000005
   loadSavedBrains: 1
   saveBrains: 1
   saveEverySeconds: 120
@@ -457,6 +457,11 @@ MonoBehaviour:
   exploreCellTiles: 8
   foodRegrowPerSecond: 0.01
   coldSeasonFoodFactor: 0.5
+  keepSpeciesAlive: 1
+  minRabbitsPerRegion: 8
+  minWolvesPerRegion: 2
+  respawnDelaySeconds: 90
+  denMinDistanceFromVillage: 60
   showHud: 1
 --- !u!4 &1970017686
 Transform:
@@ -560,7 +565,7 @@ MonoBehaviour:
   settings:
     width: 256
     height: 256
-    randomSeed: 0
+    randomSeed: 1
     seed: 1
     noiseScale: 0.02
     octaves: 4
@@ -587,7 +592,8 @@ MonoBehaviour:
   heightScale: 30
   chunkSize: 64
   terrainMaterial: {fileID: 0}
-  waterMaterial: {fileID: 0}
+  waterMaterial: {fileID: 2100000, guid: 1841d119a29ea4b4e90145a3e2f078ea, type: 2}
+  waterPrefab: {fileID: 5383306806714571594, guid: 601402918c3d04d4d9f6173f9a8fd5f7, type: 3}
   navVoxelSize: 0.4
 --- !u!1 &2022756739
 GameObject:
