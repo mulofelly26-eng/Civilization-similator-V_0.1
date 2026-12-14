@@ -35,7 +35,7 @@ namespace SimulationUnity
             float range = b.Profile.VisionRangeMeters * sim.VisionFactor(b.species);
             float halfAngle = b.Profile.VisionAngleDegrees * 0.5f;
 
-            sim.Grid.Query(pos, Mathf.Max(range, sim.packRadius), Buffer);
+            sim.Grid.Query(pos, Mathf.Max(Mathf.Max(range, sim.packRadius), sim.predatorScentRadius), Buffer);
 
             float bestThreat = float.MaxValue;
             float bestPrey = float.MaxValue;
@@ -52,8 +52,13 @@ namespace SimulationUnity
                 // Animals of the same species nearby are "felt" even when they are behind us.
                 if (o.species == b.species && d <= sim.packRadius) p.nearbySame++;
 
-                if (d > range) continue;
-                if (!CanSee(b, o.transform.position, d, halfAngle, sim)) continue;
+                // Predators also SMELL prey close by: no need to look at it.
+                bool scented = d <= sim.predatorScentRadius && SpeciesRelations.IsPrey(b.species, o.species);
+                if (!scented)
+                {
+                    if (d > range) continue;
+                    if (!CanSee(b, o.transform.position, d, halfAngle, sim)) continue;
+                }
 
                 if (SpeciesRelations.IsThreat(b.species, o.species))
                 {
@@ -70,6 +75,9 @@ namespace SimulationUnity
             }
 
             p.threatDistance = bestThreat;
+
+            // Tell the other hunters of the species where prey was found.
+            if (p.prey != null) b.Hub.AddPreySighting(sim.TileAt(p.prey.transform.position), sim.Now);
 
             // Whoever just hit us is a threat even if we did not see it coming.
             if (p.threat == null && b.LastAttacker != null && b.LastAttacker.IsAlive

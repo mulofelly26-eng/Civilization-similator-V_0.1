@@ -16,6 +16,8 @@ namespace SimulationUnity
         public readonly GeneralizingQTable QTable;
 
         private float[,] _visited;
+        private float[,] _preyHeat;
+        private float[,] _preyStamp;
         private int _cellTiles = 8;
 
         public SpeciesHub(Species species, float alpha, float gamma, float epsilon, float minEpsilon)
@@ -90,9 +92,33 @@ namespace SimulationUnity
             int w = Mathf.CeilToInt(mapWidth / (float)_cellTiles) + 1;
             int h = Mathf.CeilToInt(mapHeight / (float)_cellTiles) + 1;
             _visited = new float[w, h];
+            _preyHeat = new float[w, h];
+            _preyStamp = new float[w, h];
             for (int x = 0; x < w; x++)
                 for (int y = 0; y < h; y++)
                     _visited[x, y] = -1000f; // "never visited"
+        }
+
+        // Hunters of this species tell each other where prey was seen. The memory fades in about 3 minutes.
+        public void AddPreySighting(Vector2Int tile, float now)
+        {
+            if (_preyHeat == null) return;
+            int x = tile.x / _cellTiles;
+            int y = tile.y / _cellTiles;
+            _preyHeat[x, y] = Mathf.Min(1f, HeatAt(x, y, now) + 0.25f);
+            _preyStamp[x, y] = now;
+        }
+
+        // 0 = nobody saw prey here lately, 1 = prey was seen here very recently and often.
+        public float PreyHeat(Vector2Int tile, float now)
+        {
+            if (_preyHeat == null) return 0f;
+            return HeatAt(tile.x / _cellTiles, tile.y / _cellTiles, now);
+        }
+
+        private float HeatAt(int x, int y, float now)
+        {
+            return _preyHeat[x, y] * Mathf.Max(0f, 1f - (now - _preyStamp[x, y]) / 180f);
         }
 
         public void MarkVisited(Vector2Int tile, float now)

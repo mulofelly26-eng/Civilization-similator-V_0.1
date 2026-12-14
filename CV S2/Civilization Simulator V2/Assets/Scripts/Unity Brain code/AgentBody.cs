@@ -64,6 +64,7 @@ namespace SimulationUnity
 
         public AgentBody LastAttacker;
         public float LastAttackTime;
+        public float WoundedUntil;                      // after a bite the animal limps (slower) until this time
 
         public Vector3 LastThreatPos;
         public Vector3 LastFoodPos;
@@ -184,6 +185,7 @@ namespace SimulationUnity
             PendingDamage += damage;
             LastAttacker = attacker;
             LastAttackTime = Sim.Now;
+            WoundedUntil = Sim.Now + Sim.woundSlowSeconds;
         }
 
         // ------------------------------------------------------------ helpers

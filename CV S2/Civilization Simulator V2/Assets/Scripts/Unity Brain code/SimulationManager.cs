@@ -28,7 +28,7 @@ namespace SimulationUnity
 
         [Header("Starting population (the 250 per region is only the PEAK limit)")]
         public int humansPerHouse = 2;
-        public int rabbitsPerRegion = 24;
+        public int rabbitsPerRegion = 60;
         public int wolvesPerRegion = 4;
 
         [Header("Limits per region (together they should not pass the 250 peak)")]
@@ -79,6 +79,26 @@ namespace SimulationUnity
         public float exploreRepickSeconds = 30f;
         public float fleeReplanSeconds = 1.5f;
         public float biteSeconds = 1.5f;
+        [Tooltip("Only a wolf hungrier than this (0-100) dares to go near villages. Below it, wolves keep away.")]
+        public float wolfDesperateHunger = 95f;
+        [Tooltip("When a wolf makes a kill, hungry packmates close by share it: they get this fraction of the meal.")]
+        [Range(0f, 1f)] public float wolfPackShare = 0.6f;
+        [Tooltip("A wolf pack only attacks people when its hunger is above this (0-100); otherwise it keeps away.")]
+        public float packAttackMinHunger = 60f;
+        [Tooltip("Hunters only hunt when their hunger is above this (0-100). A full animal does not kill for fun.")]
+        public float huntOnlyWhenHungerAbove = 30f;
+        [Tooltip("Predators smell prey this close (metres), even behind them or behind a hill.")]
+        public float predatorScentRadius = 26f;
+        [Tooltip("A kill feeds the hunter this many times its normal meat meal (a rabbit feeds a wolf for longer).")]
+        public float predatorMealMultiplier = 2f;
+        [Tooltip("A bitten animal limps for this many seconds ...")]
+        public float woundSlowSeconds = 4f;
+        [Tooltip("... at this fraction of its normal speed (0.55 = 45% slower).")]
+        [Range(0.2f, 1f)] public float woundSpeedFactor = 0.55f;
+        [Tooltip("Wolves avoid places closer than this to a village (metres) unless they are starving.")]
+        public float wolfVillageAvoidance = 40f;
+        [Tooltip("Villagers only chase a wolf that comes closer than this (metres) to their home (or that has hurt them).")]
+        public float homeDefenseRadius = 10f;
         public float wolfPounceDistance = 14f;
         public float humanPounceDistance = 7f;
         [Tooltip("Multiplies all walking and running speeds.")]
@@ -104,6 +124,10 @@ namespace SimulationUnity
 
         [Header("Display")]
         public bool showHud = true;
+
+        [Header("Testing")]
+        [Tooltip("0 = every run is different. Any other number repeats the same run (useful for comparing settings).")]
+        public int randomSeed = 0;
 
         // ============================================================ WORLD INFORMATION FOR THE AGENTS
 
@@ -249,6 +273,14 @@ namespace SimulationUnity
             _pregnancies++;
         }
 
+        // ---- statistics (also used by the on-screen display) ----
+        public PopulationTracker Tracker { get { return _tracker; } }
+        public int CountOf(int regionId, Species species) { return _counts[regionId, (int)species]; }
+        public int DeathsByStarvation(Species species) { return _deathStarved[(int)species]; }
+        public int DeathsByKilling(Species species) { return _deathKilled[(int)species]; }
+        public int DeathsOther(Species species) { return _deathOther[(int)species]; }
+        public int KilledBy(Species victim, Species killer) { return _killedBy[(int)victim, (int)killer]; }
+
         public void ReportDeath(AgentBody body)
         {
             _deadQueue.Add(body);
@@ -269,6 +301,7 @@ namespace SimulationUnity
 
         private readonly List<AgentBody> _agents = new List<AgentBody>();
         private readonly List<AgentBody> _deadQueue = new List<AgentBody>();
+        private readonly List<AgentBody> _shareBuffer = new List<AgentBody>();
         private readonly List<Newborn> _birthQueue = new List<Newborn>();
 
         private SpeciesHub[] _hubs;
@@ -287,6 +320,10 @@ namespace SimulationUnity
         private int _cursor;
         private int _idCounter;
         private int _pregnancies;
+        private readonly int[] _deathStarved = new int[3];
+        private readonly int[] _deathKilled = new int[3];
+        private readonly int[] _deathOther = new int[3];
+        private readonly int[,] _killedBy = new int[3, 3];   // [victim species, killer species]
         private float _nextSaveAt;
         private float _nextHudAt;
         private string _hudText = "";
@@ -311,7 +348,8 @@ namespace SimulationUnity
             _populator = world.GetComponent<WorldPopulator>();
             if (_populator != null) _populator.spawnWalkers = false; // the brain animals replace the old placeholder walkers
 
-            _rng = new System.Random(System.Environment.TickCount);
+            if (randomSeed != 0) Random.InitState(randomSeed);
+            _rng = new System.Random(randomSeed != 0 ? randomSeed : System.Environment.TickCount);
 
             _hubs = new SpeciesHub[3];
             Species[] all = { Species.Human, Species.Rabbit, Species.Wolf };
@@ -442,6 +480,10 @@ namespace SimulationUnity
             System.Array.Clear(_counts, 0, _counts.Length);
             _tracker = new PopulationTracker();
             _pregnancies = 0;
+            System.Array.Clear(_deathStarved, 0, 3);
+            System.Array.Clear(_deathKilled, 0, 3);
+            System.Array.Clear(_deathOther, 0, 3);
+            System.Array.Clear(_killedBy, 0, _killedBy.Length);
             _cursor = 0;
             _nextBalanceCheck = 0f;
             for (int r = 0; r < 5; r++)
@@ -514,7 +556,7 @@ namespace SimulationUnity
             Destroy(marker.GetComponent<Collider>());
         }
 
-        private float DistanceToNearestHouse(Vector3 p, int regionId)
+        public float DistanceToNearestHouse(Vector3 p, int regionId)
         {
             float best = float.MaxValue;
             if (_populator == null) return best;
@@ -681,12 +723,34 @@ namespace SimulationUnity
                 _tracker.RecordDeaths(victim.species, 1);
                 _counts[victim.region, (int)victim.species]--;
 
-                // A killer eats its prey and counts the kill as a won fight (the brain handles the rewards).
+                // Why did it die? (shown on screen, so you can see what really limits each species)
                 AgentBody killer = victim.LastAttacker;
-                if (killer != null && killer.IsAlive && Now - victim.LastAttackTime <= 6f)
+                bool wasKilled = killer != null && Now - victim.LastAttackTime <= 6f;
+                int v = (int)victim.species;
+                if (wasKilled) { _deathKilled[v]++; _killedBy[v, (int)killer.species]++; }
+                else if (victim.Vitals.Hunger >= 99.5f) _deathStarved[v]++;
+                else _deathOther[v]++;
+
+                // A killer eats its prey and counts the kill as a won fight (the brain handles the rewards).
+                if (wasKilled && killer.IsAlive)
                 {
                     if (SpeciesRelations.CanEatBody(killer.species, victim.species))
-                        killer.PendingFood += killer.Tuning.MeatMealHungerRestore;
+                    {
+                        float meal = killer.Tuning.MeatMealHungerRestore * predatorMealMultiplier;
+                        killer.PendingFood += meal;
+
+                        // Wolves share a kill with hungry packmates nearby.
+                        if (killer.species == Species.Wolf && wolfPackShare > 0f)
+                        {
+                            Grid.Query(victim.transform.position, packRadius, _shareBuffer);
+                            for (int s = 0; s < _shareBuffer.Count; s++)
+                            {
+                                AgentBody mate = _shareBuffer[s];
+                                if (mate != killer && mate.IsAlive && mate.species == Species.Wolf && mate.Vitals.Hunger > 40f)
+                                    mate.PendingFood += meal * wolfPackShare;
+                            }
+                        }
+                    }
                     if (SpeciesRelations.IsFighter(victim.species))
                         killer.PendingWon = true;
                 }
@@ -889,6 +953,9 @@ namespace SimulationUnity
             sb.AppendLine(label + ": adults " + s.AdultCount + ", young " + s.JuvenileCount
                           + ", born " + s.TotalBirths + ", died " + s.TotalDeaths
                           + ", avg hunger " + s.AverageHunger.ToString("0"));
+            sb.AppendLine("      deaths: starved " + DeathsByStarvation(species) + ", killed " + DeathsByKilling(species)
+                          + " (by humans " + KilledBy(species, Species.Human) + ", wolves " + KilledBy(species, Species.Wolf)
+                          + "), other " + DeathsOther(species));
         }
 
         private void OnGUI()

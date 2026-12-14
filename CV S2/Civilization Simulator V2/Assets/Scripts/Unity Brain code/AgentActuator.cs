@@ -49,7 +49,7 @@ namespace SimulationUnity
                     break;
 
                 case AgentAction.PackAttackHuman:
-                    Engage(b, b.Sense.threat, 15f);
+                    PackAttack(b);
                     break;
 
                 case AgentAction.FightOrDefend:
@@ -74,7 +74,7 @@ namespace SimulationUnity
                     break;
 
                 case AgentAction.RestInDen:
-                    GoRest(b, sim.DenOf(b.region));
+                    GoRest(b, WolfRestSpot(b));
                     break;
 
                 case AgentAction.SleepAtCamp:
@@ -120,6 +120,15 @@ namespace SimulationUnity
                 float score = unseenFor
                               - 0.3f * Flat(pos, hit.position)
                               + sim.TerrainPreference(b.species, sim.TerrainAt(hit.position));
+
+                // Hunters prefer places where their species saw prey recently.
+                if (SpeciesRelations.IsPrey(b.species, Species.Rabbit))
+                    score += 40f * b.Hub.PreyHeat(sim.TileAt(hit.position), sim.Now);
+
+                // Wolves stay away from villages unless they are desperately hungry (villagers kill wolves).
+                if (b.species == Species.Wolf && b.Vitals.Hunger < sim.wolfDesperateHunger
+                    && sim.DistanceToNearestHouse(hit.position, b.region) < sim.wolfVillageAvoidance)
+                    score -= 80f;
 
                 if (score > bestScore)
                 {
@@ -182,6 +191,21 @@ namespace SimulationUnity
             SimulationManager sim = b.Sim;
             AgentBody prey = b.Sense.prey;
 
+            // A full animal does not kill for fun (this also leaves more rabbits for the wolves).
+            if (b.Vitals.Hunger < sim.huntOnlyWhenHungerAbove)
+            {
+                Explore(b, b.transform.position, sim.exploreRadius);
+                return;
+            }
+
+            // Wolves do not hunt next to villages (villagers kill wolves), unless they are nearly starving.
+            if (prey != null && b.species == Species.Wolf && b.Vitals.Hunger < sim.wolfDesperateHunger
+                && sim.DistanceToNearestHouse(prey.transform.position, b.region) < sim.wolfVillageAvoidance)
+            {
+                Explore(b, b.transform.position, sim.exploreRadius);
+                return;
+            }
+
             if (prey != null && prey.IsAlive)
             {
                 float d = Flat(b.transform.position, prey.transform.position);
@@ -190,16 +214,10 @@ namespace SimulationUnity
                 bool pounce = d <= pounceDistance;
                 float huntingBonus = SkillProgression.GetPositiveBonusMultiplier(b.Skills, SkillType.Hunting);
 
-                if (d <= sim.attackRange)
-                {
-                    Stop(b);
-                    TryAttack(b, prey);
-                }
-                else
-                {
-                    MoveTo(b, prey.transform.position);
-                    SetSpeed(b, pounce, huntingBonus);
-                }
+                // Bite on the run: a predator that stops to bite lets the prey run away.
+                if (d <= sim.attackRange) TryAttack(b, prey);
+                MoveTo(b, prey.transform.position);
+                SetSpeed(b, pounce || d <= sim.attackRange, huntingBonus);
                 return;
             }
 
@@ -211,6 +229,40 @@ namespace SimulationUnity
             }
 
             Explore(b, b.transform.position, sim.exploreRadius); // nothing known: search
+        }
+
+        // A wolf pack only attacks people when it has the upper hand (unless it is nearly starving).
+        // Otherwise it pulls back: a lone wolf against a crowd of villagers dies.
+        private static readonly System.Collections.Generic.List<AgentBody> NearBuffer = new System.Collections.Generic.List<AgentBody>(64);
+
+        private static void PackAttack(AgentBody b)
+        {
+            AgentBody target = b.Sense.threat;
+
+            // A well-fed pack leaves people alone.
+            if (target != null && target.IsAlive && b.Vitals.Hunger < b.Sim.packAttackMinHunger)
+            {
+                Flee(b, true);
+                return;
+            }
+
+            if (target != null && target.IsAlive && b.Vitals.Hunger < 80f)
+            {
+                b.Sim.Grid.Query(target.transform.position, 15f, NearBuffer);
+                int humans = 0;
+                for (int i = 0; i < NearBuffer.Count; i++)
+                    if (NearBuffer[i].IsAlive && NearBuffer[i].species == Species.Human) humans++;
+
+                // damage per second: a wolf bites 12 per second, a human hits about 17
+                float wolfPower = (b.Sense.nearbySame + 1) * 12f;
+                float humanPower = humans * 17f * 1.2f;
+                if (wolfPower < humanPower)
+                {
+                    Flee(b, true);
+                    return;
+                }
+            }
+            Engage(b, target, 15f);
         }
 
         // Goes for an enemy and fights it (used by PackAttackHuman, FightBack and FightOrDefend).
@@ -233,13 +285,19 @@ namespace SimulationUnity
             }
 
             float d = Flat(b.transform.position, target.transform.position);
-            if (d <= sim.attackRange)
+
+            // Villagers guard their camp: they do not chase a wolf across the map unless it is close to
+            // their home or has hurt them. Otherwise they go back to camp.
+            if (b.species == Species.Human && target.species == Species.Wolf
+                && Flat(target.transform.position, b.HomeDoor) > sim.homeDefenseRadius
+                && sim.Now - b.LastAttackTime > 5f)
             {
-                Stop(b);
-                TryAttack(b, target);
+                if (Flat(b.transform.position, b.HomeDoor) > sim.restSpotRadius) GoToSpot(b, b.HomeDoor, d < 12f);
+                else Stop(b);
                 return;
             }
 
+            if (d <= sim.attackRange) TryAttack(b, target);
             MoveTo(b, target.transform.position);
             SetSpeed(b, d <= pounceDistance, SkillProgression.GetPositiveBonusMultiplier(b.Skills, SkillType.Combat));
         }
@@ -400,6 +458,23 @@ namespace SimulationUnity
             b.Resting = true;
         }
 
+        // A tired wolf does not walk for minutes to its den: it rests in the nearest cover (forest or
+        // mountain) when the den is far away.
+        private static Vector3 WolfRestSpot(AgentBody b)
+        {
+            Vector3 den = b.Sim.DenOf(b.region);
+            if (Flat(b.transform.position, den) <= 30f) return den;
+
+            Vector3 cover;
+            if (b.Sim.FindNearestTerrain(b.transform.position, b.region, IsCover, 12, out cover)) return cover;
+            return den;
+        }
+
+        private static bool IsCover(TerrainType t)
+        {
+            return t == TerrainType.Forest || t == TerrainType.Mountain;
+        }
+
         // Walks to a den / camp and rests there.
         private static void GoRest(AgentBody b, Vector3 spot)
         {
@@ -505,6 +580,7 @@ namespace SimulationUnity
 
             float speed = canRun ? t.RunSpeed * skillMultiplier : t.WalkSpeed;
             speed *= b.Sim.TerrainSpeedMultiplier(b.Sense.terrain) * b.Sim.speedMultiplier;
+            if (b.Sim.Now < b.WoundedUntil) speed *= b.Sim.woundSpeedFactor; // limping after a bite
 
             b.Nav.speed = speed;
             b.Nav.acceleration = speed * 4f + 2f;
